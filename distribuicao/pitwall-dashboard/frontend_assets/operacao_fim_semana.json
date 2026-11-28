@@ -2,12 +2,445 @@
   "temporada": 2026,
   "rodada": 22,
   "circuito_id": "losail",
-  "atualizado_em_utc": "2026-11-27T22:38:32.946568Z",
+  "atualizado_em_utc": "2026-11-28T21:16:02.168817Z",
   "previsao_meteorologica": {
     "natureza": "previsao_arquivada",
-    "disponivel": false,
+    "disponivel": true,
     "url": "https://open-meteo.com/",
-    "horas": []
+    "horas": [
+      {
+        "hora_utc": "2026-11-27T00:00Z",
+        "temperature_2m": 20.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.1
+      },
+      {
+        "hora_utc": "2026-11-27T01:00Z",
+        "temperature_2m": 20.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.1
+      },
+      {
+        "hora_utc": "2026-11-27T02:00Z",
+        "temperature_2m": 20.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.94
+      },
+      {
+        "hora_utc": "2026-11-27T03:00Z",
+        "temperature_2m": 20.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.24
+      },
+      {
+        "hora_utc": "2026-11-27T04:00Z",
+        "temperature_2m": 20.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.14
+      },
+      {
+        "hora_utc": "2026-11-27T05:00Z",
+        "temperature_2m": 22.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.2
+      },
+      {
+        "hora_utc": "2026-11-27T06:00Z",
+        "temperature_2m": 24.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.61
+      },
+      {
+        "hora_utc": "2026-11-27T07:00Z",
+        "temperature_2m": 25.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.14
+      },
+      {
+        "hora_utc": "2026-11-27T08:00Z",
+        "temperature_2m": 26.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.71
+      },
+      {
+        "hora_utc": "2026-11-27T09:00Z",
+        "temperature_2m": 28.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.43
+      },
+      {
+        "hora_utc": "2026-11-27T10:00Z",
+        "temperature_2m": 28.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.41
+      },
+      {
+        "hora_utc": "2026-11-27T11:00Z",
+        "temperature_2m": 29.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.56
+      },
+      {
+        "hora_utc": "2026-11-27T12:00Z",
+        "temperature_2m": 29.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.21
+      },
+      {
+        "hora_utc": "2026-11-27T13:00Z",
+        "temperature_2m": 28.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.4
+      },
+      {
+        "hora_utc": "2026-11-27T14:00Z",
+        "temperature_2m": 27.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.47
+      },
+      {
+        "hora_utc": "2026-11-27T15:00Z",
+        "temperature_2m": 26.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.6
+      },
+      {
+        "hora_utc": "2026-11-27T16:00Z",
+        "temperature_2m": 25.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.08
+      },
+      {
+        "hora_utc": "2026-11-27T17:00Z",
+        "temperature_2m": 24.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.13
+      },
+      {
+        "hora_utc": "2026-11-27T18:00Z",
+        "temperature_2m": 24.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.02
+      },
+      {
+        "hora_utc": "2026-11-27T19:00Z",
+        "temperature_2m": 23.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.22
+      },
+      {
+        "hora_utc": "2026-11-27T20:00Z",
+        "temperature_2m": 23.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.25
+      },
+      {
+        "hora_utc": "2026-11-27T21:00Z",
+        "temperature_2m": 23.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.06
+      },
+      {
+        "hora_utc": "2026-11-27T22:00Z",
+        "temperature_2m": 22.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.06
+      },
+      {
+        "hora_utc": "2026-11-27T23:00Z",
+        "temperature_2m": 22.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.18
+      },
+      {
+        "hora_utc": "2026-11-28T00:00Z",
+        "temperature_2m": 21.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.14
+      },
+      {
+        "hora_utc": "2026-11-28T01:00Z",
+        "temperature_2m": 21.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.12
+      },
+      {
+        "hora_utc": "2026-11-28T02:00Z",
+        "temperature_2m": 21.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.75
+      },
+      {
+        "hora_utc": "2026-11-28T03:00Z",
+        "temperature_2m": 21.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.12
+      },
+      {
+        "hora_utc": "2026-11-28T04:00Z",
+        "temperature_2m": 21.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.7
+      },
+      {
+        "hora_utc": "2026-11-28T05:00Z",
+        "temperature_2m": 22.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.0
+      },
+      {
+        "hora_utc": "2026-11-28T06:00Z",
+        "temperature_2m": 24.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.71
+      },
+      {
+        "hora_utc": "2026-11-28T07:00Z",
+        "temperature_2m": 25.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.76
+      },
+      {
+        "hora_utc": "2026-11-28T08:00Z",
+        "temperature_2m": 26.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.12
+      },
+      {
+        "hora_utc": "2026-11-28T09:00Z",
+        "temperature_2m": 27.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.08
+      },
+      {
+        "hora_utc": "2026-11-28T10:00Z",
+        "temperature_2m": 27.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.79
+      },
+      {
+        "hora_utc": "2026-11-28T11:00Z",
+        "temperature_2m": 27.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.85
+      },
+      {
+        "hora_utc": "2026-11-28T12:00Z",
+        "temperature_2m": 26.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.34
+      },
+      {
+        "hora_utc": "2026-11-28T13:00Z",
+        "temperature_2m": 25.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.35
+      },
+      {
+        "hora_utc": "2026-11-28T14:00Z",
+        "temperature_2m": 25.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.31
+      },
+      {
+        "hora_utc": "2026-11-28T15:00Z",
+        "temperature_2m": 24.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.17
+      },
+      {
+        "hora_utc": "2026-11-28T16:00Z",
+        "temperature_2m": 24.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.42
+      },
+      {
+        "hora_utc": "2026-11-28T17:00Z",
+        "temperature_2m": 23.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.51
+      },
+      {
+        "hora_utc": "2026-11-28T18:00Z",
+        "temperature_2m": 22.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.95
+      },
+      {
+        "hora_utc": "2026-11-28T19:00Z",
+        "temperature_2m": 22.3,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.25
+      },
+      {
+        "hora_utc": "2026-11-28T20:00Z",
+        "temperature_2m": 22.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.49
+      },
+      {
+        "hora_utc": "2026-11-28T21:00Z",
+        "temperature_2m": 21.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.91
+      },
+      {
+        "hora_utc": "2026-11-28T22:00Z",
+        "temperature_2m": 21.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.84
+      },
+      {
+        "hora_utc": "2026-11-28T23:00Z",
+        "temperature_2m": 21.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.16
+      },
+      {
+        "hora_utc": "2026-11-29T00:00Z",
+        "temperature_2m": 21.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.02
+      },
+      {
+        "hora_utc": "2026-11-29T01:00Z",
+        "temperature_2m": 20.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.75
+      },
+      {
+        "hora_utc": "2026-11-29T02:00Z",
+        "temperature_2m": 20.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.93
+      },
+      {
+        "hora_utc": "2026-11-29T03:00Z",
+        "temperature_2m": 20.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.84
+      },
+      {
+        "hora_utc": "2026-11-29T04:00Z",
+        "temperature_2m": 20.6,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.12
+      },
+      {
+        "hora_utc": "2026-11-29T05:00Z",
+        "temperature_2m": 22.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.64
+      },
+      {
+        "hora_utc": "2026-11-29T06:00Z",
+        "temperature_2m": 24.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.33
+      },
+      {
+        "hora_utc": "2026-11-29T07:00Z",
+        "temperature_2m": 26.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.22
+      },
+      {
+        "hora_utc": "2026-11-29T08:00Z",
+        "temperature_2m": 27.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.92
+      },
+      {
+        "hora_utc": "2026-11-29T09:00Z",
+        "temperature_2m": 27.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.01
+      },
+      {
+        "hora_utc": "2026-11-29T10:00Z",
+        "temperature_2m": 27.1,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.7
+      },
+      {
+        "hora_utc": "2026-11-29T11:00Z",
+        "temperature_2m": 26.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 3.41
+      },
+      {
+        "hora_utc": "2026-11-29T12:00Z",
+        "temperature_2m": 26.3,
+        "precipitation": 0.0,
+        "wind_speed_10m": 3.81
+      },
+      {
+        "hora_utc": "2026-11-29T13:00Z",
+        "temperature_2m": 25.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 3.76
+      },
+      {
+        "hora_utc": "2026-11-29T14:00Z",
+        "temperature_2m": 25.0,
+        "precipitation": 0.0,
+        "wind_speed_10m": 3.13
+      },
+      {
+        "hora_utc": "2026-11-29T15:00Z",
+        "temperature_2m": 24.5,
+        "precipitation": 0.0,
+        "wind_speed_10m": 2.28
+      },
+      {
+        "hora_utc": "2026-11-29T16:00Z",
+        "temperature_2m": 24.2,
+        "precipitation": 0.0,
+        "wind_speed_10m": 1.55
+      },
+      {
+        "hora_utc": "2026-11-29T17:00Z",
+        "temperature_2m": 23.8,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.5
+      },
+      {
+        "hora_utc": "2026-11-29T18:00Z",
+        "temperature_2m": 23.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.54
+      },
+      {
+        "hora_utc": "2026-11-29T19:00Z",
+        "temperature_2m": 22.7,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.81
+      },
+      {
+        "hora_utc": "2026-11-29T20:00Z",
+        "temperature_2m": 21.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.82
+      },
+      {
+        "hora_utc": "2026-11-29T21:00Z",
+        "temperature_2m": 21.4,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.57
+      },
+      {
+        "hora_utc": "2026-11-29T22:00Z",
+        "temperature_2m": 21.3,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.72
+      },
+      {
+        "hora_utc": "2026-11-29T23:00Z",
+        "temperature_2m": 20.9,
+        "precipitation": 0.0,
+        "wind_speed_10m": 0.78
+      }
+    ]
   },
   "schema": "pitwall-weekend-public-v1",
   "sessoes": [
@@ -9564,16 +9997,6960 @@
       "nome": "Practice 3",
       "inicio_utc": "2026-11-28T14:30:00+00:00",
       "fim_programado_utc": "2026-11-28T15:30:00+00:00",
-      "estado": "aguardando_sessao",
-      "fontes": []
+      "estado": "dados_recebidos",
+      "cobertura": {
+        "race_control": 26,
+        "drivers": 22,
+        "session_result": 22,
+        "weather": 82,
+        "laps": 395,
+        "stints": 98,
+        "pit": 98
+      },
+      "encerramento_observado_utc": "2026-11-28T15:30:00.099000+00:00",
+      "tempos": [
+        {
+          "numero": 12,
+          "piloto_id": "antonelli",
+          "piloto": "Kimi ANTONELLI",
+          "equipe": "Mercedes",
+          "posicao": 1,
+          "duracao": 82.4,
+          "gap": 0,
+          "voltas": 14
+        },
+        {
+          "numero": 63,
+          "piloto_id": "russell",
+          "piloto": "George RUSSELL",
+          "equipe": "Mercedes",
+          "posicao": 2,
+          "duracao": 82.649,
+          "gap": 0.249,
+          "voltas": 16
+        },
+        {
+          "numero": 3,
+          "piloto_id": "max_verstappen",
+          "piloto": "Max VERSTAPPEN",
+          "equipe": "Red Bull Racing",
+          "posicao": 3,
+          "duracao": 82.91,
+          "gap": 0.51,
+          "voltas": 14
+        },
+        {
+          "numero": 6,
+          "piloto_id": "hadjar",
+          "piloto": "Isack HADJAR",
+          "equipe": "Red Bull Racing",
+          "posicao": 4,
+          "duracao": 83.087,
+          "gap": 0.687,
+          "voltas": 15
+        },
+        {
+          "numero": 16,
+          "piloto_id": "leclerc",
+          "piloto": "Charles LECLERC",
+          "equipe": "Ferrari",
+          "posicao": 5,
+          "duracao": 83.208,
+          "gap": 0.808,
+          "voltas": 22
+        },
+        {
+          "numero": 1,
+          "piloto_id": "norris",
+          "piloto": "Lando NORRIS",
+          "equipe": "McLaren",
+          "posicao": 6,
+          "duracao": 83.268,
+          "gap": 0.868,
+          "voltas": 14
+        },
+        {
+          "numero": 81,
+          "piloto_id": "piastri",
+          "piloto": "Oscar PIASTRI",
+          "equipe": "McLaren",
+          "posicao": 7,
+          "duracao": 83.289,
+          "gap": 0.889,
+          "voltas": 16
+        },
+        {
+          "numero": 41,
+          "piloto_id": "arvid_lindblad",
+          "piloto": "Arvid LINDBLAD",
+          "equipe": "Racing Bulls",
+          "posicao": 8,
+          "duracao": 83.651,
+          "gap": 1.251,
+          "voltas": 23
+        },
+        {
+          "numero": 44,
+          "piloto_id": "hamilton",
+          "piloto": "Lewis HAMILTON",
+          "equipe": "Ferrari",
+          "posicao": 9,
+          "duracao": 83.776,
+          "gap": 1.376,
+          "voltas": 20
+        },
+        {
+          "numero": 30,
+          "piloto_id": "lawson",
+          "piloto": "Liam LAWSON",
+          "equipe": "Racing Bulls",
+          "posicao": 10,
+          "duracao": 84.059,
+          "gap": 1.659,
+          "voltas": 22
+        },
+        {
+          "numero": 27,
+          "piloto_id": "hulkenberg",
+          "piloto": "Nico HULKENBERG",
+          "equipe": "Audi",
+          "posicao": 11,
+          "duracao": 84.197,
+          "gap": 1.797,
+          "voltas": 14
+        },
+        {
+          "numero": 5,
+          "piloto_id": "bortoleto",
+          "piloto": "Gabriel BORTOLETO",
+          "equipe": "Audi",
+          "posicao": 12,
+          "duracao": 84.231,
+          "gap": 1.831,
+          "voltas": 14
+        },
+        {
+          "numero": 87,
+          "piloto_id": "bearman",
+          "piloto": "Oliver BEARMAN",
+          "equipe": "Haas F1 Team",
+          "posicao": 13,
+          "duracao": 84.343,
+          "gap": 1.943,
+          "voltas": 18
+        },
+        {
+          "numero": 10,
+          "piloto_id": "gasly",
+          "piloto": "Pierre GASLY",
+          "equipe": "Alpine",
+          "posicao": 14,
+          "duracao": 84.381,
+          "gap": 1.981,
+          "voltas": 26
+        },
+        {
+          "numero": 51,
+          "piloto_id": null,
+          "piloto": "Rafael CAMARA",
+          "equipe": "Haas F1 Team",
+          "posicao": 15,
+          "duracao": 84.63,
+          "gap": 2.23,
+          "voltas": 17
+        },
+        {
+          "numero": 43,
+          "piloto_id": "colapinto",
+          "piloto": "Franco COLAPINTO",
+          "equipe": "Alpine",
+          "posicao": 16,
+          "duracao": 84.638,
+          "gap": 2.238,
+          "voltas": 22
+        },
+        {
+          "numero": 14,
+          "piloto_id": "alonso",
+          "piloto": "Fernando ALONSO",
+          "equipe": "Aston Martin",
+          "posicao": 17,
+          "duracao": 85.096,
+          "gap": 2.696,
+          "voltas": 17
+        },
+        {
+          "numero": 55,
+          "piloto_id": "sainz",
+          "piloto": "Carlos SAINZ",
+          "equipe": "Williams",
+          "posicao": 18,
+          "duracao": 85.177,
+          "gap": 2.777,
+          "voltas": 20
+        },
+        {
+          "numero": 23,
+          "piloto_id": "albon",
+          "piloto": "Alexander ALBON",
+          "equipe": "Williams",
+          "posicao": 19,
+          "duracao": 85.321,
+          "gap": 2.921,
+          "voltas": 15
+        },
+        {
+          "numero": 18,
+          "piloto_id": "stroll",
+          "piloto": "Lance STROLL",
+          "equipe": "Aston Martin",
+          "posicao": 20,
+          "duracao": 85.765,
+          "gap": 3.365,
+          "voltas": 19
+        },
+        {
+          "numero": 77,
+          "piloto_id": "bottas",
+          "piloto": "Valtteri BOTTAS",
+          "equipe": "Cadillac",
+          "posicao": 21,
+          "duracao": 86.257,
+          "gap": 3.857,
+          "voltas": 20
+        },
+        {
+          "numero": 11,
+          "piloto_id": "perez",
+          "piloto": "Sergio PEREZ",
+          "equipe": "Cadillac",
+          "posicao": 22,
+          "duracao": 86.906,
+          "gap": 4.506,
+          "voltas": 17
+        }
+      ],
+      "dados_descritivos": {
+        "voltas_por_piloto": [
+          {
+            "piloto": "Pierre GASLY",
+            "piloto_id": "openf1:10",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                86.284
+              ],
+              [
+                3,
+                127.311
+              ],
+              [
+                4,
+                101.41
+              ],
+              [
+                5,
+                85.822
+              ],
+              [
+                6,
+                126.866
+              ],
+              [
+                7,
+                143.143
+              ],
+              [
+                8,
+                86.379
+              ],
+              [
+                9,
+                121.184
+              ],
+              [
+                10,
+                344.411
+              ],
+              [
+                11,
+                89.474
+              ],
+              [
+                12,
+                90.189
+              ],
+              [
+                13,
+                90.965
+              ],
+              [
+                14,
+                96.646
+              ],
+              [
+                15,
+                120.132
+              ],
+              [
+                16,
+                91.581
+              ],
+              [
+                17,
+                101.727
+              ],
+              [
+                18,
+                716.568
+              ],
+              [
+                19,
+                84.381
+              ],
+              [
+                20,
+                155.052
+              ],
+              [
+                21,
+                122.904
+              ],
+              [
+                22,
+                85.327
+              ],
+              [
+                23,
+                134.138
+              ],
+              [
+                24,
+                341.005
+              ],
+              [
+                25,
+                113.0
+              ],
+              [
+                26,
+                135.466
+              ]
+            ]
+          },
+          {
+            "piloto": "Nico HULKENBERG",
+            "piloto_id": "openf1:27",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                1516.549
+              ],
+              [
+                3,
+                223.853
+              ],
+              [
+                4,
+                846.216
+              ],
+              [
+                5,
+                85.116
+              ],
+              [
+                6,
+                118.093
+              ],
+              [
+                7,
+                111.432
+              ],
+              [
+                8,
+                86.495
+              ],
+              [
+                9,
+                97.426
+              ],
+              [
+                10,
+                120.788
+              ],
+              [
+                11,
+                84.197
+              ],
+              [
+                12,
+                120.273
+              ],
+              [
+                13,
+                110.776
+              ],
+              [
+                14,
+                130.435
+              ]
+            ]
+          },
+          {
+            "piloto": "Franco COLAPINTO",
+            "piloto_id": "openf1:43",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                85.478
+              ],
+              [
+                3,
+                161.155
+              ],
+              [
+                4,
+                85.357
+              ],
+              [
+                5,
+                128.786
+              ],
+              [
+                6,
+                527.14
+              ],
+              [
+                7,
+                85.996
+              ],
+              [
+                8,
+                130.34
+              ],
+              [
+                9,
+                130.356
+              ],
+              [
+                10,
+                86.218
+              ],
+              [
+                11,
+                114.236
+              ],
+              [
+                12,
+                520.254
+              ],
+              [
+                13,
+                84.638
+              ],
+              [
+                14,
+                130.084
+              ],
+              [
+                15,
+                134.369
+              ],
+              [
+                16,
+                85.029
+              ],
+              [
+                17,
+                146.782
+              ],
+              [
+                18,
+                103.08
+              ],
+              [
+                19,
+                86.123
+              ],
+              [
+                20,
+                107.205
+              ],
+              [
+                21,
+                121.212
+              ],
+              [
+                22,
+                135.065
+              ]
+            ]
+          },
+          {
+            "piloto": "Valtteri BOTTAS",
+            "piloto_id": "openf1:77",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                87.489
+              ],
+              [
+                3,
+                109.354
+              ],
+              [
+                4,
+                156.95
+              ],
+              [
+                5,
+                87.5
+              ],
+              [
+                6,
+                125.517
+              ],
+              [
+                7,
+                479.722
+              ],
+              [
+                8,
+                86.26
+              ],
+              [
+                9,
+                115.334
+              ],
+              [
+                10,
+                114.14
+              ],
+              [
+                11,
+                86.571
+              ],
+              [
+                12,
+                108.86
+              ],
+              [
+                13,
+                578.21
+              ],
+              [
+                14,
+                89.452
+              ],
+              [
+                15,
+                121.74
+              ],
+              [
+                16,
+                111.063
+              ],
+              [
+                17,
+                86.257
+              ],
+              [
+                18,
+                108.806
+              ],
+              [
+                19,
+                110.446
+              ],
+              [
+                20,
+                132.493
+              ]
+            ]
+          },
+          {
+            "piloto": "Sergio PEREZ",
+            "piloto_id": "openf1:11",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                87.408
+              ],
+              [
+                3,
+                138.156
+              ],
+              [
+                4,
+                86.906
+              ],
+              [
+                5,
+                144.475
+              ],
+              [
+                6,
+                114.007
+              ],
+              [
+                7,
+                87.557
+              ],
+              [
+                8,
+                111.747
+              ],
+              [
+                9,
+                432.818
+              ],
+              [
+                10,
+                102.519
+              ],
+              [
+                11,
+                728.491
+              ],
+              [
+                12,
+                126.758
+              ],
+              [
+                13,
+                95.901
+              ],
+              [
+                14,
+                86.964
+              ],
+              [
+                15,
+                116.156
+              ],
+              [
+                16,
+                126.978
+              ],
+              [
+                17,
+                136.652
+              ]
+            ]
+          },
+          {
+            "piloto": "Arvid LINDBLAD",
+            "piloto_id": "openf1:41",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.48
+              ],
+              [
+                3,
+                140.834
+              ],
+              [
+                4,
+                109.997
+              ],
+              [
+                5,
+                84.167
+              ],
+              [
+                6,
+                117.768
+              ],
+              [
+                7,
+                324.186
+              ],
+              [
+                8,
+                84.385
+              ],
+              [
+                9,
+                102.979
+              ],
+              [
+                10,
+                87.232
+              ],
+              [
+                11,
+                86.477
+              ],
+              [
+                12,
+                88.72
+              ],
+              [
+                13,
+                86.681
+              ],
+              [
+                14,
+                91.916
+              ],
+              [
+                15,
+                293.39
+              ],
+              [
+                16,
+                83.651
+              ],
+              [
+                17,
+                134.979
+              ],
+              [
+                18,
+                128.943
+              ],
+              [
+                19,
+                83.936
+              ],
+              [
+                20,
+                104.33
+              ],
+              [
+                21,
+                156.692
+              ],
+              [
+                22,
+                123.358
+              ],
+              [
+                23,
+                139.262
+              ]
+            ]
+          },
+          {
+            "piloto": "Lance STROLL",
+            "piloto_id": "openf1:18",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                87.701
+              ],
+              [
+                3,
+                112.322
+              ],
+              [
+                4,
+                86.862
+              ],
+              [
+                5,
+                131.467
+              ],
+              [
+                6,
+                86.636
+              ],
+              [
+                7,
+                127.469
+              ],
+              [
+                8,
+                86.398
+              ],
+              [
+                9,
+                110.063
+              ],
+              [
+                10,
+                852.403
+              ],
+              [
+                11,
+                85.765
+              ],
+              [
+                12,
+                132.734
+              ],
+              [
+                13,
+                121.725
+              ],
+              [
+                14,
+                105.932
+              ],
+              [
+                15,
+                86.101
+              ],
+              [
+                16,
+                136.278
+              ],
+              [
+                17,
+                98.107
+              ],
+              [
+                18,
+                121.616
+              ],
+              [
+                19,
+                129.918
+              ]
+            ]
+          },
+          {
+            "piloto": "Oscar PIASTRI",
+            "piloto_id": "openf1:81",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.981
+              ],
+              [
+                3,
+                125.517
+              ],
+              [
+                4,
+                149.226
+              ],
+              [
+                5,
+                83.538
+              ],
+              [
+                6,
+                118.606
+              ],
+              [
+                7,
+                177.792
+              ],
+              [
+                8,
+                91.382
+              ],
+              [
+                9,
+                649.529
+              ],
+              [
+                10,
+                83.289
+              ],
+              [
+                11,
+                122.869
+              ],
+              [
+                12,
+                503.71
+              ],
+              [
+                13,
+                83.636
+              ],
+              [
+                14,
+                114.26
+              ],
+              [
+                15,
+                124.572
+              ],
+              [
+                16,
+                134.022
+              ]
+            ]
+          },
+          {
+            "piloto": "Fernando ALONSO",
+            "piloto_id": "openf1:14",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                86.294
+              ],
+              [
+                3,
+                132.339
+              ],
+              [
+                4,
+                117.813
+              ],
+              [
+                5,
+                85.941
+              ],
+              [
+                6,
+                150.933
+              ],
+              [
+                7,
+                85.633
+              ],
+              [
+                8,
+                98.485
+              ],
+              [
+                9,
+                951.289
+              ],
+              [
+                10,
+                85.096
+              ],
+              [
+                11,
+                141.123
+              ],
+              [
+                12,
+                122.665
+              ],
+              [
+                13,
+                85.707
+              ],
+              [
+                14,
+                158.245
+              ],
+              [
+                15,
+                85.624
+              ],
+              [
+                16,
+                110.609
+              ],
+              [
+                17,
+                138.387
+              ]
+            ]
+          },
+          {
+            "piloto": "Max VERSTAPPEN",
+            "piloto_id": "openf1:3",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.577
+              ],
+              [
+                3,
+                140.307
+              ],
+              [
+                4,
+                161.539
+              ],
+              [
+                5,
+                83.688
+              ],
+              [
+                6,
+                104.557
+              ],
+              [
+                7,
+                741.439
+              ],
+              [
+                8,
+                82.91
+              ],
+              [
+                9,
+                128.794
+              ],
+              [
+                10,
+                599.055
+              ],
+              [
+                11,
+                83.914
+              ],
+              [
+                12,
+                160.912
+              ],
+              [
+                13,
+                103.046
+              ],
+              [
+                14,
+                138.506
+              ]
+            ]
+          },
+          {
+            "piloto": "Rafael CAMARA",
+            "piloto_id": "openf1:51",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                85.421
+              ],
+              [
+                3,
+                127.262
+              ],
+              [
+                4,
+                140.151
+              ],
+              [
+                5,
+                85.129
+              ],
+              [
+                6,
+                110.359
+              ],
+              [
+                7,
+                313.24
+              ],
+              [
+                8,
+                85.884
+              ],
+              [
+                9,
+                104.684
+              ],
+              [
+                10,
+                535.471
+              ],
+              [
+                11,
+                84.63
+              ],
+              [
+                12,
+                120.132
+              ],
+              [
+                13,
+                154.371
+              ],
+              [
+                14,
+                91.455
+              ],
+              [
+                15,
+                381.492
+              ],
+              [
+                16,
+                115.145
+              ],
+              [
+                17,
+                135.088
+              ]
+            ]
+          },
+          {
+            "piloto": "Charles LECLERC",
+            "piloto_id": "openf1:16",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.172
+              ],
+              [
+                3,
+                129.351
+              ],
+              [
+                4,
+                152.603
+              ],
+              [
+                5,
+                84.233
+              ],
+              [
+                6,
+                117.224
+              ],
+              [
+                7,
+                120.847
+              ],
+              [
+                8,
+                101.017
+              ],
+              [
+                9,
+                83.808
+              ],
+              [
+                10,
+                142.83
+              ],
+              [
+                11,
+                83.929
+              ],
+              [
+                12,
+                108.117
+              ],
+              [
+                13,
+                402.71
+              ],
+              [
+                14,
+                83.208
+              ],
+              [
+                15,
+                139.429
+              ],
+              [
+                16,
+                148.781
+              ],
+              [
+                17,
+                83.624
+              ],
+              [
+                18,
+                117.336
+              ],
+              [
+                19,
+                109.36
+              ],
+              [
+                20,
+                83.952
+              ],
+              [
+                21,
+                134.02
+              ],
+              [
+                22,
+                146.075
+              ]
+            ]
+          },
+          {
+            "piloto": "Carlos SAINZ",
+            "piloto_id": "openf1:55",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                86.127
+              ],
+              [
+                3,
+                138.65
+              ],
+              [
+                4,
+                127.627
+              ],
+              [
+                5,
+                85.918
+              ],
+              [
+                6,
+                126.717
+              ],
+              [
+                7,
+                342.857
+              ],
+              [
+                8,
+                88.818
+              ],
+              [
+                9,
+                88.43
+              ],
+              [
+                10,
+                88.53
+              ],
+              [
+                11,
+                89.099
+              ],
+              [
+                12,
+                97.99
+              ],
+              [
+                13,
+                148.164
+              ],
+              [
+                14,
+                362.661
+              ],
+              [
+                15,
+                85.177
+              ],
+              [
+                16,
+                126.17
+              ],
+              [
+                17,
+                219.667
+              ],
+              [
+                18,
+                85.854
+              ],
+              [
+                19,
+                139.122
+              ],
+              [
+                20,
+                139.333
+              ]
+            ]
+          },
+          {
+            "piloto": "Liam LAWSON",
+            "piloto_id": "openf1:30",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.334
+              ],
+              [
+                3,
+                132.163
+              ],
+              [
+                4,
+                107.718
+              ],
+              [
+                5,
+                84.746
+              ],
+              [
+                6,
+                113.363
+              ],
+              [
+                7,
+                359.557
+              ],
+              [
+                8,
+                84.556
+              ],
+              [
+                9,
+                92.678
+              ],
+              [
+                10,
+                86.606
+              ],
+              [
+                11,
+                86.46
+              ],
+              [
+                12,
+                87.085
+              ],
+              [
+                13,
+                87.071
+              ],
+              [
+                14,
+                107.732
+              ],
+              [
+                15,
+                357.672
+              ],
+              [
+                16,
+                84.059
+              ],
+              [
+                17,
+                121.576
+              ],
+              [
+                18,
+                141.051
+              ],
+              [
+                19,
+                84.279
+              ],
+              [
+                20,
+                112.553
+              ],
+              [
+                21,
+                112.437
+              ],
+              [
+                22,
+                135.223
+              ]
+            ]
+          },
+          {
+            "piloto": "Isack HADJAR",
+            "piloto_id": "openf1:6",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.81
+              ],
+              [
+                3,
+                147.731
+              ],
+              [
+                4,
+                121.69
+              ],
+              [
+                5,
+                83.83
+              ],
+              [
+                6,
+                133.039
+              ],
+              [
+                7,
+                153.609
+              ],
+              [
+                8,
+                659.257
+              ],
+              [
+                9,
+                83.087
+              ],
+              [
+                10,
+                138.875
+              ],
+              [
+                11,
+                488.354
+              ],
+              [
+                12,
+                83.606
+              ],
+              [
+                13,
+                157.238
+              ],
+              [
+                14,
+                109.641
+              ],
+              [
+                15,
+                141.081
+              ]
+            ]
+          },
+          {
+            "piloto": "Lewis HAMILTON",
+            "piloto_id": "openf1:44",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.273
+              ],
+              [
+                3,
+                166.246
+              ],
+              [
+                4,
+                114.788
+              ],
+              [
+                5,
+                84.05
+              ],
+              [
+                6,
+                145.339
+              ],
+              [
+                7,
+                147.909
+              ],
+              [
+                8,
+                84.147
+              ],
+              [
+                9,
+                176.011
+              ],
+              [
+                10,
+                99.425
+              ],
+              [
+                11,
+                517.423
+              ],
+              [
+                12,
+                83.776
+              ],
+              [
+                13,
+                149.511
+              ],
+              [
+                14,
+                137.668
+              ],
+              [
+                15,
+                102.305
+              ],
+              [
+                16,
+                112.694
+              ],
+              [
+                17,
+                100.624
+              ],
+              [
+                18,
+                84.426
+              ],
+              [
+                19,
+                146.467
+              ],
+              [
+                20,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Kimi ANTONELLI",
+            "piloto_id": "openf1:12",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.129
+              ],
+              [
+                3,
+                146.485
+              ],
+              [
+                4,
+                399.036
+              ],
+              [
+                5,
+                83.0
+              ],
+              [
+                6,
+                110.646
+              ],
+              [
+                7,
+                553.938
+              ],
+              [
+                8,
+                82.4
+              ],
+              [
+                9,
+                113.571
+              ],
+              [
+                10,
+                348.87
+              ],
+              [
+                11,
+                92.641
+              ],
+              [
+                12,
+                377.108
+              ],
+              [
+                13,
+                124.079
+              ],
+              [
+                14,
+                150.919
+              ]
+            ]
+          },
+          {
+            "piloto": "George RUSSELL",
+            "piloto_id": "openf1:63",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                82.983
+              ],
+              [
+                3,
+                141.244
+              ],
+              [
+                4,
+                361.778
+              ],
+              [
+                5,
+                115.842
+              ],
+              [
+                6,
+                361.166
+              ],
+              [
+                7,
+                96.548
+              ],
+              [
+                8,
+                263.686
+              ],
+              [
+                9,
+                82.649
+              ],
+              [
+                10,
+                132.428
+              ],
+              [
+                11,
+                138.279
+              ],
+              [
+                12,
+                82.694
+              ],
+              [
+                13,
+                120.551
+              ],
+              [
+                14,
+                394.174
+              ],
+              [
+                15,
+                114.516
+              ],
+              [
+                16,
+                142.082
+              ]
+            ]
+          },
+          {
+            "piloto": "Lando NORRIS",
+            "piloto_id": "openf1:1",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                92.26
+              ],
+              [
+                3,
+                134.581
+              ],
+              [
+                4,
+                113.834
+              ],
+              [
+                5,
+                83.777
+              ],
+              [
+                6,
+                117.352
+              ],
+              [
+                7,
+                874.914
+              ],
+              [
+                8,
+                83.268
+              ],
+              [
+                9,
+                121.212
+              ],
+              [
+                10,
+                533.437
+              ],
+              [
+                11,
+                83.689
+              ],
+              [
+                12,
+                118.954
+              ],
+              [
+                13,
+                119.811
+              ],
+              [
+                14,
+                154.137
+              ]
+            ]
+          },
+          {
+            "piloto": "Oliver BEARMAN",
+            "piloto_id": "openf1:87",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.686
+              ],
+              [
+                3,
+                147.635
+              ],
+              [
+                4,
+                143.065
+              ],
+              [
+                5,
+                84.716
+              ],
+              [
+                6,
+                130.974
+              ],
+              [
+                7,
+                330.281
+              ],
+              [
+                8,
+                84.564
+              ],
+              [
+                9,
+                95.78
+              ],
+              [
+                10,
+                432.445
+              ],
+              [
+                11,
+                84.343
+              ],
+              [
+                12,
+                135.885
+              ],
+              [
+                13,
+                142.447
+              ],
+              [
+                14,
+                84.385
+              ],
+              [
+                15,
+                103.326
+              ],
+              [
+                16,
+                301.682
+              ],
+              [
+                17,
+                112.985
+              ],
+              [
+                18,
+                148.674
+              ]
+            ]
+          },
+          {
+            "piloto": "Gabriel BORTOLETO",
+            "piloto_id": "openf1:5",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.231
+              ],
+              [
+                3,
+                151.771
+              ],
+              [
+                4,
+                125.239
+              ],
+              [
+                5,
+                84.276
+              ],
+              [
+                6,
+                120.929
+              ],
+              [
+                7,
+                763.425
+              ],
+              [
+                8,
+                83.58
+              ],
+              [
+                9,
+                132.227
+              ],
+              [
+                10,
+                153.483
+              ],
+              [
+                11,
+                91.414
+              ],
+              [
+                12,
+                334.621
+              ],
+              [
+                13,
+                122.311
+              ],
+              [
+                14,
+                136.761
+              ]
+            ]
+          },
+          {
+            "piloto": "Alexander ALBON",
+            "piloto_id": "openf1:23",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                85.784
+              ],
+              [
+                3,
+                134.848
+              ],
+              [
+                4,
+                112.256
+              ],
+              [
+                5,
+                105.139
+              ],
+              [
+                6,
+                85.931
+              ],
+              [
+                7,
+                113.567
+              ],
+              [
+                8,
+                166.822
+              ],
+              [
+                9,
+                624.349
+              ],
+              [
+                10,
+                85.321
+              ],
+              [
+                11,
+                141.411
+              ],
+              [
+                12,
+                406.569
+              ],
+              [
+                13,
+                86.111
+              ],
+              [
+                14,
+                122.496
+              ],
+              [
+                15,
+                149.352
+              ]
+            ]
+          }
+        ],
+        "estrategias": [
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 10,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 9
+              },
+              {
+                "inicio": 15,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 14
+              },
+              {
+                "inicio": 18,
+                "fim": 20,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 21,
+                "fim": 23,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 24,
+                "fim": 26,
+                "composto": "SOFT",
+                "idade": 6
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 13,
+                "fim": 20,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 15,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 9
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 8,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 9,
+                "fim": 11,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 16,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 16,
+                "fim": 22,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 13,
+                "fim": 13,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 14,
+                "fim": 16,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 17,
+                "fim": 20,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 1
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 4
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 7
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 16,
+                "fim": 18,
+                "composto": "SOFT",
+                "idade": 6
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 1,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 2,
+                "fim": 2,
+                "composto": "SOFT",
+                "idade": 1
+              },
+              {
+                "inicio": 3,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 2
+              },
+              {
+                "inicio": 4,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 5,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 6,
+                "fim": 8,
+                "composto": "SOFT",
+                "idade": 5
+              },
+              {
+                "inicio": 9,
+                "fim": 11,
+                "composto": "SOFT",
+                "idade": 8
+              },
+              {
+                "inicio": 12,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 15,
+                "fim": 22,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 11,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 12,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 5
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 5,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 6,
+                "fim": 7,
+                "composto": "SOFT",
+                "idade": 5
+              },
+              {
+                "inicio": 8,
+                "fim": 13,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 14,
+                "fim": 16,
+                "composto": "SOFT",
+                "idade": 7
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 11,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 12,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 6
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 7,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 8,
+                "fim": 10,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 11,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 10,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 11,
+                "fim": 13,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 14,
+                "fim": 20,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 15,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 18,
+                "fim": 20,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 21,
+                "fim": 23,
+                "composto": "SOFT",
+                "idade": 14
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 6
+              },
+              {
+                "inicio": 15,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 18,
+                "fim": 22,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 7,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 8,
+                "fim": 8,
+                "composto": "SOFT",
+                "idade": 7
+              },
+              {
+                "inicio": 9,
+                "fim": 11,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 3
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 8,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 9,
+                "fim": 10,
+                "composto": "SOFT",
+                "idade": 8
+              },
+              {
+                "inicio": 11,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 14,
+                "composto": "SOFT",
+                "idade": 6
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 19,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "modalidade": "Practice 3",
+            "session_key": 11423,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 8,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 9,
+                "fim": 17,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          }
+        ],
+        "paradas": [
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 7,
+            "duracao_s": 49.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 4,
+            "duracao_s": 50.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 10,
+            "duracao_s": 234.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 4,
+            "duracao_s": 24.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 4,
+            "duracao_s": 45.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 4,
+            "duracao_s": 23.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 4,
+            "duracao_s": 34.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 4,
+            "duracao_s": 29.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 4,
+            "duracao_s": 23.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 2,
+            "duracao_s": 1399.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 6,
+            "duracao_s": 428.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 15,
+            "duracao_s": 32.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 4,
+            "duracao_s": 22.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 4,
+            "duracao_s": 264.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 4,
+            "duracao_s": 301.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 7,
+            "duracao_s": 42.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 3,
+            "duracao_s": 130.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 7,
+            "duracao_s": 24.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 7,
+            "duracao_s": 378.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 7,
+            "duracao_s": 37.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 9,
+            "duracao_s": 31.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 7,
+            "duracao_s": 226.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 7,
+            "duracao_s": 217.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 7,
+            "duracao_s": 263.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 7,
+            "duracao_s": 239.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 7,
+            "duracao_s": 240.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 8,
+            "duracao_s": 59.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 6,
+            "duracao_s": 262.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 9,
+            "duracao_s": 327.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 7,
+            "duracao_s": 645.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 8,
+            "duracao_s": 564.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 7,
+            "duracao_s": 458.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 9,
+            "duracao_s": 555.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 8,
+            "duracao_s": 172.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 18,
+            "duracao_s": 624.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 7,
+            "duracao_s": 786.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 13,
+            "duracao_s": 50.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 12,
+            "duracao_s": 424.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 4,
+            "duracao_s": 757.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 7,
+            "duracao_s": 663.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 10,
+            "duracao_s": 435.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 10,
+            "duracao_s": 342.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 13,
+            "duracao_s": 312.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 11,
+            "duracao_s": 413.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 10,
+            "duracao_s": 756.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 9,
+            "duracao_s": 855.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 9,
+            "duracao_s": 530.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 15,
+            "duracao_s": 197.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 13,
+            "duracao_s": 474.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 21,
+            "duracao_s": 30.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 15,
+            "duracao_s": 32.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 14,
+            "duracao_s": 268.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 15,
+            "duracao_s": 261.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 13,
+            "duracao_s": 24.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 10,
+            "duracao_s": 42.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 13,
+            "duracao_s": 48.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 16,
+            "duracao_s": 25.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 10,
+            "duracao_s": 251.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 11,
+            "duracao_s": 622.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 14,
+            "duracao_s": 34.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 18,
+            "duracao_s": 35.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 10,
+            "duracao_s": 494.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 11,
+            "duracao_s": 383.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 12,
+            "duracao_s": 385.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 10,
+            "duracao_s": 31.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 10,
+            "duracao_s": 433.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 18,
+            "duracao_s": 37.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 17,
+            "duracao_s": 123.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 12,
+            "duracao_s": 297.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 12,
+            "duracao_s": 219.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 24,
+            "duracao_s": 224.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 15,
+            "duracao_s": 266.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 21,
+            "duracao_s": 26.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 14,
+            "duracao_s": 278.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 16,
+            "duracao_s": 172.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 12,
+            "duracao_s": 265.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "provider": "openf1",
+          "endpoint": "sessions",
+          "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:02.441269Z",
+          "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "race_control",
+          "url": "https://api.openf1.org/v1/race_control?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:10.445611Z",
+          "sha256": "199cc6ea3d572aef0779515695c184db15382a4f6119ac81f7c0b9d69ff6c441"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "drivers",
+          "url": "https://api.openf1.org/v1/drivers?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:18.446624Z",
+          "sha256": "2090aa1fc64eae6241396ec16a9af2b1d829d43e107780424b281df08680c0f1"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "session_result",
+          "url": "https://api.openf1.org/v1/session_result?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:26.380997Z",
+          "sha256": "dda18185c61f74421cd022cc19aa5d19dc6fb118bf6f3ba4e6074fa1926d414e"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "weather",
+          "url": "https://api.openf1.org/v1/weather?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:34.576130Z",
+          "sha256": "3323ef76d2641c90bc3a724f4d2761a42c53c00a9d52881a42aaf337309e8ae3"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "laps",
+          "url": "https://api.openf1.org/v1/laps?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:42.871282Z",
+          "sha256": "30dcbe4eac68a2e5d9fa48aa6961506d64dc388082324de52f089de4b25010f7"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "stints",
+          "url": "https://api.openf1.org/v1/stints?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:50.536797Z",
+          "sha256": "305d81e65351d183cb0ea5a749231c81f645f426bd3570da4b0450a82ec9134c"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "pit",
+          "url": "https://api.openf1.org/v1/pit?session_key=11423",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:58.497426Z",
+          "sha256": "617470b2cfc6b424606356b2593b132d22b0a95b54604f4ee2825537426a9c2d"
+        }
+      ]
     },
     {
       "session_key": 11424,
       "nome": "Qualifying",
       "inicio_utc": "2026-11-28T18:00:00+00:00",
       "fim_programado_utc": "2026-11-28T19:00:00+00:00",
-      "estado": "aguardando_sessao",
-      "fontes": []
+      "estado": "dados_recebidos",
+      "cobertura": {
+        "race_control": 23,
+        "drivers": 22,
+        "session_result": 22,
+        "weather": 76,
+        "laps": 276,
+        "stints": 92,
+        "pit": 92
+      },
+      "encerramento_observado_utc": "2026-11-28T19:00:00.144000+00:00",
+      "tempos": [
+        {
+          "numero": 63,
+          "piloto_id": "russell",
+          "piloto": "George RUSSELL",
+          "equipe": "Mercedes",
+          "posicao": 1,
+          "duracao": [
+            82.557,
+            82.079,
+            81.695
+          ],
+          "gap": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "voltas": 12,
+          "q1": 82.557,
+          "q2": 82.079,
+          "q3": 81.695
+        },
+        {
+          "numero": 12,
+          "piloto_id": "antonelli",
+          "piloto": "Kimi ANTONELLI",
+          "equipe": "Mercedes",
+          "posicao": 2,
+          "duracao": [
+            82.708,
+            82.373,
+            81.823
+          ],
+          "gap": [
+            0.151,
+            0.294,
+            0.128
+          ],
+          "voltas": 15,
+          "q1": 82.708,
+          "q2": 82.373,
+          "q3": 81.823
+        },
+        {
+          "numero": 1,
+          "piloto_id": "norris",
+          "piloto": "Lando NORRIS",
+          "equipe": "McLaren",
+          "posicao": 3,
+          "duracao": [
+            82.993,
+            82.54,
+            82.175
+          ],
+          "gap": [
+            0.436,
+            0.461,
+            0.48
+          ],
+          "voltas": 15,
+          "q1": 82.993,
+          "q2": 82.54,
+          "q3": 82.175
+        },
+        {
+          "numero": 81,
+          "piloto_id": "piastri",
+          "piloto": "Oscar PIASTRI",
+          "equipe": "McLaren",
+          "posicao": 4,
+          "duracao": [
+            83.165,
+            82.615,
+            82.245
+          ],
+          "gap": [
+            0.608,
+            0.536,
+            0.55
+          ],
+          "voltas": 15,
+          "q1": 83.165,
+          "q2": 82.615,
+          "q3": 82.245
+        },
+        {
+          "numero": 6,
+          "piloto_id": "hadjar",
+          "piloto": "Isack HADJAR",
+          "equipe": "Red Bull Racing",
+          "posicao": 5,
+          "duracao": [
+            82.858,
+            82.344,
+            82.291
+          ],
+          "gap": [
+            0.301,
+            0.265,
+            0.596
+          ],
+          "voltas": 12,
+          "q1": 82.858,
+          "q2": 82.344,
+          "q3": 82.291
+        },
+        {
+          "numero": 3,
+          "piloto_id": "max_verstappen",
+          "piloto": "Max VERSTAPPEN",
+          "equipe": "Red Bull Racing",
+          "posicao": 6,
+          "duracao": [
+            82.833,
+            82.435,
+            82.332
+          ],
+          "gap": [
+            0.276,
+            0.356,
+            0.637
+          ],
+          "voltas": 12,
+          "q1": 82.833,
+          "q2": 82.435,
+          "q3": 82.332
+        },
+        {
+          "numero": 16,
+          "piloto_id": "leclerc",
+          "piloto": "Charles LECLERC",
+          "equipe": "Ferrari",
+          "posicao": 7,
+          "duracao": [
+            83.369,
+            83.005,
+            82.955
+          ],
+          "gap": [
+            0.812,
+            0.926,
+            1.26
+          ],
+          "voltas": 18,
+          "q1": 83.369,
+          "q2": 83.005,
+          "q3": 82.955
+        },
+        {
+          "numero": 41,
+          "piloto_id": "arvid_lindblad",
+          "piloto": "Arvid LINDBLAD",
+          "equipe": "Racing Bulls",
+          "posicao": 8,
+          "duracao": [
+            83.438,
+            83.071,
+            83.032
+          ],
+          "gap": [
+            0.881,
+            0.992,
+            1.337
+          ],
+          "voltas": 15,
+          "q1": 83.438,
+          "q2": 83.071,
+          "q3": 83.032
+        },
+        {
+          "numero": 44,
+          "piloto_id": "hamilton",
+          "piloto": "Lewis HAMILTON",
+          "equipe": "Ferrari",
+          "posicao": 9,
+          "duracao": [
+            83.55,
+            83.118,
+            83.108
+          ],
+          "gap": [
+            0.993,
+            1.039,
+            1.413
+          ],
+          "voltas": 18,
+          "q1": 83.55,
+          "q2": 83.118,
+          "q3": 83.108
+        },
+        {
+          "numero": 30,
+          "piloto_id": "lawson",
+          "piloto": "Liam LAWSON",
+          "equipe": "Racing Bulls",
+          "posicao": 10,
+          "duracao": [
+            84.1,
+            83.127,
+            83.134
+          ],
+          "gap": [
+            1.543,
+            1.048,
+            1.439
+          ],
+          "voltas": 15,
+          "q1": 84.1,
+          "q2": 83.127,
+          "q3": 83.134
+        },
+        {
+          "numero": 87,
+          "piloto_id": "bearman",
+          "piloto": "Oliver BEARMAN",
+          "equipe": "Haas F1 Team",
+          "posicao": 11,
+          "duracao": [
+            83.819,
+            83.367,
+            null
+          ],
+          "gap": [
+            1.262,
+            1.288,
+            null
+          ],
+          "voltas": 12,
+          "q1": 83.819,
+          "q2": 83.367,
+          "q3": null
+        },
+        {
+          "numero": 10,
+          "piloto_id": "gasly",
+          "piloto": "Pierre GASLY",
+          "equipe": "Alpine",
+          "posicao": 12,
+          "duracao": [
+            83.675,
+            83.568,
+            null
+          ],
+          "gap": [
+            1.118,
+            1.489,
+            null
+          ],
+          "voltas": 12,
+          "q1": 83.675,
+          "q2": 83.568,
+          "q3": null
+        },
+        {
+          "numero": 5,
+          "piloto_id": "bortoleto",
+          "piloto": "Gabriel BORTOLETO",
+          "equipe": "Audi",
+          "posicao": 13,
+          "duracao": [
+            83.985,
+            83.654,
+            null
+          ],
+          "gap": [
+            1.428,
+            1.575,
+            null
+          ],
+          "voltas": 12,
+          "q1": 83.985,
+          "q2": 83.654,
+          "q3": null
+        },
+        {
+          "numero": 43,
+          "piloto_id": "colapinto",
+          "piloto": "Franco COLAPINTO",
+          "equipe": "Alpine",
+          "posicao": 14,
+          "duracao": [
+            84.274,
+            83.659,
+            null
+          ],
+          "gap": [
+            1.717,
+            1.58,
+            null
+          ],
+          "voltas": 12,
+          "q1": 84.274,
+          "q2": 83.659,
+          "q3": null
+        },
+        {
+          "numero": 51,
+          "piloto_id": null,
+          "piloto": "Rafael CAMARA",
+          "equipe": "Haas F1 Team",
+          "posicao": 15,
+          "duracao": [
+            84.026,
+            83.863,
+            null
+          ],
+          "gap": [
+            1.469,
+            1.784,
+            null
+          ],
+          "voltas": 15,
+          "q1": 84.026,
+          "q2": 83.863,
+          "q3": null
+        },
+        {
+          "numero": 27,
+          "piloto_id": "hulkenberg",
+          "piloto": "Nico HULKENBERG",
+          "equipe": "Audi",
+          "posicao": 16,
+          "duracao": [
+            83.867,
+            83.899,
+            null
+          ],
+          "gap": [
+            1.31,
+            1.82,
+            null
+          ],
+          "voltas": 12,
+          "q1": 83.867,
+          "q2": 83.899,
+          "q3": null
+        },
+        {
+          "numero": 55,
+          "piloto_id": "sainz",
+          "piloto": "Carlos SAINZ",
+          "equipe": "Williams",
+          "posicao": 17,
+          "duracao": [
+            84.37,
+            null,
+            null
+          ],
+          "gap": [
+            1.813,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 84.37,
+          "q2": null,
+          "q3": null
+        },
+        {
+          "numero": 23,
+          "piloto_id": "albon",
+          "piloto": "Alexander ALBON",
+          "equipe": "Williams",
+          "posicao": 18,
+          "duracao": [
+            84.552,
+            null,
+            null
+          ],
+          "gap": [
+            1.995,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 84.552,
+          "q2": null,
+          "q3": null
+        },
+        {
+          "numero": 14,
+          "piloto_id": "alonso",
+          "piloto": "Fernando ALONSO",
+          "equipe": "Aston Martin",
+          "posicao": 19,
+          "duracao": [
+            84.71,
+            null,
+            null
+          ],
+          "gap": [
+            2.153,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 84.71,
+          "q2": null,
+          "q3": null
+        },
+        {
+          "numero": 18,
+          "piloto_id": "stroll",
+          "piloto": "Lance STROLL",
+          "equipe": "Aston Martin",
+          "posicao": 20,
+          "duracao": [
+            85.25,
+            null,
+            null
+          ],
+          "gap": [
+            2.693,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 85.25,
+          "q2": null,
+          "q3": null
+        },
+        {
+          "numero": 77,
+          "piloto_id": "bottas",
+          "piloto": "Valtteri BOTTAS",
+          "equipe": "Cadillac",
+          "posicao": 21,
+          "duracao": [
+            85.363,
+            null,
+            null
+          ],
+          "gap": [
+            2.806,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 85.363,
+          "q2": null,
+          "q3": null
+        },
+        {
+          "numero": 11,
+          "piloto_id": "perez",
+          "piloto": "Sergio PEREZ",
+          "equipe": "Cadillac",
+          "posicao": 22,
+          "duracao": [
+            85.799,
+            null,
+            null
+          ],
+          "gap": [
+            3.242,
+            null,
+            null
+          ],
+          "voltas": 9,
+          "q1": 85.799,
+          "q2": null,
+          "q3": null
+        }
+      ],
+      "dados_descritivos": {
+        "voltas_por_piloto": [
+          {
+            "piloto": "Valtteri BOTTAS",
+            "piloto_id": "openf1:77",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                86.16
+              ],
+              [
+                3,
+                107.004
+              ],
+              [
+                4,
+                228.644
+              ],
+              [
+                5,
+                85.363
+              ],
+              [
+                6,
+                103.302
+              ],
+              [
+                7,
+                234.885
+              ],
+              [
+                8,
+                85.426
+              ],
+              [
+                9,
+                139.837
+              ]
+            ]
+          },
+          {
+            "piloto": "Lance STROLL",
+            "piloto_id": "openf1:18",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                85.948
+              ],
+              [
+                3,
+                120.458
+              ],
+              [
+                4,
+                221.836
+              ],
+              [
+                5,
+                85.259
+              ],
+              [
+                6,
+                101.737
+              ],
+              [
+                7,
+                264.961
+              ],
+              [
+                8,
+                85.25
+              ],
+              [
+                9,
+                104.413
+              ]
+            ]
+          },
+          {
+            "piloto": "Sergio PEREZ",
+            "piloto_id": "openf1:11",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                86.098
+              ],
+              [
+                3,
+                105.895
+              ],
+              [
+                4,
+                218.172
+              ],
+              [
+                5,
+                86.251
+              ],
+              [
+                6,
+                102.395
+              ],
+              [
+                7,
+                244.939
+              ],
+              [
+                8,
+                85.799
+              ],
+              [
+                9,
+                115.041
+              ]
+            ]
+          },
+          {
+            "piloto": "Fernando ALONSO",
+            "piloto_id": "openf1:14",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.934
+              ],
+              [
+                3,
+                113.008
+              ],
+              [
+                4,
+                224.694
+              ],
+              [
+                5,
+                84.814
+              ],
+              [
+                6,
+                105.406
+              ],
+              [
+                7,
+                282.758
+              ],
+              [
+                8,
+                84.71
+              ],
+              [
+                9,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Carlos SAINZ",
+            "piloto_id": "openf1:55",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.621
+              ],
+              [
+                3,
+                111.357
+              ],
+              [
+                4,
+                224.75
+              ],
+              [
+                5,
+                84.913
+              ],
+              [
+                6,
+                132.472
+              ],
+              [
+                7,
+                253.946
+              ],
+              [
+                8,
+                84.37
+              ],
+              [
+                9,
+                116.414
+              ]
+            ]
+          },
+          {
+            "piloto": "Alexander ALBON",
+            "piloto_id": "openf1:23",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.689
+              ],
+              [
+                3,
+                111.787
+              ],
+              [
+                4,
+                225.379
+              ],
+              [
+                5,
+                87.224
+              ],
+              [
+                6,
+                106.341
+              ],
+              [
+                7,
+                278.765
+              ],
+              [
+                8,
+                84.552
+              ],
+              [
+                9,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Rafael CAMARA",
+            "piloto_id": "openf1:51",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.799
+              ],
+              [
+                3,
+                116.973
+              ],
+              [
+                4,
+                160.229
+              ],
+              [
+                5,
+                84.503
+              ],
+              [
+                6,
+                127.734
+              ],
+              [
+                7,
+                271.826
+              ],
+              [
+                8,
+                84.026
+              ],
+              [
+                9,
+                112.092
+              ],
+              [
+                10,
+                592.376
+              ],
+              [
+                11,
+                84.491
+              ],
+              [
+                12,
+                107.514
+              ],
+              [
+                13,
+                338.127
+              ],
+              [
+                14,
+                83.863
+              ],
+              [
+                15,
+                112.07
+              ]
+            ]
+          },
+          {
+            "piloto": "Charles LECLERC",
+            "piloto_id": "openf1:16",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.468
+              ],
+              [
+                3,
+                114.555
+              ],
+              [
+                4,
+                215.668
+              ],
+              [
+                5,
+                83.369
+              ],
+              [
+                6,
+                110.03
+              ],
+              [
+                7,
+                1068.623
+              ],
+              [
+                8,
+                83.005
+              ],
+              [
+                9,
+                128.479
+              ],
+              [
+                10,
+                297.626
+              ],
+              [
+                11,
+                89.811
+              ],
+              [
+                12,
+                111.446
+              ],
+              [
+                13,
+                518.893
+              ],
+              [
+                14,
+                83.288
+              ],
+              [
+                15,
+                102.537
+              ],
+              [
+                16,
+                298.742
+              ],
+              [
+                17,
+                82.955
+              ],
+              [
+                18,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Lewis HAMILTON",
+            "piloto_id": "openf1:44",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.55
+              ],
+              [
+                3,
+                136.181
+              ],
+              [
+                4,
+                192.376
+              ],
+              [
+                5,
+                83.881
+              ],
+              [
+                6,
+                110.204
+              ],
+              [
+                7,
+                1067.488
+              ],
+              [
+                8,
+                83.118
+              ],
+              [
+                9,
+                117.388
+              ],
+              [
+                10,
+                308.124
+              ],
+              [
+                11,
+                83.167
+              ],
+              [
+                12,
+                117.821
+              ],
+              [
+                13,
+                518.632
+              ],
+              [
+                14,
+                83.727
+              ],
+              [
+                15,
+                103.938
+              ],
+              [
+                16,
+                321.342
+              ],
+              [
+                17,
+                83.108
+              ],
+              [
+                18,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Max VERSTAPPEN",
+            "piloto_id": "openf1:3",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                82.833
+              ],
+              [
+                3,
+                129.651
+              ],
+              [
+                4,
+                1326.325
+              ],
+              [
+                5,
+                82.435
+              ],
+              [
+                6,
+                113.116
+              ],
+              [
+                7,
+                1039.47
+              ],
+              [
+                8,
+                82.399
+              ],
+              [
+                9,
+                107.985
+              ],
+              [
+                10,
+                321.987
+              ],
+              [
+                11,
+                82.332
+              ],
+              [
+                12,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Isack HADJAR",
+            "piloto_id": "openf1:6",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                82.858
+              ],
+              [
+                3,
+                119.078
+              ],
+              [
+                4,
+                1336.051
+              ],
+              [
+                5,
+                82.344
+              ],
+              [
+                6,
+                110.131
+              ],
+              [
+                7,
+                1042.893
+              ],
+              [
+                8,
+                82.357
+              ],
+              [
+                9,
+                104.954
+              ],
+              [
+                10,
+                325.554
+              ],
+              [
+                11,
+                82.291
+              ],
+              [
+                12,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Kimi ANTONELLI",
+            "piloto_id": "openf1:12",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                82.708
+              ],
+              [
+                3,
+                138.199
+              ],
+              [
+                4,
+                1196.697
+              ],
+              [
+                5,
+                82.373
+              ],
+              [
+                6,
+                112.069
+              ],
+              [
+                7,
+                300.401
+              ],
+              [
+                8,
+                82.521
+              ],
+              [
+                9,
+                101.245
+              ],
+              [
+                10,
+                615.424
+              ],
+              [
+                11,
+                81.87
+              ],
+              [
+                12,
+                106.251
+              ],
+              [
+                13,
+                246.339
+              ],
+              [
+                14,
+                81.823
+              ],
+              [
+                15,
+                108.58
+              ]
+            ]
+          },
+          {
+            "piloto": "Lando NORRIS",
+            "piloto_id": "openf1:1",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.091
+              ],
+              [
+                3,
+                117.041
+              ],
+              [
+                4,
+                367.73
+              ],
+              [
+                5,
+                82.993
+              ],
+              [
+                6,
+                112.394
+              ],
+              [
+                7,
+                731.147
+              ],
+              [
+                8,
+                82.54
+              ],
+              [
+                9,
+                131.426
+              ],
+              [
+                10,
+                988.659
+              ],
+              [
+                11,
+                82.292
+              ],
+              [
+                12,
+                107.092
+              ],
+              [
+                13,
+                279.706
+              ],
+              [
+                14,
+                82.175
+              ],
+              [
+                15,
+                115.075
+              ]
+            ]
+          },
+          {
+            "piloto": "George RUSSELL",
+            "piloto_id": "openf1:63",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                82.557
+              ],
+              [
+                3,
+                115.675
+              ],
+              [
+                4,
+                1210.839
+              ],
+              [
+                5,
+                82.079
+              ],
+              [
+                6,
+                113.528
+              ],
+              [
+                7,
+                1102.079
+              ],
+              [
+                8,
+                81.695
+              ],
+              [
+                9,
+                109.659
+              ],
+              [
+                10,
+                237.679
+              ],
+              [
+                11,
+                81.714
+              ],
+              [
+                12,
+                121.789
+              ]
+            ]
+          },
+          {
+            "piloto": "Oscar PIASTRI",
+            "piloto_id": "openf1:81",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.165
+              ],
+              [
+                3,
+                120.403
+              ],
+              [
+                4,
+                296.675
+              ],
+              [
+                5,
+                83.367
+              ],
+              [
+                6,
+                122.657
+              ],
+              [
+                7,
+                747.679
+              ],
+              [
+                8,
+                82.615
+              ],
+              [
+                9,
+                111.753
+              ],
+              [
+                10,
+                1026.094
+              ],
+              [
+                11,
+                82.329
+              ],
+              [
+                12,
+                103.614
+              ],
+              [
+                13,
+                276.716
+              ],
+              [
+                14,
+                82.245
+              ],
+              [
+                15,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Arvid LINDBLAD",
+            "piloto_id": "openf1:41",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.438
+              ],
+              [
+                3,
+                136.991
+              ],
+              [
+                4,
+                351.01
+              ],
+              [
+                5,
+                83.628
+              ],
+              [
+                6,
+                108.552
+              ],
+              [
+                7,
+                632.719
+              ],
+              [
+                8,
+                83.28
+              ],
+              [
+                9,
+                108.349
+              ],
+              [
+                10,
+                304.5
+              ],
+              [
+                11,
+                83.071
+              ],
+              [
+                12,
+                110.867
+              ],
+              [
+                13,
+                1064.579
+              ],
+              [
+                14,
+                83.032
+              ],
+              [
+                15,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Liam LAWSON",
+            "piloto_id": "openf1:30",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.1
+              ],
+              [
+                3,
+                118.349
+              ],
+              [
+                4,
+                367.275
+              ],
+              [
+                5,
+                84.176
+              ],
+              [
+                6,
+                105.973
+              ],
+              [
+                7,
+                645.747
+              ],
+              [
+                8,
+                83.352
+              ],
+              [
+                9,
+                105.53
+              ],
+              [
+                10,
+                297.004
+              ],
+              [
+                11,
+                83.127
+              ],
+              [
+                12,
+                106.77
+              ],
+              [
+                13,
+                1067.538
+              ],
+              [
+                14,
+                83.134
+              ],
+              [
+                15,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Pierre GASLY",
+            "piloto_id": "openf1:10",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.427
+              ],
+              [
+                3,
+                123.636
+              ],
+              [
+                4,
+                319.953
+              ],
+              [
+                5,
+                83.675
+              ],
+              [
+                6,
+                116.794
+              ],
+              [
+                7,
+                687.744
+              ],
+              [
+                8,
+                84.196
+              ],
+              [
+                9,
+                102.806
+              ],
+              [
+                10,
+                254.355
+              ],
+              [
+                11,
+                83.568
+              ],
+              [
+                12,
+                117.513
+              ]
+            ]
+          },
+          {
+            "piloto": "Franco COLAPINTO",
+            "piloto_id": "openf1:43",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.544
+              ],
+              [
+                3,
+                122.711
+              ],
+              [
+                4,
+                315.795
+              ],
+              [
+                5,
+                84.274
+              ],
+              [
+                6,
+                115.057
+              ],
+              [
+                7,
+                688.958
+              ],
+              [
+                8,
+                84.511
+              ],
+              [
+                9,
+                105.737
+              ],
+              [
+                10,
+                251.729
+              ],
+              [
+                11,
+                83.659
+              ],
+              [
+                12,
+                113.421
+              ]
+            ]
+          },
+          {
+            "piloto": "Gabriel BORTOLETO",
+            "piloto_id": "openf1:5",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                83.985
+              ],
+              [
+                3,
+                117.477
+              ],
+              [
+                4,
+                366.721
+              ],
+              [
+                5,
+                84.055
+              ],
+              [
+                6,
+                119.628
+              ],
+              [
+                7,
+                652.133
+              ],
+              [
+                8,
+                83.738
+              ],
+              [
+                9,
+                114.794
+              ],
+              [
+                10,
+                250.221
+              ],
+              [
+                11,
+                83.654
+              ],
+              [
+                12,
+                135.886
+              ]
+            ]
+          },
+          {
+            "piloto": "Nico HULKENBERG",
+            "piloto_id": "openf1:27",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.202
+              ],
+              [
+                3,
+                112.86
+              ],
+              [
+                4,
+                303.204
+              ],
+              [
+                5,
+                83.867
+              ],
+              [
+                6,
+                114.1
+              ],
+              [
+                7,
+                599.339
+              ],
+              [
+                8,
+                84.446
+              ],
+              [
+                9,
+                102.962
+              ],
+              [
+                10,
+                341.349
+              ],
+              [
+                11,
+                83.899
+              ],
+              [
+                12,
+                113.515
+              ]
+            ]
+          },
+          {
+            "piloto": "Oliver BEARMAN",
+            "piloto_id": "openf1:87",
+            "voltas": [
+              [
+                1,
+                null
+              ],
+              [
+                2,
+                84.027
+              ],
+              [
+                3,
+                115.564
+              ],
+              [
+                4,
+                305.027
+              ],
+              [
+                5,
+                83.819
+              ],
+              [
+                6,
+                117.523
+              ],
+              [
+                7,
+                606.093
+              ],
+              [
+                8,
+                83.88
+              ],
+              [
+                9,
+                123.578
+              ],
+              [
+                10,
+                320.915
+              ],
+              [
+                11,
+                83.367
+              ],
+              [
+                12,
+                111.45
+              ]
+            ]
+          }
+        ],
+        "estrategias": [
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 16,
+                "fim": 18,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 16,
+                "fim": 18,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 3
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 13,
+                "fim": 15,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Qualifying",
+            "session_key": 11424,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 3,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 4,
+                "fim": 6,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 7,
+                "fim": 9,
+                "composto": "SOFT",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 12,
+                "composto": "SOFT",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          }
+        ],
+        "paradas": [
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 1,
+            "duracao_s": null,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 4,
+            "duracao_s": 62.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 4,
+            "duracao_s": 135.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 4,
+            "duracao_s": 123.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 4,
+            "duracao_s": 139.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 4,
+            "duracao_s": 122.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 4,
+            "duracao_s": 118.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 4,
+            "duracao_s": 120.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 4,
+            "duracao_s": 117.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 4,
+            "duracao_s": 115.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 4,
+            "duracao_s": 203.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 7,
+            "duracao_s": 146.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 4,
+            "duracao_s": 272.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 7,
+            "duracao_s": 151.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 4,
+            "duracao_s": 209.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 4,
+            "duracao_s": 225.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 4,
+            "duracao_s": 220.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 4,
+            "duracao_s": 213.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 7,
+            "duracao_s": 168.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 7,
+            "duracao_s": 198.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 4,
+            "duracao_s": 269.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 4,
+            "duracao_s": 270.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 7,
+            "duracao_s": 185.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 7,
+            "duracao_s": 174.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 4,
+            "duracao_s": 270.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 7,
+            "duracao_s": 180.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 7,
+            "duracao_s": 513.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 10,
+            "duracao_s": 502.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 7,
+            "duracao_s": 514.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 4,
+            "duracao_s": 1116.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 4,
+            "duracao_s": 1112.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 4,
+            "duracao_s": 1235.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 4,
+            "duracao_s": 1230.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 7,
+            "duracao_s": 523.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 7,
+            "duracao_s": 959.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 7,
+            "duracao_s": 965.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 7,
+            "duracao_s": 549.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 7,
+            "duracao_s": 646.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 7,
+            "duracao_s": 587.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 7,
+            "duracao_s": 590.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 7,
+            "duracao_s": 630.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 7,
+            "duracao_s": 553.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 7,
+            "duracao_s": 207.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 10,
+            "duracao_s": 247.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 10,
+            "duracao_s": 158.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 10,
+            "duracao_s": 154.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 13,
+            "duracao_s": 240.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 10,
+            "duracao_s": 241.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 10,
+            "duracao_s": 207.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 10,
+            "duracao_s": 199.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 10,
+            "duracao_s": 209.8,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 10,
+            "duracao_s": 204.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 10,
+            "duracao_s": 160.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 7,
+            "duracao_s": 946.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 7,
+            "duracao_s": 947.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 13,
+            "duracao_s": 421.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 13,
+            "duracao_s": 421.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 10,
+            "duracao_s": 924.6,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 10,
+            "duracao_s": 914.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 10,
+            "duracao_s": 528.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 7,
+            "duracao_s": 1009.7,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 13,
+            "duracao_s": 156.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 10,
+            "duracao_s": 143.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 13,
+            "duracao_s": 176.4,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 16,
+            "duracao_s": 198.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 13,
+            "duracao_s": 181.0,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 10,
+            "duracao_s": 223.1,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 10,
+            "duracao_s": 227.5,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 16,
+            "duracao_s": 221.2,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "volta": 13,
+            "duracao_s": 965.3,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 13,
+            "duracao_s": 966.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          }
+        ]
+      },
+      "fontes": [
+        {
+          "provider": "openf1",
+          "endpoint": "sessions",
+          "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:14:02.441269Z",
+          "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "race_control",
+          "url": "https://api.openf1.org/v1/race_control?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:06.379747Z",
+          "sha256": "1f34759a505ed052075841bfaadf8053f1f36fab83a2596b86e6389b45e73ab8"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "drivers",
+          "url": "https://api.openf1.org/v1/drivers?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:14.446879Z",
+          "sha256": "30c4dac156757efd7886e57d2078d956074c3d944f158f586cbec6d8cea64e03"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "session_result",
+          "url": "https://api.openf1.org/v1/session_result?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:22.383045Z",
+          "sha256": "4f8556d176405d4d2fbcd5d9ee49298d012154fd67f5f830ade157660d1bd0a3"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "weather",
+          "url": "https://api.openf1.org/v1/weather?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:30.498120Z",
+          "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "laps",
+          "url": "https://api.openf1.org/v1/laps?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:38.852867Z",
+          "sha256": "e956f4c328fd41c22d361a1d8543feab9ce657b104789f8577515813fe499e3f"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "stints",
+          "url": "https://api.openf1.org/v1/stints?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:46.539564Z",
+          "sha256": "c70c6d9c23c6249689791f55b731c470c1ac9853c327a5a75870e491e717f4f7"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "pit",
+          "url": "https://api.openf1.org/v1/pit?session_key=11424",
+          "status": 200,
+          "obtido_em_utc": "2026-11-28T21:15:54.537695Z",
+          "sha256": "c5944e7f8caaf65555ff2acbecbfe4f421cac154d01e77b02e69344e60d22e4d"
+        }
+      ]
     },
     {
       "session_key": 11428,
