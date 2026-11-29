@@ -10,6 +10,11 @@
       2026,
       21,
       "vegas"
+    ],
+    [
+      2026,
+      22,
+      "losail"
     ]
   ],
   "max_attempts": 4,
@@ -303,6 +308,261 @@
           "team_id": "cadillac"
         }
       ]
+    },
+    {
+      "identity": [
+        2026,
+        22,
+        "losail"
+      ],
+      "source": {
+        "file": "reports/catar_preparacao_20261129/sources/entry-list.pdf",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+        "sha256": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
+        "obtido_em_utc": "2026-11-29T06:11:56.032265+00:00",
+        "document_type": "entry_list"
+      },
+      "absent_driver_ids": [
+        "ocon"
+      ],
+      "required_entries": [
+        {
+          "car_number": 81,
+          "literal_names": [
+            [
+              "Oscar",
+              "Piastri"
+            ]
+          ],
+          "team_id": "mclaren"
+        },
+        {
+          "car_number": 1,
+          "literal_names": [
+            [
+              "Lando",
+              "Norris"
+            ]
+          ],
+          "team_id": "mclaren"
+        },
+        {
+          "car_number": 63,
+          "literal_names": [
+            [
+              "George",
+              "Russell"
+            ]
+          ],
+          "team_id": "mercedes"
+        },
+        {
+          "car_number": 12,
+          "literal_names": [
+            [
+              "Kimi",
+              "Antonelli"
+            ],
+            [
+              "Andrea Kimi",
+              "Antonelli"
+            ]
+          ],
+          "team_id": "mercedes"
+        },
+        {
+          "car_number": 3,
+          "literal_names": [
+            [
+              "Max",
+              "Verstappen"
+            ]
+          ],
+          "team_id": "red_bull"
+        },
+        {
+          "car_number": 6,
+          "literal_names": [
+            [
+              "Isack",
+              "Hadjar"
+            ]
+          ],
+          "team_id": "red_bull"
+        },
+        {
+          "car_number": 16,
+          "literal_names": [
+            [
+              "Charles",
+              "Leclerc"
+            ]
+          ],
+          "team_id": "ferrari"
+        },
+        {
+          "car_number": 44,
+          "literal_names": [
+            [
+              "Lewis",
+              "Hamilton"
+            ]
+          ],
+          "team_id": "ferrari"
+        },
+        {
+          "car_number": 23,
+          "literal_names": [
+            [
+              "Alexander",
+              "Albon"
+            ]
+          ],
+          "team_id": "williams"
+        },
+        {
+          "car_number": 55,
+          "literal_names": [
+            [
+              "Carlos",
+              "Sainz"
+            ]
+          ],
+          "team_id": "williams"
+        },
+        {
+          "car_number": 41,
+          "literal_names": [
+            [
+              "Arvid",
+              "Lindblad"
+            ]
+          ],
+          "team_id": "rb"
+        },
+        {
+          "car_number": 30,
+          "literal_names": [
+            [
+              "Liam",
+              "Lawson"
+            ]
+          ],
+          "team_id": "rb"
+        },
+        {
+          "car_number": 18,
+          "literal_names": [
+            [
+              "Lance",
+              "Stroll"
+            ]
+          ],
+          "team_id": "aston_martin"
+        },
+        {
+          "car_number": 14,
+          "literal_names": [
+            [
+              "Fernando",
+              "Alonso"
+            ]
+          ],
+          "team_id": "aston_martin"
+        },
+        {
+          "car_number": 51,
+          "literal_names": [
+            [
+              "Rafael",
+              "Camara"
+            ],
+            [
+              "Rafael",
+              "Câmara"
+            ]
+          ],
+          "team_id": "haas"
+        },
+        {
+          "car_number": 87,
+          "literal_names": [
+            [
+              "Oliver",
+              "Bearman"
+            ]
+          ],
+          "team_id": "haas"
+        },
+        {
+          "car_number": 27,
+          "literal_names": [
+            [
+              "Nico",
+              "Hulkenberg"
+            ],
+            [
+              "Nico",
+              "Hülkenberg"
+            ]
+          ],
+          "team_id": "audi"
+        },
+        {
+          "car_number": 5,
+          "literal_names": [
+            [
+              "Gabriel",
+              "Bortoleto"
+            ]
+          ],
+          "team_id": "audi"
+        },
+        {
+          "car_number": 10,
+          "literal_names": [
+            [
+              "Pierre",
+              "Gasly"
+            ]
+          ],
+          "team_id": "alpine"
+        },
+        {
+          "car_number": 43,
+          "literal_names": [
+            [
+              "Franco",
+              "Colapinto"
+            ]
+          ],
+          "team_id": "alpine"
+        },
+        {
+          "car_number": 11,
+          "literal_names": [
+            [
+              "Sergio",
+              "Perez"
+            ],
+            [
+              "Sergio",
+              "Pérez"
+            ]
+          ],
+          "team_id": "cadillac"
+        },
+        {
+          "car_number": 77,
+          "literal_names": [
+            [
+              "Valtteri",
+              "Bottas"
+            ]
+          ],
+          "team_id": "cadillac"
+        }
+      ]
     }
   ],
   "p1_events": [
@@ -317,6 +577,11 @@
       2026,
       21,
       "vegas"
+    ],
+    [
+      2026,
+      22,
+      "losail"
     ]
   ]
 }

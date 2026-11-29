@@ -163,6 +163,9 @@ def render_times(state, results=()):
 def render_strategies(state):
     if not state:
         return False
+    if (state.get('temporada'),state.get('rodada'),state.get('circuito_id')) == (2026,22,'losail'):
+        st.info('Catar 2026: C1 duro, C2 médio e C3 macio. Limite de 27 voltas por jogo de pneus; a prova exige pelo menos duas paradas, segundo a Pirelli.')
+        st.markdown('[Comunicado da Pirelli · Catar 2026](https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/)')
     sessions = [s for s in state['sessoes'] if s.get('dados_descritivos')]
     if not sessions:
         st.info('Pneus e paradas serão mostrados após a corrida, quando publicados pela fonte.')

@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -53,6 +54,22 @@ class PostQualifyingTests(unittest.TestCase):
                 diretorio='reports/operacao_2026/emissoes/auto-prospectivo-interlagos-test', modo='PROSPECTIVO'),
             directories=['data/operacao_2026/snapshots/auto-interlagos-test',
                          'reports/operacao_2026/emissoes/auto-prospectivo-interlagos-test'])
+
+    def test_source_gate_byte_stderr_keeps_original_failure_and_diagnostics(self):
+        self.observed()
+        failure = subprocess.CalledProcessError(1, ['git', 'ls-files'], stderr=b'untracked event configuration\n')
+        with patch.object(pq, 'source_control', side_effect=failure), \
+             patch.object(pq.fontes, 'coletar_snapshot') as collect:
+            with self.assertRaises(subprocess.CalledProcessError) as caught:
+                pq.prepare(self.root, self.config, self.state, self.now)
+        self.assertIs(caught.exception, failure)
+        collect.assert_not_called()
+        attempts = json.loads((self.base/'attempts.json').read_text())
+        self.assertEqual(attempts, [dict(utc=self.now.isoformat(), status='blocked', error_type='CalledProcessError')])
+        errors = list(self.base.glob('*-error.txt'))
+        self.assertEqual(len(errors), 1)
+        self.assertIn('untracked event configuration', errors[0].read_text())
+        self.assertFalse((self.base/'prepared.json').exists())
 
     def test_projection_failure_preserves_registry_and_previous_public_asset(self):
         registry = self.root/pq.REGISTRY
@@ -679,6 +696,46 @@ class VegasForecastTests(unittest.TestCase):
             race['time'] = '04:00:00Z'
             pq.validate_schedule_snapshot(self.root, self.event, 'fixture')
 
+
+
+class QatarForecastTests(unittest.TestCase):
+    def setUp(self):
+        self.event = weekend.load_event(ROOT/'operacao2026/eventos/catar2026.json')
+        self.payload = json.loads((ROOT/'reports/catar_preparacao_20261129/sources/qualifying-preflight.json').read_text())
+        self.now = datetime(2026, 11, 29, 7, tzinfo=timezone.utc)
+
+    def review(self, payload):
+        with patch.object(pq.fontes, 'ler_snapshot', return_value=({}, {'classificacao': [(None, payload)]})):
+            return pq.review_forecast_roster(ROOT, self.event, 'qatar-review-test', now=self.now)
+
+    def test_official_qatar_roster_matches_all_22_canonical_entries(self):
+        self.assertIn([2026,22,'losail'], pq.policy(ROOT)['full_roster_required'])
+        result = self.review(self.payload)
+        self.assertEqual(result['status'], 'verified')
+        self.assertEqual(len(result['admitted_entries']), 22)
+        ids = {r['driver_id'] for r in result['admitted_entries']}
+        self.assertIn('rafael_camara', ids)
+        self.assertNotIn('ocon', ids)
+
+    def test_entry_list_footnote_is_not_a_car_number(self):
+        payload = deepcopy(self.payload)
+        rows = payload['MRData']['RaceTable']['Races'][0]['QualifyingResults']
+        next(r for r in rows if r['Driver']['driverId']=='alonso')['number'] = '141'
+        with self.assertRaisesRegex(ValueError, 'absent or ambiguous'):
+            self.review(payload)
+
+    def test_fp1_only_entry_cannot_join_the_qualifying_population(self):
+        payload = deepcopy(self.payload)
+        rows = payload['MRData']['RaceTable']['Races'][0]['QualifyingResults']
+        extra = deepcopy(rows[-1]);extra['number']='34';extra['Driver']['driverId']='jak_crawford';rows.append(extra)
+        with self.assertRaisesRegex(ValueError, '22 distinct'):
+            self.review(payload)
+
+    def test_a_different_race_cannot_unlock_qatar(self):
+        payload = deepcopy(self.payload)
+        payload['MRData']['RaceTable']['Races'][0]['round']='21'
+        with self.assertRaisesRegex(ValueError, 'another event'):
+            self.review(payload)
 
 
 if __name__=='__main__':unittest.main()

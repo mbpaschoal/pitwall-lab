@@ -1,2 +1,5 @@
 # Preserve CSV bytes and hashes / Preserve bytes e hashes dos CSVs.
 *.csv -text whitespace=cr-at-eol
+
+# Publisher HTML captures retain original bytes; inspect their recorded source URLs.
+reports/catar_carros_20261129/sources/*.html -text -diff

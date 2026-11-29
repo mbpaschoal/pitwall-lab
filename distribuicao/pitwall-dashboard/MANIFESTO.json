@@ -1,12 +1,12 @@
 {
-  "apresentacao_build_sha256": "b303fb8d5982943b511d5ef39e6f19ca9e1cf1ddef0f5dbb430587d93f339421",
+  "apresentacao_build_sha256": "a027a2028e841e29d6e85465a64e1a93d98b0ff205eb5f4663a6a213173a7e61",
   "arquivos": [
     {
       "caminho": ".gitattributes",
       "fonte": ".gitattributes",
       "modo": "copia",
-      "sha256_destino": "5d7223fd5f5b46aa93a318bd9f3fc971575111d3b7de01628a676c479737ae1e",
-      "sha256_origem": "5d7223fd5f5b46aa93a318bd9f3fc971575111d3b7de01628a676c479737ae1e"
+      "sha256_destino": "91037987f68fb0d17b25780ec1bb3b1875d2b3c6397d99eb709d366648ff9533",
+      "sha256_origem": "91037987f68fb0d17b25780ec1bb3b1875d2b3c6397d99eb709d366648ff9533"
     },
     {
       "caminho": ".gitignore",
@@ -41,16 +41,16 @@
       "fonte": "CHANGELOG.en.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "a5ad9f91276d0f93e091f1bc6657acaa663116cdee1d219a15b141169e442cda",
-      "sha256_origem": "25f6d6565074eb44c8f7bdc13c0c984ecf55a12553b4cd0bf4a4df2ad62bdd71"
+      "sha256_destino": "fd82d99a0b19a5243e488c369aa371e9f2474189873e69b339d53ffd4934b7e1",
+      "sha256_origem": "b0cececf7b00f25c7bfb9142c3151e30b538dc6d2876c27f5f423d13d3c56ac3"
     },
     {
       "caminho": "CHANGELOG.md",
       "fonte": "CHANGELOG.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "f3e3319b9b854b8faea8c264ea8f35b240e91b9c19a5269a2694707d48467737",
-      "sha256_origem": "e275a373fc1e00b9b0539c25331092059ac641c8869e726d0d72523fc46d8576"
+      "sha256_destino": "60b123d6e15b00e119b6f6697c6b781e9c12bf68bd3753146ab085e6d218d4c9",
+      "sha256_origem": "4c20b2ad331b87af6a5b9bd2f27864956845879072868765c491d448187cd922"
     },
     {
       "caminho": "FONTES_E_DADOS.md",
@@ -98,8 +98,8 @@
       "caminho": "VERSION",
       "fonte": "VERSION",
       "modo": "copia",
-      "sha256_destino": "cc014eca572a53b62ab853583e4b3690e0a6742433356e87bb48ae8596bc21e7",
-      "sha256_origem": "cc014eca572a53b62ab853583e4b3690e0a6742433356e87bb48ae8596bc21e7"
+      "sha256_destino": "40471ad2b34af139f8df215f6981ee52079ded0ec2c0bd6c556bbf940a2312ad",
+      "sha256_origem": "40471ad2b34af139f8df215f6981ee52079ded0ec2c0bd6c556bbf940a2312ad"
     },
     {
       "caminho": "acervo_dashboard_dados.py",
@@ -2704,8 +2704,8 @@
       "caminho": "frontend_assets/car_comparison_2026.json",
       "fonte": "frontend_assets/car_comparison_2026.json",
       "modo": "copia",
-      "sha256_destino": "4bdaae27a399625883b54071f605f8917ef5ee6b7073a653ce060a4118021ca7",
-      "sha256_origem": "4bdaae27a399625883b54071f605f8917ef5ee6b7073a653ce060a4118021ca7"
+      "sha256_destino": "a5ca46cdc64cebf6497f34e2afbf4cd6c4ff93588310b7ce74a228053af53167",
+      "sha256_origem": "a5ca46cdc64cebf6497f34e2afbf4cd6c4ff93588310b7ce74a228053af53167"
     },
     {
       "caminho": "frontend_assets/complemento_fontes_v1.json",
@@ -2781,8 +2781,8 @@
       "caminho": "frontend_assets/operacao_fim_semana.json",
       "fonte": "frontend_assets/operacao_fim_semana.json",
       "modo": "copia",
-      "sha256_destino": "5d8f3a58055a7034badf122128b15bf1e507b98ed10e9f120e040a088ff02865",
-      "sha256_origem": "5d8f3a58055a7034badf122128b15bf1e507b98ed10e9f120e040a088ff02865"
+      "sha256_destino": "7d7927db803ddd9e046acb491bc4044f5f80e1ae8b71becb1a4246093aad0a86",
+      "sha256_origem": "7d7927db803ddd9e046acb491bc4044f5f80e1ae8b71becb1a4246093aad0a86"
     },
     {
       "caminho": "frontend_assets/paineis_editoriais.json",
@@ -2837,8 +2837,8 @@
       "caminho": "frontend_assets/race_weekend.json",
       "fonte": "frontend_assets/race_weekend.json",
       "modo": "copia",
-      "sha256_destino": "6ed7bda6d22248116b0444323d05978c5318b4f92cfba9b3a76de21fb93de680",
-      "sha256_origem": "6ed7bda6d22248116b0444323d05978c5318b4f92cfba9b3a76de21fb93de680"
+      "sha256_destino": "b943c7f3b26aa81acc2d0ae4e1571ea4eff04edab36b1b43a8115dc463666dac",
+      "sha256_origem": "b943c7f3b26aa81acc2d0ae4e1571ea4eff04edab36b1b43a8115dc463666dac"
     },
     {
       "caminho": "frontend_assets/revisao_identidade_pilotos_v1.json",
@@ -2900,15 +2900,15 @@
       "caminho": "pitwall/dashboard/archive_views.py",
       "fonte": "pitwall/dashboard/archive_views.py",
       "modo": "copia",
-      "sha256_destino": "0e681c9aa326ddc8f5bc63fe4d46a49d8a4fc4dc78ca010cee5c544d582cc2c3",
-      "sha256_origem": "0e681c9aa326ddc8f5bc63fe4d46a49d8a4fc4dc78ca010cee5c544d582cc2c3"
+      "sha256_destino": "08b65977f6411c51a16578b8401012304de6892a6478466f567b54a5aea71909",
+      "sha256_origem": "08b65977f6411c51a16578b8401012304de6892a6478466f567b54a5aea71909"
     },
     {
       "caminho": "pitwall/dashboard/car_views.py",
       "fonte": "pitwall/dashboard/car_views.py",
       "modo": "copia",
-      "sha256_destino": "a9d4be1989c6cfc7eb94db5306b241039ddcf5aa7a38019ee09af4037db3a928",
-      "sha256_origem": "a9d4be1989c6cfc7eb94db5306b241039ddcf5aa7a38019ee09af4037db3a928"
+      "sha256_destino": "bf187669633ed96a8f958c9b8c995126b8892194cdcc814523b0e97ddfc12d91",
+      "sha256_origem": "bf187669633ed96a8f958c9b8c995126b8892194cdcc814523b0e97ddfc12d91"
     },
     {
       "caminho": "pitwall/dashboard/components.py",
@@ -3061,8 +3061,8 @@
       "caminho": "pitwall/dashboard/weekend_views.py",
       "fonte": "pitwall/dashboard/weekend_views.py",
       "modo": "copia",
-      "sha256_destino": "923edf4a7b9e2db993656ab13153331ded345d5746465063617655db1abc0b53",
-      "sha256_origem": "923edf4a7b9e2db993656ab13153331ded345d5746465063617655db1abc0b53"
+      "sha256_destino": "6afa5fcb0b6c1bccf8af43226621342395ae7944f49f8653c7767d1291f993f3",
+      "sha256_origem": "6afa5fcb0b6c1bccf8af43226621342395ae7944f49f8653c7767d1291f993f3"
     },
     {
       "caminho": "pitwall/data/__init__.py",
@@ -3082,8 +3082,8 @@
       "caminho": "pitwall/data/car_comparison.py",
       "fonte": "pitwall/data/car_comparison.py",
       "modo": "copia",
-      "sha256_destino": "5bf81d1682a44668cb23cf47479938c931da969111ee8ebb10cfb9dadeb1ab60",
-      "sha256_origem": "5bf81d1682a44668cb23cf47479938c931da969111ee8ebb10cfb9dadeb1ab60"
+      "sha256_destino": "0c052f303086dd3313a3e753ad99d254c36be1dc58f681cf0c7a77c824528898",
+      "sha256_origem": "0c052f303086dd3313a3e753ad99d254c36be1dc58f681cf0c7a77c824528898"
     },
     {
       "caminho": "pitwall/data/circuit_history.py",
@@ -3208,8 +3208,8 @@
       "caminho": "pitwall/i18n/en.json",
       "fonte": "pitwall/i18n/en.json",
       "modo": "copia",
-      "sha256_destino": "24d92d217c9e297e40ed70d647b9d6d8210f9fb4155f262c08376f2a34dc6bd4",
-      "sha256_origem": "24d92d217c9e297e40ed70d647b9d6d8210f9fb4155f262c08376f2a34dc6bd4"
+      "sha256_destino": "c853427f97efa118e7d596e7c8088a3de6670fdc729e67f4022fb83dbc2ab7c9",
+      "sha256_origem": "c853427f97efa118e7d596e7c8088a3de6670fdc729e67f4022fb83dbc2ab7c9"
     },
     {
       "caminho": "pitwall/i18n/streamlit.py",
@@ -8780,8 +8780,8 @@
       "caminho": "tests/test_car_comparison.py",
       "fonte": "tests/test_car_comparison.py",
       "modo": "copia",
-      "sha256_destino": "29cc32826cac348c986001e359f290ab91a70231f42d556936fab3a265d3f142",
-      "sha256_origem": "29cc32826cac348c986001e359f290ab91a70231f42d556936fab3a265d3f142"
+      "sha256_destino": "872096351045217e8df0f6761a39f998d88816e03991cfed733c7d4553e9ded1",
+      "sha256_origem": "872096351045217e8df0f6761a39f998d88816e03991cfed733c7d4553e9ded1"
     },
     {
       "caminho": "tests/test_complemento_idade_publico.py",
@@ -8920,8 +8920,8 @@
       "caminho": "tests/test_weekend_ui.py",
       "fonte": "tests/test_weekend_ui.py",
       "modo": "copia",
-      "sha256_destino": "b4049498fcbdcb5446d28ac9c9913f718f9a597728a15c4716824b36ae354125",
-      "sha256_origem": "b4049498fcbdcb5446d28ac9c9913f718f9a597728a15c4716824b36ae354125"
+      "sha256_destino": "ee7e255369e7e96541be700ee7c83df9b27340637e8df54fe03284f2122797d8",
+      "sha256_origem": "ee7e255369e7e96541be700ee7c83df9b27340637e8df54fe03284f2122797d8"
     }
   ],
   "baseline_cientifico_commit": "05eec0b70b24abf9a68dae45aac36730eefb5bc5",
@@ -9006,5 +9006,5 @@
       "sha256": "4d342773a31fd693d90d6079855297fea167eafa1e9f40e301194da1e52b3c52"
     }
   ],
-  "versao_produto": "0.20.5"
+  "versao_produto": "0.20.6"
 }

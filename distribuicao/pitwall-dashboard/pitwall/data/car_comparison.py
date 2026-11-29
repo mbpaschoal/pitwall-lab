@@ -38,6 +38,11 @@ def validate(asset):
         teams=event.get('teams',[])
         if len(teams)!=11 or {x.get('team_id') for x in teams}!=set(TEAMS):
             raise CarDataError('A cobertura das equipes está incompleta.')
+        if event.get('race_result_status') == 'not_observed':
+            if event['source'].get('race_url') is not None or any(
+                    d.get(field) is not None for team in teams for d in team['drivers']
+                    for field in ('race_position', 'race_status', 'race_points')):
+                raise CarDataError('Resultados não observados da corrida devem permanecer ausentes.')
         for team in teams:
             for variant in ('q1','q1_no_flags'):
                 metric=team[variant];value=metric['gap_percent']

@@ -1,0 +1,234 @@
+{
+  "schema": "pitwall-recorded-forecast-browser-v1",
+  "base": "http://127.0.0.1:8529",
+  "identity": [
+    2026,
+    21,
+    "vegas"
+  ],
+  "version": "0.20.6",
+  "source_asset_sha256": "6ed7bda6d22248116b0444323d05978c5318b4f92cfba9b3a76de21fb93de680",
+  "emission_sha256": "f893c0b4ff78b39476071771d37700b7e9bdc9c37a3a4dfeacdfe6104b42173b",
+  "acceptance_deadline_utc": null,
+  "protocol": "Fresh context for each engine, viewport and language; all 22 plotted values checked against stored probabilities; native cards revealed before details.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T06:51:54.799Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81,3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77,5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:51:57.378Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T06:51:57.412Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81.3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77.5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:00.028Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T06:52:00.066Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81,3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77,5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:02.600Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T06:52:02.629Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81.3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77.5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:05.231Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T06:52:05.966Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81,3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77,5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:08.697Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T06:52:08.803Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81.3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77.5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:11.698Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T06:52:11.803Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81,3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77,5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:14.506Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T06:52:14.606Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "max_verstappen",
+          "team": "red_bull",
+          "percent": "81.3%"
+        },
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "77.5%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "37.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T06:52:17.305Z",
+      "pageerrors": []
+    }
+  ],
+  "status": "passed",
+  "completed_at_utc": "2026-11-29T06:52:17.318Z"
+}

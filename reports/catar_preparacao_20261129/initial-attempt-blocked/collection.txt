@@ -1,0 +1,60 @@
+{"provider": "jolpica", "endpoint": "calendar", "status": 200, "bytes": 14289}
+{"provider": "openf1", "endpoint": "sessions", "status": 200, "bytes": 48130, "registros": 131}
+{"provider": "openf1", "endpoint": "sessions", "status": 200, "bytes": 1803, "registros": 5}
+{"provider": "openf1", "endpoint": "race_control", "status": 200, "bytes": 13378, "registros": 49}
+{"provider": "openf1", "endpoint": "drivers", "status": 200, "bytes": 8871, "registros": 22}
+{"provider": "openf1", "endpoint": "session_result", "status": 200, "bytes": 3721, "registros": 22}
+{"provider": "openf1", "endpoint": "weather", "status": 200, "bytes": 17712, "registros": 82}
+{"provider": "openf1", "endpoint": "laps", "status": 200, "bytes": 288983, "registros": 591}
+{"provider": "openf1", "endpoint": "stints", "status": 200, "bytes": 16546, "registros": 114}
+{"provider": "openf1", "endpoint": "pit", "status": 200, "bytes": 20544, "registros": 114}
+{"provider": "openf1", "endpoint": "race_control", "status": 200, "bytes": 22493, "registros": 89}
+{"provider": "openf1", "endpoint": "drivers", "status": 200, "bytes": 9024, "registros": 22}
+{"provider": "openf1", "endpoint": "session_result", "status": 200, "bytes": 3723, "registros": 22}
+{"provider": "openf1", "endpoint": "weather", "status": 200, "bytes": 20886, "registros": 97}
+{"provider": "openf1", "endpoint": "laps", "status": 200, "bytes": 307810, "registros": 632}
+{"provider": "openf1", "endpoint": "stints", "status": 200, "bytes": 17424, "registros": 120}
+{"provider": "openf1", "endpoint": "pit", "status": 200, "bytes": 21726, "registros": 120}
+{"provider": "openf1", "endpoint": "race_control", "status": 200, "bytes": 6852, "registros": 26}
+{"provider": "openf1", "endpoint": "drivers", "status": 200, "bytes": 9024, "registros": 22}
+{"provider": "openf1", "endpoint": "session_result", "status": 200, "bytes": 3718, "registros": 22}
+{"provider": "openf1", "endpoint": "weather", "status": 200, "bytes": 17704, "registros": 82}
+{"provider": "openf1", "endpoint": "laps", "status": 200, "bytes": 193232, "registros": 395}
+{"provider": "openf1", "endpoint": "stints", "status": 200, "bytes": 14092, "registros": 98}
+{"provider": "openf1", "endpoint": "pit", "status": 200, "bytes": 17666, "registros": 98}
+{"provider": "openf1", "endpoint": "race_control", "status": 200, "bytes": 6143, "registros": 23}
+{"provider": "openf1", "endpoint": "drivers", "status": 200, "bytes": 9024, "registros": 22}
+{"provider": "openf1", "endpoint": "session_result", "status": 200, "bytes": 4309, "registros": 22}
+{"provider": "openf1", "endpoint": "weather", "status": 200, "bytes": 16413, "registros": 76}
+{"provider": "openf1", "endpoint": "laps", "status": 200, "bytes": 134365, "registros": 276}
+{"provider": "openf1", "endpoint": "stints", "status": 200, "bytes": 13192, "registros": 92}
+{"provider": "openf1", "endpoint": "pit", "status": 200, "bytes": 16626, "registros": 92}
+{"provider": "open-meteo", "endpoint": "forecast", "status": 200, "bytes": 2982}
+Traceback (most recent call last):
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/post_qualifying.py", line 429, in prepare
+    source = source_control(root, event_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/post_qualifying.py", line 41, in source_control
+    subprocess.run(['git', 'ls-files', '--error-unmatch', '--', *names], cwd=root,
+  File "/Users/MBPaschoal/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'ls-files', '--error-unmatch', '--', 'operacao2026/post_qualifying.py', 'operacao2026/forecast_policy.json', 'data/operacao_2026/fins_de_semana/configuracoes/losail-2026.json', 'reports/catar_preparacao_20261129/sources/entry-list.pdf']' returned non-zero exit status 1.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/cloud.py", line 291, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/cloud.py", line 284, in main
+    result=collect()
+           ^^^^^^^^^
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/cloud.py", line 205, in collect
+    forecast = prepare(root, path, state, forecast_now)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pitwall-qatar-20261129/operacao2026/post_qualifying.py", line 476, in prepare
+    detail += '\n' + error.stderr
+              ~~~~~^~~~~~~~~~~~~~
+TypeError: can only concatenate str (not "bytes") to str

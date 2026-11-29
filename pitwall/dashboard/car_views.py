@@ -71,11 +71,14 @@ def comparison(event,no_flags):
                                 'Cobertura':translate('Comparável') if eligible else reason})
         st.dataframe(pd.DataFrame(drivers),hide_index=True,width='stretch')
     with st.expander('Resultados da corrida'):
-        st.caption('Posição, pontos e abandono são resultados observados; não representam uma medida de ritmo ou de ganho do carro. Sprints não entram nesta tabela.')
-        rows=[{'Equipe':t['name'],'Piloto':d['name'],'Posição':d['race_position'],
-               'Resultado':d['race_status'],'Pontos':d['race_points']} for t in event['teams'] for d in t['drivers']]
-        st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
-        st.markdown(source_link('Resultado oficial da corrida',event['source']['race_url']))
+        if event.get('race_result_status') == 'not_observed':
+            st.info('A classificação está disponível. Os resultados da corrida ainda não foram observados.')
+        else:
+            st.caption('Posição, pontos e abandono são resultados observados; não representam uma medida de ritmo ou de ganho do carro. Sprints não entram nesta tabela.')
+            rows=[{'Equipe':t['name'],'Piloto':d['name'],'Posição':d['race_position'],
+                   'Resultado':d['race_status'],'Pontos':d['race_points']} for t in event['teams'] for d in t['drivers']]
+            st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
+            st.markdown(source_link('Resultado oficial da corrida',event['source']['race_url']))
 
 
 def evolution(asset,event,no_flags):
@@ -159,6 +162,9 @@ def updates(asset,event):
         elif declaration['components']:
             rows=[{'Componente na fonte':c['component_original'],'Grupo':CATEGORIES[c['category']],
                    'Motivo declarado':purpose(c['declared_purpose_original'])} for c in declaration['components']]
+            if any(c.get('geometric_change_original') for c in declaration['components']):
+                for row,component in zip(rows,declaration['components']):
+                    row['Alteração divulgada']=component.get('geometric_change_original') or translate('Indisponível')
             st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
         else:
             st.info('Há uma declaração disponível, mas os componentes ainda não foram extraídos com segurança. Consulte a fonte original.')

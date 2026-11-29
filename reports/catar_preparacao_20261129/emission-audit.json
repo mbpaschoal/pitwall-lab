@@ -1,0 +1,56 @@
+{
+  "schema": "pitwall-qatar-emission-audit-v1",
+  "status": "passed",
+  "scope": "local immutable emission and projection; not public-host acceptance",
+  "checked_at_utc": "2026-11-29T08:22:46.217727+00:00",
+  "identity": [
+    2026,
+    22,
+    "losail"
+  ],
+  "declaration": {
+    "temporada": 2026,
+    "rodada": 22,
+    "circuito_id": "losail",
+    "snapshot": "auto-losail-20261129T082201688271Z",
+    "diretorio": "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z",
+    "modo": "PROSPECTIVO"
+  },
+  "frozen_files_unchanged": 26,
+  "previous_registry_entries_preserved": 3,
+  "drivers": 22,
+  "probability_sha256": "5305cac7e024248971f022bf9a163761c83aab5ce65f978c3462b8befc7fd738",
+  "manifest_sha256": "49103bd71216873aee11e14a5d99c282b16aa4a169b3386fc7b20397122cf510",
+  "emitted_at_utc": "2026-11-29T08:22:20.318640Z",
+  "cutoff_utc": "2026-11-29T08:22:19.538968Z",
+  "publication_deadline_utc": "2026-11-29T15:00:00+00:00",
+  "attempts": [
+    {
+      "utc": "2026-11-29T06:22:00.674446+00:00",
+      "status": "blocked",
+      "error_type": "CalledProcessError"
+    },
+    {
+      "utc": "2026-11-29T08:22:01.688271+00:00",
+      "status": "prepared"
+    }
+  ],
+  "artwork_coverage": {
+    "required_for_forecast": false,
+    "drivers_checked": 22,
+    "verified_driver_pairs": 21,
+    "missing": [
+      {
+        "driver_id": "rafael_camara",
+        "team_id": "haas",
+        "poses": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "status": "partial"
+  },
+  "target_or_future_results_used": false
+}
