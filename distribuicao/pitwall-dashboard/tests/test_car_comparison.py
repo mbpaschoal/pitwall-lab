@@ -188,6 +188,15 @@ class InterfaceTests(unittest.TestCase):
                       if lang=='pt' else 'Qualifying is available. Race results have not been observed yet.')
             self.assertTrue(any(i.value==expected for i in at.info))
 
+    def test_qatar_audi_shows_the_published_change_in_both_languages(self):
+        for lang in ('pt','en'):
+            at=self.app(lang,gp=22)
+            at.radio(key='car_view').set_value('Alterações').run()
+            at.selectbox(key='car_update_team').set_value('audi').run()
+            self.assertFalse(at.exception)
+            column='Alteração divulgada' if lang=='pt' else 'Published change'
+            self.assertEqual(at.dataframe[0].value[column].tolist(),['Updated front brake duct deflector'])
+
     def test_team_selection_survives_view_and_language_changes(self):
         at=self.app()
         at.radio(key='car_view').set_value('Evolução').run()

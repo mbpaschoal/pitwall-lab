@@ -1,5 +1,5 @@
 {
-  "apresentacao_build_sha256": "053c3211ba38711d5ef2f521e6cc5c2b3e62dd7d893383b36fc72c0d15cf33e1",
+  "apresentacao_build_sha256": "b89a23c2446a83a9d49c7eaf4902ba36b7ac70c94127ffbc5ff55df09ee132c0",
   "arquivos": [
     {
       "caminho": ".gitattributes",
@@ -41,16 +41,16 @@
       "fonte": "CHANGELOG.en.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "fefb6c3957e231cc5a9562a6d9cdf96a86d356579003da3a062bdfd5ce25fb53",
-      "sha256_origem": "76f1322f5e5b0eed87a75f6fd0b0a18dbec8c12f6b02ea8b00aa6c52d7671884"
+      "sha256_destino": "76c705f002a398d2ac3b2c9650f211f07af3ced3f71f596a0a7b8f95ffc84fc1",
+      "sha256_origem": "17a5d89e56511ae4c2fa322740080986b2b609f590680a7c1f09ed7f2fe1ec79"
     },
     {
       "caminho": "CHANGELOG.md",
       "fonte": "CHANGELOG.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "608d7496771bd553738a34a248291315365d2fe6c31971d7ab127070f4e2dce7",
-      "sha256_origem": "1c3b512fe61befb709c9020a80a593fed10c776fc942a94c890ededda862a406"
+      "sha256_destino": "964268691de50f2d541aece56d1b354ddb91a101a345f2d1c57388c72930c229",
+      "sha256_origem": "fdf7dc4f42868159e212acdbac36358046aa5f0315a3874ddffe061d35d9e4a0"
     },
     {
       "caminho": "FONTES_E_DADOS.md",
@@ -2900,15 +2900,15 @@
       "caminho": "pitwall/dashboard/archive_views.py",
       "fonte": "pitwall/dashboard/archive_views.py",
       "modo": "copia",
-      "sha256_destino": "0e681c9aa326ddc8f5bc63fe4d46a49d8a4fc4dc78ca010cee5c544d582cc2c3",
-      "sha256_origem": "0e681c9aa326ddc8f5bc63fe4d46a49d8a4fc4dc78ca010cee5c544d582cc2c3"
+      "sha256_destino": "08b65977f6411c51a16578b8401012304de6892a6478466f567b54a5aea71909",
+      "sha256_origem": "08b65977f6411c51a16578b8401012304de6892a6478466f567b54a5aea71909"
     },
     {
       "caminho": "pitwall/dashboard/car_views.py",
       "fonte": "pitwall/dashboard/car_views.py",
       "modo": "copia",
-      "sha256_destino": "8eded4487b5eb152b42e8c0e994b651259f0fb42b12500a86bc522629feba867",
-      "sha256_origem": "8eded4487b5eb152b42e8c0e994b651259f0fb42b12500a86bc522629feba867"
+      "sha256_destino": "bf187669633ed96a8f958c9b8c995126b8892194cdcc814523b0e97ddfc12d91",
+      "sha256_origem": "bf187669633ed96a8f958c9b8c995126b8892194cdcc814523b0e97ddfc12d91"
     },
     {
       "caminho": "pitwall/dashboard/components.py",
@@ -3208,8 +3208,8 @@
       "caminho": "pitwall/i18n/en.json",
       "fonte": "pitwall/i18n/en.json",
       "modo": "copia",
-      "sha256_destino": "eb93f7ef145fb03296221c8056aa0b6f58f1ed45c8f810afaf4d21cd671cf48f",
-      "sha256_origem": "eb93f7ef145fb03296221c8056aa0b6f58f1ed45c8f810afaf4d21cd671cf48f"
+      "sha256_destino": "c853427f97efa118e7d596e7c8088a3de6670fdc729e67f4022fb83dbc2ab7c9",
+      "sha256_origem": "c853427f97efa118e7d596e7c8088a3de6670fdc729e67f4022fb83dbc2ab7c9"
     },
     {
       "caminho": "pitwall/i18n/streamlit.py",
@@ -8780,8 +8780,8 @@
       "caminho": "tests/test_car_comparison.py",
       "fonte": "tests/test_car_comparison.py",
       "modo": "copia",
-      "sha256_destino": "a62bd1f8e5b50a0a0665fd4a20ca7a29af2b6db2e8ee61dc74a5e3f857abaad9",
-      "sha256_origem": "a62bd1f8e5b50a0a0665fd4a20ca7a29af2b6db2e8ee61dc74a5e3f857abaad9"
+      "sha256_destino": "872096351045217e8df0f6761a39f998d88816e03991cfed733c7d4553e9ded1",
+      "sha256_origem": "872096351045217e8df0f6761a39f998d88816e03991cfed733c7d4553e9ded1"
     },
     {
       "caminho": "tests/test_complemento_idade_publico.py",
