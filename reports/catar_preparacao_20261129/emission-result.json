@@ -1,0 +1,219 @@
+{
+  "started_at_utc": "2026-11-29T08:22:01.687990+00:00",
+  "completed_at_utc": "2026-11-29T08:22:21.083917+00:00",
+  "identity": [
+    2026,
+    22,
+    "losail"
+  ],
+  "forecast": {
+    "status": "prepared",
+    "identity": [
+      2026,
+      22,
+      "losail"
+    ],
+    "race_start_utc": "2026-11-29T16:00:00+00:00",
+    "automation_source": {
+      "commit": "5f36ff23e40fb45ea51fb8a4af23fb9872795516",
+      "sha256": {
+        "operacao2026/post_qualifying.py": "056a437a7a29deaf193a0442e942f29c6c2a85e5044de6b6c07f1a86c6d13d2d",
+        "operacao2026/forecast_policy.json": "371995ff4e1d912e5acc80f30bacc7fd8990aec35433824e8fb52069aca78ef0",
+        "operacao2026/eventos/catar2026.json": "87a39170b67190ae81b490680aecfe72a18a3b64a8210ec16a5490090bb95a2f",
+        "reports/catar_preparacao_20261129/sources/entry-list.pdf": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b"
+      }
+    },
+    "roster_review": {
+      "status": "verified",
+      "identity": [
+        2026,
+        22,
+        "losail"
+      ],
+      "source": {
+        "file": "reports/catar_preparacao_20261129/sources/entry-list.pdf",
+        "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+        "sha256": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
+        "obtido_em_utc": "2026-11-29T06:11:56.032265+00:00",
+        "document_type": "entry_list"
+      },
+      "admitted_entries": [
+        {
+          "driver_id": "piastri",
+          "team_id": "mclaren"
+        },
+        {
+          "driver_id": "norris",
+          "team_id": "mclaren"
+        },
+        {
+          "driver_id": "russell",
+          "team_id": "mercedes"
+        },
+        {
+          "driver_id": "antonelli",
+          "team_id": "mercedes"
+        },
+        {
+          "driver_id": "max_verstappen",
+          "team_id": "red_bull"
+        },
+        {
+          "driver_id": "hadjar",
+          "team_id": "red_bull"
+        },
+        {
+          "driver_id": "leclerc",
+          "team_id": "ferrari"
+        },
+        {
+          "driver_id": "hamilton",
+          "team_id": "ferrari"
+        },
+        {
+          "driver_id": "albon",
+          "team_id": "williams"
+        },
+        {
+          "driver_id": "sainz",
+          "team_id": "williams"
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "team_id": "rb"
+        },
+        {
+          "driver_id": "lawson",
+          "team_id": "rb"
+        },
+        {
+          "driver_id": "stroll",
+          "team_id": "aston_martin"
+        },
+        {
+          "driver_id": "alonso",
+          "team_id": "aston_martin"
+        },
+        {
+          "driver_id": "rafael_camara",
+          "team_id": "haas"
+        },
+        {
+          "driver_id": "bearman",
+          "team_id": "haas"
+        },
+        {
+          "driver_id": "hulkenberg",
+          "team_id": "audi"
+        },
+        {
+          "driver_id": "bortoleto",
+          "team_id": "audi"
+        },
+        {
+          "driver_id": "gasly",
+          "team_id": "alpine"
+        },
+        {
+          "driver_id": "colapinto",
+          "team_id": "alpine"
+        },
+        {
+          "driver_id": "perez",
+          "team_id": "cadillac"
+        },
+        {
+          "driver_id": "bottas",
+          "team_id": "cadillac"
+        }
+      ],
+      "id_origin": "unchanged_qualifying_record"
+    },
+    "qualifying_bundle": null,
+    "declaration": {
+      "temporada": 2026,
+      "rodada": 22,
+      "circuito_id": "losail",
+      "snapshot": "auto-losail-20261129T082201688271Z",
+      "diretorio": "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z",
+      "modo": "PROSPECTIVO"
+    },
+    "directories": [
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z"
+    ],
+    "files": {
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/indice.json": "3fc2a1ecbd9f4b0f447d1fc515cc8e9d065d20c6cde20316c33a4e6f7bddaf54",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/calendario_offset_0000.json": "e76df544e63a1e00348adb13daa291db205cfcc5bbdb8f517951e2b6b371ef27",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/classificacao_22_offset_0000.json": "2fa9349f1ab808dac9b43be2b31ff161d716633ab9c55806237246c4d1444041",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_10_offset_0000.json": "1fba41b73988b0f5bbfd1d0d99bdac07ab5628b58930044283c94bdc79629380",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_11_offset_0000.json": "8cb0c878f0deea5b49c5a0b9e6f930fbc13e533d2e2fb13757dc5dcb9516bc82",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_12_offset_0000.json": "36260f0c1d851b43268dbe347ec69be0664a07f033123fde5f4c0f5fd1a5cbd2",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_13_offset_0000.json": "504a8776105f5309721ef3bd9071c473fff248408628f8dca45776160257fbf4",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_14_offset_0000.json": "7056dbc4a7411a3f9e479ecb58d4aa8db7665a1b95de53890536aa977f33e911",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_15_offset_0000.json": "88308f2655d860ce345ba360a9ef306cd30cf6928953fb8c2a19e92124304aa3",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_16_offset_0000.json": "214e44691da4d4f228448b269e12cab57b27a081751da4c6768a89637658fc31",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_17_offset_0000.json": "4efc2b9d5515c1d7ff13677e97bb7565ade55cfd2567a071e0cab64c85e642bf",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_18_offset_0000.json": "1f29359d86fb349b987e313ed39ca20cd62e1846ff3a3daac747e57a8e57ab61",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_19_offset_0000.json": "8882c7bb35fcab1ff630e504fb274c3ccfd85151668e6bb74e204157e9e34890",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_1_offset_0000.json": "5633e5f50de5ed38b1e3d1b757e3c9b7d6e1327a40b2db1ade1e837b049ecef1",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_20_offset_0000.json": "a8322ae6e91d2850edcd018349108886b6c48a0a36f99d7f346eba15173a384e",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_21_offset_0000.json": "5e74c72b26ea6d6d6fcb043281be6948e71cdecc82f17e608db94ada4dd313ab",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_2_offset_0000.json": "063cefbd1ee60f5c85bf2ff2abde072f2df49eeaa6931162417812ea301774d4",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_3_offset_0000.json": "2851253f571e453fed5fbc85c0b1c31df8427972438eb46165e32dc398ecd1aa",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_4_offset_0000.json": "ef7c159114513a28e46ea1e2cfe3ba65b8624d35d40f04ee8f28a9924befeeb1",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_5_offset_0000.json": "9cfd5a9078a3c6af7d95daa2f561a7ade6f01992fa109773de812af69b2295f6",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_6_offset_0000.json": "ff00d2cf93c775c0c92bfbe0a0db6d563767b9cd47e813fad4eafe66de7e27f6",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_7_offset_0000.json": "b109d06a18ce974a4a5c041951ebebe6bd5ade37d11495aaa74185650f76e607",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_8_offset_0000.json": "bc199c5a9cb2a2eb8a3411133b6a04c8fb6248f03722e1eb77bce85f5288c23b",
+      "data/operacao_2026/snapshots/auto-losail-20261129T082201688271Z/raw/resultados_9_offset_0000.json": "8c0cb08ef31b197211cd987da1c63e03730255b18855a36aa45a314b9a32db0b",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/cobertura.json": "b8cb7e1f742e7fce00c04a96b186984af53c54001b6620d777f8bed98bfbde1c",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/entradas.json": "dab6673d8e145ab0cbcf760cf949e27c9d0d7ef652e296219c76c15ef6f4f4ea",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/fontes.json": "adc2d01224a805c54f8bf3412bd145d10fb7e123d8aa192c4eadd7adfac82dc8",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/historicos.json": "c2ec56b35456c5f2f4b8724d6c68db7d9d5214babc7c0c7729df21dc699a0c02",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/manifesto.json": "49103bd71216873aee11e14a5d99c282b16aa4a169b3386fc7b20397122cf510",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/probabilidades.csv": "5305cac7e024248971f022bf9a163761c83aab5ce65f978c3462b8befc7fd738",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/calendario_offset_0000.json": "e76df544e63a1e00348adb13daa291db205cfcc5bbdb8f517951e2b6b371ef27",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/classificacao_22_offset_0000.json": "2fa9349f1ab808dac9b43be2b31ff161d716633ab9c55806237246c4d1444041",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_10_offset_0000.json": "1fba41b73988b0f5bbfd1d0d99bdac07ab5628b58930044283c94bdc79629380",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_11_offset_0000.json": "8cb0c878f0deea5b49c5a0b9e6f930fbc13e533d2e2fb13757dc5dcb9516bc82",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_12_offset_0000.json": "36260f0c1d851b43268dbe347ec69be0664a07f033123fde5f4c0f5fd1a5cbd2",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_13_offset_0000.json": "504a8776105f5309721ef3bd9071c473fff248408628f8dca45776160257fbf4",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_14_offset_0000.json": "7056dbc4a7411a3f9e479ecb58d4aa8db7665a1b95de53890536aa977f33e911",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_15_offset_0000.json": "88308f2655d860ce345ba360a9ef306cd30cf6928953fb8c2a19e92124304aa3",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_16_offset_0000.json": "214e44691da4d4f228448b269e12cab57b27a081751da4c6768a89637658fc31",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_17_offset_0000.json": "4efc2b9d5515c1d7ff13677e97bb7565ade55cfd2567a071e0cab64c85e642bf",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_18_offset_0000.json": "1f29359d86fb349b987e313ed39ca20cd62e1846ff3a3daac747e57a8e57ab61",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_19_offset_0000.json": "8882c7bb35fcab1ff630e504fb274c3ccfd85151668e6bb74e204157e9e34890",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_1_offset_0000.json": "5633e5f50de5ed38b1e3d1b757e3c9b7d6e1327a40b2db1ade1e837b049ecef1",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_20_offset_0000.json": "a8322ae6e91d2850edcd018349108886b6c48a0a36f99d7f346eba15173a384e",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_21_offset_0000.json": "5e74c72b26ea6d6d6fcb043281be6948e71cdecc82f17e608db94ada4dd313ab",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_2_offset_0000.json": "063cefbd1ee60f5c85bf2ff2abde072f2df49eeaa6931162417812ea301774d4",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_3_offset_0000.json": "2851253f571e453fed5fbc85c0b1c31df8427972438eb46165e32dc398ecd1aa",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_4_offset_0000.json": "ef7c159114513a28e46ea1e2cfe3ba65b8624d35d40f04ee8f28a9924befeeb1",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_5_offset_0000.json": "9cfd5a9078a3c6af7d95daa2f561a7ade6f01992fa109773de812af69b2295f6",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_6_offset_0000.json": "ff00d2cf93c775c0c92bfbe0a0db6d563767b9cd47e813fad4eafe66de7e27f6",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_7_offset_0000.json": "b109d06a18ce974a4a5c041951ebebe6bd5ade37d11495aaa74185650f76e607",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_8_offset_0000.json": "bc199c5a9cb2a2eb8a3411133b6a04c8fb6248f03722e1eb77bce85f5288c23b",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/raw/resultados_9_offset_0000.json": "8c0cb08ef31b197211cd987da1c63e03730255b18855a36aa45a314b9a32db0b",
+      "reports/operacao_2026/emissoes/auto-prospectivo-losail-20261129T082201688271Z/relatorio.md": "535b50c19f07a29c71256ed7229387bdd839e1923378b7bc63a51773002a77bf"
+    },
+    "artwork_coverage": {
+      "required_for_forecast": false,
+      "drivers_checked": 22,
+      "verified_driver_pairs": 21,
+      "missing": [
+        {
+          "driver_id": "rafael_camara",
+          "team_id": "haas",
+          "poses": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "status": "partial"
+    }
+  }
+}

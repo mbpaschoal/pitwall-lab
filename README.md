@@ -8,9 +8,9 @@ Portfólio de ciência de dados sobre Fórmula 1, criado por **MBPaschoal**. O P
 
 ## Demonstração em três telas
 
-1. Veja o resultado observado de São Paulo 2026 e abra as sessões, os pneus e as paradas do mesmo GP. [Resultado em Interlagos](https://pitwall-lab.streamlit.app/?tela=Corridas&temporada=2026&gp=20&lang=pt)
-2. Abra as Cartas do GP e revele as chances individuais de pódio registradas após a classificação. As cartas mostram probabilidades de terminar entre os três primeiros. [Previsão de Interlagos](https://pitwall-lab.streamlit.app/?tela=Previs%C3%B5es&temporada=2026&gp=20&lang=pt)
-3. Abra um perfil e escolha uma posição de largada para ver o saldo até a chegada, o tamanho da amostra e as corridas que sustentam o recorte. [Perfil de Max Verstappen](https://pitwall-lab.streamlit.app/?tela=Pilotos&visao=perfil&piloto=max_verstappen&temporada=2026&gp=20&lang=pt)
+1. Consulte as sessões já recebidas do Catar 2026 e selecione a classificação. [Sessões do Catar](https://pitwall-lab.streamlit.app/?tela=Corridas&temporada=2026&gp=22&aba=Tempos&lang=pt)
+2. Abra as Cartas do GP e revele as chances individuais de pódio registradas após a classificação. Elas indicam a probabilidade de terminar entre os três primeiros. [Previsão do Catar](https://pitwall-lab.streamlit.app/?tela=Previs%C3%B5es&temporada=2026&gp=22&lang=pt)
+3. Compare as onze equipes em Carros e consulte as alterações técnicas declaradas à FIA. [Carros no Catar](https://pitwall-lab.streamlit.app/?tela=Carros&temporada=2026&gp=22&lang=pt)
 
 ![Pilotos: comparações históricas por condição](docs/images/pitwall-pilotos.png)
 

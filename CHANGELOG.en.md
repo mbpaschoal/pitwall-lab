@@ -2,11 +2,11 @@
 
 ## 0.20.6 — 2026-11-29
 
-Prepare the Qatar Grand Prix with reviewed event identity, schedule and complete official entry list. The v1 forecast remains gated on observed qualifying, all 22 drivers, committed code and publication before the one-hour margin. Preserve diagnostics when a subprocess returns byte stderr; frozen models and previous emissions remain unchanged.
+Registers one prospective frozen-v1 forecast for all 22 Qatar entrants after observed qualifying and review of the official FIA entry list. The real cutoff is 29 November at 08:22:19 UTC. The model and earlier probabilities remain frozen, and future race results remain missing.
 
-Adds Qatar to Cars for all eleven teams and 22 drivers, retaining the earlier 21 events. Official times are checked against observed laps and linked to FIA technical declarations. Future race results remain absent; tyres show the event-specific 27-lap set limit with a Pirelli source.
+Cars now includes all eleven Qatar teams, retains the earlier 21 events and shows Audi's published change with its FIA source. Tyres displays C1/C2/C3, the 27-lap set limit and at least two stops, according to Pirelli. The archived weather forecast and session receipts use this morning's capture.
 
-CSV table downloads preserve the current page and selection without a script rerun. Audi's published geometric change is available in the components table.
+CSV downloads preserve the current page and selection without a rerun. Byte-stderr diagnostics retain the original failure. Full-roster review, the two-hour retry interval and the one-hour publication margin remain mandatory.
 
 ## 0.20.5 — 2026-11-28
 

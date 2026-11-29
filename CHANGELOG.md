@@ -2,11 +2,11 @@
 
 ## 0.20.6 — 2026-11-29
 
-Prepara o GP do Catar com identidade, calendário e lista completa de inscritos revisados nas fontes oficiais. A previsão v1 permanece condicionada à classificação observada, aos 22 pilotos, ao código commitado e à publicação antes da margem de uma hora. Corrige a preservação de diagnósticos quando um subprocesso retorna stderr em bytes; modelos e emissões anteriores permanecem congelados.
+Registra uma previsão prospectiva v1 para os 22 pilotos do Catar, após classificação observada e conferência da lista oficial da FIA. A emissão usa corte real de 29/11 às 08:22:19 UTC, mantém o modelo e as probabilidades anteriores congelados e deixa os resultados futuros da corrida ausentes.
 
-Acrescenta o Catar à seção Carros para as onze equipes e os 22 pilotos, preservando os 21 GPs anteriores. Usa tempos oficiais conferidos com voltas observadas e registra as declarações técnicas da FIA. Resultados futuros da corrida permanecem ausentes; pneus exibem a regra de 27 voltas por jogo com fonte da Pirelli.
+A seção Carros inclui as onze equipes do Catar, preserva os 21 GPs anteriores e mostra a alteração divulgada pela Audi com fonte da FIA. Pneus exibem C1/C2/C3, limite de 27 voltas por jogo e pelo menos duas paradas, conforme a Pirelli. A previsão meteorológica arquivada e os recibos das sessões recebem a captura desta manhã.
 
-Downloads de tabelas CSV preservam a tela e a seleção atual, sem provocar nova execução. A alteração geométrica divulgada pela Audi fica disponível na tabela de componentes.
+Downloads CSV preservam a tela e a seleção, sem provocar nova execução. A correção de diagnósticos em stderr conserva a causa original das falhas. A revisão completa de inscritos, o intervalo de duas horas e a margem de uma hora antes da largada continuam obrigatórios.
 
 ## 0.20.5 — 2026-11-28
 

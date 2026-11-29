@@ -8,9 +8,9 @@ A Formula 1 data-science portfolio by **MBPaschoal**. Pitwall Lab started with a
 
 ## Three-screen demo
 
-1. See the observed result of São Paulo 2026 and explore sessions, tyres and stops for the same GP. [Interlagos race result](https://pitwall-lab.streamlit.app/?tela=Corridas&temporada=2026&gp=20&lang=en)
-2. Open the GP Cards and reveal individual podium chances recorded after qualifying. The cards give each driver's probability of finishing in the top three. [Interlagos forecast](https://pitwall-lab.streamlit.app/?tela=Previs%C3%B5es&temporada=2026&gp=20&lang=en)
-3. Open a profile and select a grid position to see the change from start to finish, the sample size and the races behind it. [Max Verstappen's profile](https://pitwall-lab.streamlit.app/?tela=Pilotos&visao=perfil&piloto=max_verstappen&temporada=2026&gp=20&lang=en)
+1. Explore the received Qatar 2026 sessions and select qualifying. [Qatar sessions](https://pitwall-lab.streamlit.app/?tela=Corridas&temporada=2026&gp=22&aba=Tempos&lang=en)
+2. Open the GP Cards to reveal individual podium chances recorded after qualifying. They show each driver's probability of finishing in the top three. [Qatar forecast](https://pitwall-lab.streamlit.app/?tela=Previs%C3%B5es&temporada=2026&gp=22&lang=en)
+3. Compare all eleven teams in Cars and read the technical changes declared to the FIA. [Cars at Qatar](https://pitwall-lab.streamlit.app/?tela=Carros&temporada=2026&gp=22&lang=en)
 
 ![Drivers: historical comparisons by condition](docs/images/pitwall-pilotos-en.png)
 
@@ -31,7 +31,7 @@ A Formula 1 data-science portfolio by **MBPaschoal**. Pitwall Lab started with a
 - **Races:** results, circuit profile, session times, weather, tyres/stops, teams and driver performance in up to five previous editions at the same circuit.
 - **Cars:** Q1 comparison of all 11 teams, team or driver trends and FIA technical declarations across 22 GPs in 2026. Team means require two comparable drivers; missing data and source conflicts are visible. This descriptive snapshot does not change recorded forecasts.
 - **Championship:** full driver and constructor standings at the selected round.
-- **Podium chances:** individual probabilities and subsequent comparison. The 2026 Austin and São Paulo forecasts have their own records, separate from the retrospective study.
+- **Podium chances:** individual probabilities and subsequent comparison. Prospective 2026 emissions have their own records, separate from the retrospective study.
 - **How the Lab did:** log loss, Brier, calibration, ranking and coverage with explicit denominators.
 - **How it works:** offline documents and reports. The 🇧🇷 and 🇬🇧 flags in the upper-right corner select Portuguese or English and retain the current navigation.
 
