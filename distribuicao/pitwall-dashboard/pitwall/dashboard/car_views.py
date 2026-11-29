@@ -71,11 +71,14 @@ def comparison(event,no_flags):
                                 'Cobertura':translate('Comparável') if eligible else reason})
         st.dataframe(pd.DataFrame(drivers),hide_index=True,width='stretch')
     with st.expander('Resultados da corrida'):
-        st.caption('Posição, pontos e abandono são resultados observados; não representam uma medida de ritmo ou de ganho do carro. Sprints não entram nesta tabela.')
-        rows=[{'Equipe':t['name'],'Piloto':d['name'],'Posição':d['race_position'],
-               'Resultado':d['race_status'],'Pontos':d['race_points']} for t in event['teams'] for d in t['drivers']]
-        st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
-        st.markdown(source_link('Resultado oficial da corrida',event['source']['race_url']))
+        if event.get('race_result_status') == 'not_observed':
+            st.info('A classificação está disponível. Os resultados da corrida ainda não foram observados.')
+        else:
+            st.caption('Posição, pontos e abandono são resultados observados; não representam uma medida de ritmo ou de ganho do carro. Sprints não entram nesta tabela.')
+            rows=[{'Equipe':t['name'],'Piloto':d['name'],'Posição':d['race_position'],
+                   'Resultado':d['race_status'],'Pontos':d['race_points']} for t in event['teams'] for d in t['drivers']]
+            st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
+            st.markdown(source_link('Resultado oficial da corrida',event['source']['race_url']))
 
 
 def evolution(asset,event,no_flags):

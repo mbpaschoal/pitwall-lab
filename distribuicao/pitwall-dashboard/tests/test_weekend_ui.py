@@ -6,6 +6,20 @@ from streamlit.testing.v1 import AppTest
 
 
 class WeekendUITests(unittest.TestCase):
+    def test_qatar_tyres_are_bilingual_and_scoped_to_the_reviewed_event(self):
+        for lang in ('pt','en'):
+            for round_ in (21,22):
+                state=dict(temporada=2026,rodada=round_,circuito_id='losail',sessoes=[])
+                script='from pitwall.i18n import set_language\nfrom pitwall.dashboard.weekend_views import render_strategies\nset_language('+repr(lang)+')\nrender_strategies('+repr(state)+')'
+                app=AppTest.from_string(script,default_timeout=30).run()
+                self.assertFalse(app.exception)
+                texts=' '.join(i.value for i in app.info)
+                self.assertEqual('27' in texts,round_==22)
+                if round_==22:
+                    self.assertIn('C1',texts)
+                    self.assertIn('Pirelli',texts)
+                    self.assertTrue(any('press.pirelli.com' in m.value for m in app.markdown))
+
     def test_sao_paulo_teams_show_race_points_and_ties(self):
         root = Path(__file__).resolve().parents[1]
         for lang, team, points in [('pt', 'Equipe', 'Pontos observados'), ('en', 'Team', 'Observed points')]:

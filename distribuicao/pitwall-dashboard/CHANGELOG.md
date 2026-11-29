@@ -1,5 +1,11 @@
 # Evolução do Pitwall Lab
 
+## 0.20.6 — 2026-11-29
+
+Prepara o GP do Catar com identidade, calendário e lista completa de inscritos revisados nas fontes oficiais. A previsão v1 permanece condicionada à classificação observada, aos 22 pilotos, ao código commitado e à publicação antes da margem de uma hora. Corrige a preservação de diagnósticos quando um subprocesso retorna stderr em bytes; modelos e emissões anteriores permanecem congelados.
+
+Acrescenta o Catar à seção Carros para as onze equipes e os 22 pilotos, preservando os 21 GPs anteriores. Usa tempos oficiais conferidos com voltas observadas e registra as declarações técnicas da FIA. Resultados futuros da corrida permanecem ausentes; pneus exibem a regra de 27 voltas por jogo com fonte da Pirelli.
+
 ## 0.20.5 — 2026-11-28
 
 Atualização automática de dados de Qatar Grand Prix pelo GitHub Actions. Sessões com dados recebidos: 4/5. Fontes, horários e arquivos originais preservados. Clima previsto separado do observado. As probabilidades e o modelo v1 permanecem congelados.
