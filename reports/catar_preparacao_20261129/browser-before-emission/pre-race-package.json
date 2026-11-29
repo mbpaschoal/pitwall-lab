@@ -1,0 +1,110 @@
+{
+  "schema": "pitwall-qatar-pre-race-browser-v1",
+  "base": "http://127.0.0.1:8530",
+  "version": "0.20.6",
+  "identity": [
+    2026,
+    22,
+    "losail"
+  ],
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T07:13:44.654Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:13:49.988Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T07:13:50.031Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:13:54.599Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T07:13:54.635Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:13:58.936Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T07:13:58.969Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:14:03.205Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T07:14:03.594Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:14:08.052Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T07:14:08.176Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:14:12.615Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T07:14:12.742Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:14:17.603Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T07:14:17.707Z",
+      "status": "passed",
+      "download_reruns": 0,
+      "qualifying_rows_checked": 22,
+      "tyre_rules_verified": true,
+      "observed_at_utc": "2026-11-29T07:14:22.137Z",
+      "pageerrors": []
+    }
+  ],
+  "status": "passed",
+  "completed_at_utc": "2026-11-29T07:14:22.153Z"
+}

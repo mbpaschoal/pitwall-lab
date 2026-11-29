@@ -82,6 +82,7 @@ def _tabela(linhas, chave, nome):
             file_name=nome + ".csv",
             mime="text/csv",
             key=chave,
+            on_click="ignore",
         )
 
 

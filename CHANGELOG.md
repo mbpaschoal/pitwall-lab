@@ -6,6 +6,8 @@ Prepara o GP do Catar com identidade, calendário e lista completa de inscritos 
 
 Acrescenta o Catar à seção Carros para as onze equipes e os 22 pilotos, preservando os 21 GPs anteriores. Usa tempos oficiais conferidos com voltas observadas e registra as declarações técnicas da FIA. Resultados futuros da corrida permanecem ausentes; pneus exibem a regra de 27 voltas por jogo com fonte da Pirelli.
 
+Downloads de tabelas CSV preservam a tela e a seleção atual, sem provocar nova execução. A alteração geométrica divulgada pela Audi fica disponível na tabela de componentes.
+
 ## 0.20.5 — 2026-11-28
 
 Atualização automática de dados de Qatar Grand Prix pelo GitHub Actions. Sessões com dados recebidos: 4/5. Fontes, horários e arquivos originais preservados. Clima previsto separado do observado. As probabilidades e o modelo v1 permanecem congelados.

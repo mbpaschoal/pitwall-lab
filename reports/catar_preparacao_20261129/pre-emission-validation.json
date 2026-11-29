@@ -20,5 +20,11 @@
   "first_ci_run": 46235107247,
   "first_ci_validation": "648 tests passed; package equality failed because gitattributes changed after export; evidence retained; regeneration required",
   "forecast_status": "not_emitted",
-  "retry_not_before_utc": "2026-11-29T08:22:00.674446Z"
+  "retry_not_before_utc": "2026-11-29T08:22:00.674446Z",
+  "packaged_pre_race_cases_passed": 8,
+  "packaged_car_cases_passed": 8,
+  "session_csv_download_reruns": 0,
+  "confirmed_csv_rerun_before_fix": 1,
+  "audi_change_and_source_page_verified": true,
+  "forecasts_not_emitted_at_this_stage": true
 }

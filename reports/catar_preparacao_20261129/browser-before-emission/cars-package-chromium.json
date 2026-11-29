@@ -1,0 +1,128 @@
+{
+  "base": "http://127.0.0.1:8530",
+  "engine": "chromium",
+  "scope": "observed browser journey",
+  "protocol": "Independent deep-link setup uses fresh tabs; native interactions stay in place. All pageerrors across live tabs are retained and rejected.",
+  "cases": [
+    {
+      "width": 1440,
+      "lang": "pt",
+      "states": [
+        "all_team_comparison",
+        "all_team_evolution",
+        "declared_components_and_source",
+        "download_exact_snapshot_and_missingness",
+        "conflicting_event_identity_withheld",
+        "published_secu_version",
+        "qatar_observed_qualifying_and_pending_race",
+        "qatar_audi_published_change_and_source",
+        "unsupported_season_empty_state"
+      ],
+      "screenshots": [
+        "comparison-1440-pt.png",
+        "evolution-1440-pt.png",
+        "updates-1440-pt.png",
+        "pending-pt.png",
+        "qatar-1440-pt.png",
+        "qatar-audi-1440-pt.png"
+      ],
+      "setupPages": 5,
+      "downloadTarget": {
+        "visible": true,
+        "label": "Baixar dados do comparativo"
+      },
+      "downloadReruns": 0,
+      "pageerrors": [],
+      "status": "passed"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "states": [
+        "all_team_comparison",
+        "all_team_evolution",
+        "declared_components_and_source",
+        "download_exact_snapshot_and_missingness",
+        "conflicting_event_identity_withheld",
+        "published_secu_version",
+        "qatar_observed_qualifying_and_pending_race",
+        "qatar_audi_published_change_and_source",
+        "unsupported_season_empty_state"
+      ],
+      "screenshots": [
+        "comparison-1440-en.png",
+        "evolution-1440-en.png",
+        "updates-1440-en.png",
+        "pending-en.png",
+        "qatar-1440-en.png",
+        "qatar-audi-1440-en.png"
+      ],
+      "setupPages": 5,
+      "downloadTarget": {
+        "visible": true,
+        "label": "Download comparison data"
+      },
+      "downloadReruns": 0,
+      "pageerrors": [],
+      "status": "passed"
+    },
+    {
+      "width": 390,
+      "lang": "pt",
+      "states": [
+        "all_team_comparison",
+        "small_viewport_sensitivity_touch_and_visible_explanation",
+        "all_team_evolution",
+        "declared_components_and_source",
+        "download_exact_snapshot_and_missingness",
+        "qatar_observed_qualifying_and_pending_race",
+        "qatar_audi_published_change_and_source",
+        "unsupported_season_empty_state"
+      ],
+      "screenshots": [
+        "comparison-390-pt.png",
+        "evolution-390-pt.png",
+        "updates-390-pt.png",
+        "qatar-390-pt.png",
+        "qatar-audi-390-pt.png"
+      ],
+      "setupPages": 3,
+      "downloadTarget": {
+        "visible": true,
+        "label": "Baixar dados do comparativo"
+      },
+      "downloadReruns": 0,
+      "pageerrors": [],
+      "status": "passed"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "states": [
+        "all_team_comparison",
+        "small_viewport_sensitivity_touch_and_visible_explanation",
+        "all_team_evolution",
+        "declared_components_and_source",
+        "download_exact_snapshot_and_missingness",
+        "qatar_observed_qualifying_and_pending_race",
+        "qatar_audi_published_change_and_source",
+        "unsupported_season_empty_state"
+      ],
+      "screenshots": [
+        "comparison-390-en.png",
+        "evolution-390-en.png",
+        "updates-390-en.png",
+        "qatar-390-en.png",
+        "qatar-audi-390-en.png"
+      ],
+      "setupPages": 3,
+      "downloadTarget": {
+        "visible": true,
+        "label": "Download comparison data"
+      },
+      "downloadReruns": 0,
+      "pageerrors": [],
+      "status": "passed"
+    }
+  ]
+}
