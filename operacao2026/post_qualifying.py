@@ -473,7 +473,10 @@ def prepare(root, event_path, state, now=None, run=command):
         # Preserve completed snapshots and diagnostics; no endless immediate retry.
         detail = str(error)
         if isinstance(error, subprocess.CalledProcessError) and error.stderr:
-            detail += '\n' + error.stderr
+            stderr = error.stderr
+            if isinstance(stderr, bytes):
+                stderr = stderr.decode('utf-8', errors='replace')
+            detail += '\n' + stderr
         (base/(stamp+'-error.txt')).write_text(detail+'\n')
         # Retain partial/final raw material even when the scientific gate rejects
         # the attempt. These directories are never admitted by this receipt.

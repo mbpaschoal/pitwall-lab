@@ -1,0 +1,100 @@
+{
+  "identity": [
+    2026,
+    22,
+    "losail"
+  ],
+  "entry_list": {
+    "file": "reports/catar_preparacao_20261129/sources/entry-list.pdf",
+    "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+    "sha256": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
+    "obtido_em_utc": "2026-11-29T06:11:56.032265+00:00",
+    "document_type": "entry_list"
+  },
+  "entry_list_document": 11,
+  "entry_list_page": 2,
+  "qualifying_document": 38,
+  "qualifying_sha256": "c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+  "reviewed_car_numbers": [
+    81,
+    1,
+    63,
+    12,
+    3,
+    6,
+    16,
+    44,
+    23,
+    55,
+    41,
+    30,
+    18,
+    14,
+    51,
+    87,
+    27,
+    5,
+    10,
+    43,
+    11,
+    77
+  ],
+  "excluded_fp1_only": {
+    "car_number": 34,
+    "driver": "Jak Crawford"
+  },
+  "footnote_review": "Fernando Alonso is car 14 with superscript footnote 1; not car 141. Jak Crawford in car 34 is an additional FP1-only entry.",
+  "canonical_qualifying_rows_verified": 22,
+  "canonical_driver_ids_retained": [
+    "russell",
+    "antonelli",
+    "norris",
+    "piastri",
+    "hadjar",
+    "max_verstappen",
+    "leclerc",
+    "arvid_lindblad",
+    "hamilton",
+    "lawson",
+    "bearman",
+    "gasly",
+    "bortoleto",
+    "colapinto",
+    "rafael_camara",
+    "hulkenberg",
+    "sainz",
+    "albon",
+    "alonso",
+    "stroll",
+    "bottas",
+    "perez"
+  ],
+  "race_start_utc": "2026-11-29T16:00:00+00:00",
+  "publication_deadline_utc": "2026-11-29T15:00:00Z",
+  "sources": [
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_entry_list.pdf",
+      "captured_at_utc": "2026-11-29T06:11:56.032265+00:00",
+      "bytes": 466892,
+      "sha256": "1d4e6216e81a1a0ff79befabf269f2ecfd581aa3caa3d2b9033fe6e5bb1d5c2b",
+      "path": "reports/catar_prontidao_20261129/official/entry_list.pdf",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+      "captured_at_utc": "2026-11-29T06:11:56.601538+00:00",
+      "bytes": 561905,
+      "sha256": "c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+      "path": "reports/catar_prontidao_20261129/official/final_qualifying_classification.pdf",
+      "content_type": "application/pdf"
+    },
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_visa.pdf",
+      "captured_at_utc": "2026-11-29T06:11:57.199650+00:00",
+      "bytes": 666340,
+      "sha256": "f2f0cba8043496bdd3ded69014782ca854c9ee8930f4ce34dc1b1a13909134af",
+      "path": "reports/catar_prontidao_20261129/official/competition_visa.pdf",
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cause": "Admission was edited while the initial collection was still running; cached discovery config was untracked, so source-control gate rejected before source capture/inference.",
+  "attempt": "2026-11-29T06:22:00.674446+00:00",
+  "retry_not_before_utc": "2026-11-29T08:22:00.674446+00:00",
+  "probabilities_emitted": false,
+  "frozen_files_unchanged": 26,
+  "previous_registry_unchanged": true,
+  "attempt_history_preserved": true
+}
