@@ -11,3 +11,5 @@ O filtro preserva nove funções da análise observacional de 23/11. A comparaç
 As fontes, hashes e horários reais estão em sources/. build.py e filter_reference.py permitem reproduzir a preparação offline com o ambiente científico congelado. O builder só acrescenta o GP 22.
 
 As fontes da Pirelli confirmam C1/C2/C3 e limite de 27 voltas por jogo, com pelo menos duas paradas. A regra é específica do Catar 2026, sem Sprint; não utiliza o limite de 25 voltas de 2025.
+
+Os corpos HTML dos comunicados da Pirelli permanecem no arquivo local de auditoria. A publicação inclui os fatos verificados, URLs, horários e hashes das capturas. As referências HTML em source_inputs são externas; não são necessárias para recalcular o comparativo de Q1.

@@ -125,10 +125,18 @@ def build(previous):
               'built_at_utc': datetime.now(timezone.utc).isoformat()}
     result['source_inputs'] = [s for s in previous['source_inputs']
                               if not s['path'].startswith('reports/catar_carros_20261129/')]
-    for path in sorted((REPORT / 'sources').iterdir()):
-        if path.is_file():
-            result['source_inputs'].append({'path': str(path.relative_to(ROOT)),
-                'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
+    inputs = {path.name: {'path': str(path.relative_to(ROOT)),
+                         'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}
+              for path in (REPORT / 'sources').iterdir() if path.is_file()}
+    # Publisher HTML bodies are retained in the local audit archive, not
+    # redistributed. Their original hashes remain provenance references;
+    # the qualifying calculations do not read those bodies.
+    for source in read(REPORT / 'sources/car-and-tyre-captures.json'):
+        if source['name'].startswith('pirelli_'):
+            name = source['name'] + '.html'
+            inputs.setdefault(name, {'path': str((REPORT/'sources'/name).relative_to(ROOT)),
+                                     'sha256': source['sha256']})
+    result['source_inputs'].extend(inputs[name] for name in sorted(inputs))
     result['content_sha256'] = digest(result)
     validate(result)
     return result, laps, quality
