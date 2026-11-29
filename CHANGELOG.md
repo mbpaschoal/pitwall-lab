@@ -1,5 +1,9 @@
 # Evolução do Pitwall Lab
 
+## 0.20.7 — 2026-11-29
+
+Atualização automática de dados de Qatar Grand Prix pelo GitHub Actions. Sessões com dados recebidos: 5/5. Fontes, horários e arquivos originais preservados. Clima previsto separado do observado. As probabilidades e o modelo v1 permanecem congelados.
+
 ## 0.20.6 — 2026-11-29
 
 Registra uma previsão prospectiva v1 para os 22 pilotos do Catar, após classificação observada e conferência da lista oficial da FIA. A emissão usa corte real de 29/11 às 08:22:19 UTC, mantém o modelo e as probabilidades anteriores congelados e deixa os resultados futuros da corrida ausentes.

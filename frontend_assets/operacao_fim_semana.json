@@ -2,7 +2,7 @@
   "temporada": 2026,
   "rodada": 22,
   "circuito_id": "losail",
-  "atualizado_em_utc": "2026-11-29T06:22:00.589144Z",
+  "atualizado_em_utc": "2026-11-29T19:07:19.810917Z",
   "previsao_meteorologica": {
     "natureza": "previsao_arquivada",
     "disponivel": true,
@@ -334,113 +334,513 @@
       },
       {
         "hora_utc": "2026-11-29T06:00Z",
-        "temperature_2m": 24.2,
+        "temperature_2m": 24.7,
         "precipitation": 0.0,
-        "wind_speed_10m": 1.14
+        "wind_speed_10m": 1.22
       },
       {
         "hora_utc": "2026-11-29T07:00Z",
-        "temperature_2m": 26.1,
+        "temperature_2m": 26.5,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.36
+        "wind_speed_10m": 0.72
       },
       {
         "hora_utc": "2026-11-29T08:00Z",
-        "temperature_2m": 26.7,
+        "temperature_2m": 27.1,
         "precipitation": 0.0,
-        "wind_speed_10m": 1.53
+        "wind_speed_10m": 1.6
       },
       {
         "hora_utc": "2026-11-29T09:00Z",
-        "temperature_2m": 27.0,
+        "temperature_2m": 27.1,
         "precipitation": 0.0,
-        "wind_speed_10m": 2.12
+        "wind_speed_10m": 1.71
       },
       {
         "hora_utc": "2026-11-29T10:00Z",
         "temperature_2m": 27.1,
         "precipitation": 0.0,
-        "wind_speed_10m": 2.3
+        "wind_speed_10m": 2.1
       },
       {
         "hora_utc": "2026-11-29T11:00Z",
-        "temperature_2m": 26.9,
+        "temperature_2m": 26.6,
         "precipitation": 0.0,
-        "wind_speed_10m": 2.89
+        "wind_speed_10m": 2.93
       },
       {
         "hora_utc": "2026-11-29T12:00Z",
-        "temperature_2m": 26.6,
+        "temperature_2m": 26.1,
         "precipitation": 0.0,
-        "wind_speed_10m": 3.28
+        "wind_speed_10m": 2.42
       },
       {
         "hora_utc": "2026-11-29T13:00Z",
         "temperature_2m": 25.8,
         "precipitation": 0.0,
-        "wind_speed_10m": 3.54
+        "wind_speed_10m": 2.42
       },
       {
         "hora_utc": "2026-11-29T14:00Z",
-        "temperature_2m": 25.0,
+        "temperature_2m": 25.4,
         "precipitation": 0.0,
-        "wind_speed_10m": 3.61
+        "wind_speed_10m": 2.5
       },
       {
         "hora_utc": "2026-11-29T15:00Z",
-        "temperature_2m": 24.8,
+        "temperature_2m": 25.3,
         "precipitation": 0.0,
-        "wind_speed_10m": 2.83
+        "wind_speed_10m": 1.8
       },
       {
         "hora_utc": "2026-11-29T16:00Z",
-        "temperature_2m": 24.9,
+        "temperature_2m": 24.8,
         "precipitation": 0.0,
-        "wind_speed_10m": 2.12
+        "wind_speed_10m": 1.51
       },
       {
         "hora_utc": "2026-11-29T17:00Z",
         "temperature_2m": 24.5,
         "precipitation": 0.0,
-        "wind_speed_10m": 1.65
+        "wind_speed_10m": 1.14
       },
       {
         "hora_utc": "2026-11-29T18:00Z",
-        "temperature_2m": 24.0,
+        "temperature_2m": 24.1,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.42
+        "wind_speed_10m": 1.21
       },
       {
         "hora_utc": "2026-11-29T19:00Z",
-        "temperature_2m": 23.4,
+        "temperature_2m": 23.7,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.41
+        "wind_speed_10m": 1.28
       },
       {
         "hora_utc": "2026-11-29T20:00Z",
-        "temperature_2m": 22.4,
+        "temperature_2m": 23.2,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.89
+        "wind_speed_10m": 1.12
       },
       {
         "hora_utc": "2026-11-29T21:00Z",
-        "temperature_2m": 21.3,
+        "temperature_2m": 22.7,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.92
+        "wind_speed_10m": 1.02
       },
       {
         "hora_utc": "2026-11-29T22:00Z",
-        "temperature_2m": 20.9,
+        "temperature_2m": 22.2,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.63
+        "wind_speed_10m": 0.81
       },
       {
         "hora_utc": "2026-11-29T23:00Z",
-        "temperature_2m": 20.7,
+        "temperature_2m": 21.7,
         "precipitation": 0.0,
-        "wind_speed_10m": 0.67
+        "wind_speed_10m": 0.57
       }
     ]
+  },
+  "campeonatos": {
+    "driver_standings": {
+      "disponivel": true,
+      "classificacao": [
+        {
+          "posicao": 1,
+          "pontos": 427.0,
+          "vitorias": 10,
+          "piloto_id": "antonelli",
+          "piloto": "Andrea Kimi Antonelli",
+          "nacionalidade": "Italian",
+          "equipe": "Mercedes",
+          "equipe_ids": [
+            "mercedes"
+          ]
+        },
+        {
+          "posicao": 2,
+          "pontos": 316.0,
+          "vitorias": 4,
+          "piloto_id": "max_verstappen",
+          "piloto": "Max Verstappen",
+          "nacionalidade": "Dutch",
+          "equipe": "Red Bull",
+          "equipe_ids": [
+            "red_bull"
+          ]
+        },
+        {
+          "posicao": 3,
+          "pontos": 282.0,
+          "vitorias": 3,
+          "piloto_id": "russell",
+          "piloto": "George Russell",
+          "nacionalidade": "British",
+          "equipe": "Mercedes",
+          "equipe_ids": [
+            "mercedes"
+          ]
+        },
+        {
+          "posicao": 4,
+          "pontos": 275.0,
+          "vitorias": 1,
+          "piloto_id": "hamilton",
+          "piloto": "Lewis Hamilton",
+          "nacionalidade": "British",
+          "equipe": "Ferrari",
+          "equipe_ids": [
+            "ferrari"
+          ]
+        },
+        {
+          "posicao": 5,
+          "pontos": 274.0,
+          "vitorias": 3,
+          "piloto_id": "norris",
+          "piloto": "Lando Norris",
+          "nacionalidade": "British",
+          "equipe": "McLaren",
+          "equipe_ids": [
+            "mclaren"
+          ]
+        },
+        {
+          "posicao": 6,
+          "pontos": 256.0,
+          "vitorias": 1,
+          "piloto_id": "leclerc",
+          "piloto": "Charles Leclerc",
+          "nacionalidade": "Monegasque",
+          "equipe": "Ferrari",
+          "equipe_ids": [
+            "ferrari"
+          ]
+        },
+        {
+          "posicao": 7,
+          "pontos": 182.0,
+          "vitorias": 0,
+          "piloto_id": "piastri",
+          "piloto": "Oscar Piastri",
+          "nacionalidade": "Australian",
+          "equipe": "McLaren",
+          "equipe_ids": [
+            "mclaren"
+          ]
+        },
+        {
+          "posicao": 8,
+          "pontos": 126.0,
+          "vitorias": 0,
+          "piloto_id": "hadjar",
+          "piloto": "Isack Hadjar",
+          "nacionalidade": "French",
+          "equipe": "Red Bull",
+          "equipe_ids": [
+            "red_bull"
+          ]
+        },
+        {
+          "posicao": 9,
+          "pontos": 91.0,
+          "vitorias": 0,
+          "piloto_id": "lawson",
+          "piloto": "Liam Lawson",
+          "nacionalidade": "New Zealander",
+          "equipe": "RB F1 Team / Red Bull",
+          "equipe_ids": [
+            "rb",
+            "red_bull"
+          ]
+        },
+        {
+          "posicao": 10,
+          "pontos": 52.0,
+          "vitorias": 0,
+          "piloto_id": "gasly",
+          "piloto": "Pierre Gasly",
+          "nacionalidade": "French",
+          "equipe": "Alpine F1 Team",
+          "equipe_ids": [
+            "alpine"
+          ]
+        },
+        {
+          "posicao": 11,
+          "pontos": 38.0,
+          "vitorias": 0,
+          "piloto_id": "arvid_lindblad",
+          "piloto": "Arvid Lindblad",
+          "nacionalidade": "British",
+          "equipe": "RB F1 Team",
+          "equipe_ids": [
+            "rb"
+          ]
+        },
+        {
+          "posicao": 12,
+          "pontos": 35.0,
+          "vitorias": 0,
+          "piloto_id": "colapinto",
+          "piloto": "Franco Colapinto",
+          "nacionalidade": "Argentine",
+          "equipe": "Alpine F1 Team",
+          "equipe_ids": [
+            "alpine"
+          ]
+        },
+        {
+          "posicao": 13,
+          "pontos": 23.0,
+          "vitorias": 0,
+          "piloto_id": "bearman",
+          "piloto": "Oliver Bearman",
+          "nacionalidade": "British",
+          "equipe": "Haas F1 Team",
+          "equipe_ids": [
+            "haas"
+          ]
+        },
+        {
+          "posicao": 14,
+          "pontos": 15.0,
+          "vitorias": 0,
+          "piloto_id": "bortoleto",
+          "piloto": "Gabriel Bortoleto",
+          "nacionalidade": "Brazilian",
+          "equipe": "Audi",
+          "equipe_ids": [
+            "audi"
+          ]
+        },
+        {
+          "posicao": 15,
+          "pontos": 14.0,
+          "vitorias": 0,
+          "piloto_id": "hulkenberg",
+          "piloto": "Nico Hülkenberg",
+          "nacionalidade": "German",
+          "equipe": "Audi",
+          "equipe_ids": [
+            "audi"
+          ]
+        },
+        {
+          "posicao": 16,
+          "pontos": 11.0,
+          "vitorias": 0,
+          "piloto_id": "sainz",
+          "piloto": "Carlos Sainz",
+          "nacionalidade": "Spanish",
+          "equipe": "Williams",
+          "equipe_ids": [
+            "williams"
+          ]
+        },
+        {
+          "posicao": 17,
+          "pontos": 7.0,
+          "vitorias": 0,
+          "piloto_id": "ocon",
+          "piloto": "Esteban Ocon",
+          "nacionalidade": "French",
+          "equipe": "Haas F1 Team",
+          "equipe_ids": [
+            "haas"
+          ]
+        },
+        {
+          "posicao": 18,
+          "pontos": 7.0,
+          "vitorias": 0,
+          "piloto_id": "alonso",
+          "piloto": "Fernando Alonso",
+          "nacionalidade": "Spanish",
+          "equipe": "Aston Martin",
+          "equipe_ids": [
+            "aston_martin"
+          ]
+        },
+        {
+          "posicao": 19,
+          "pontos": 5.0,
+          "vitorias": 0,
+          "piloto_id": "albon",
+          "piloto": "Alexander Albon",
+          "nacionalidade": "Thai",
+          "equipe": "Williams",
+          "equipe_ids": [
+            "williams"
+          ]
+        },
+        {
+          "posicao": 20,
+          "pontos": 1.0,
+          "vitorias": 0,
+          "piloto_id": "tsunoda",
+          "piloto": "Yuki Tsunoda",
+          "nacionalidade": "Japanese",
+          "equipe": "RB F1 Team",
+          "equipe_ids": [
+            "rb"
+          ]
+        },
+        {
+          "posicao": 21,
+          "pontos": 1.0,
+          "vitorias": 0,
+          "piloto_id": "ryo_hirakawa",
+          "piloto": "Ryo Hirakawa",
+          "nacionalidade": "Japanese",
+          "equipe": "Haas F1 Team",
+          "equipe_ids": [
+            "haas"
+          ]
+        },
+        {
+          "posicao": 22,
+          "pontos": 0.0,
+          "vitorias": 0,
+          "piloto_id": "stroll",
+          "piloto": "Lance Stroll",
+          "nacionalidade": "Canadian",
+          "equipe": "Aston Martin",
+          "equipe_ids": [
+            "aston_martin"
+          ]
+        },
+        {
+          "posicao": 23,
+          "pontos": 0.0,
+          "vitorias": 0,
+          "piloto_id": "bottas",
+          "piloto": "Valtteri Bottas",
+          "nacionalidade": "Finnish",
+          "equipe": "Cadillac F1 Team",
+          "equipe_ids": [
+            "cadillac"
+          ]
+        },
+        {
+          "posicao": 24,
+          "pontos": 0.0,
+          "vitorias": 0,
+          "piloto_id": "perez",
+          "piloto": "Sergio Pérez",
+          "nacionalidade": "Mexican",
+          "equipe": "Cadillac F1 Team",
+          "equipe_ids": [
+            "cadillac"
+          ]
+        },
+        {
+          "posicao": 25,
+          "pontos": 0.0,
+          "vitorias": 0,
+          "piloto_id": "rafael_camara",
+          "piloto": "Rafael Camara",
+          "nacionalidade": "Brazilian",
+          "equipe": "Haas F1 Team",
+          "equipe_ids": [
+            "haas"
+          ]
+        }
+      ],
+      "rodada_referencia": 22,
+      "escopo": "Campeonato oficial da rodada",
+      "fonte": "Jolpica-F1",
+      "obtido_em_utc": "2026-11-29T19:07:04.179867Z",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/22/driverstandings/?limit=100&offset=0"
+    },
+    "constructor_standings": {
+      "disponivel": true,
+      "classificacao": [
+        {
+          "posicao": 1,
+          "pontos": 709.0,
+          "vitorias": 13,
+          "equipe_id": "mercedes",
+          "equipe": "Mercedes"
+        },
+        {
+          "posicao": 2,
+          "pontos": 531.0,
+          "vitorias": 2,
+          "equipe_id": "ferrari",
+          "equipe": "Ferrari"
+        },
+        {
+          "posicao": 3,
+          "pontos": 456.0,
+          "vitorias": 4,
+          "equipe_id": "red_bull",
+          "equipe": "Red Bull"
+        },
+        {
+          "posicao": 4,
+          "pontos": 456.0,
+          "vitorias": 3,
+          "equipe_id": "mclaren",
+          "equipe": "McLaren"
+        },
+        {
+          "posicao": 5,
+          "pontos": 116.0,
+          "vitorias": 0,
+          "equipe_id": "rb",
+          "equipe": "RB F1 Team"
+        },
+        {
+          "posicao": 6,
+          "pontos": 87.0,
+          "vitorias": 0,
+          "equipe_id": "alpine",
+          "equipe": "Alpine F1 Team"
+        },
+        {
+          "posicao": 7,
+          "pontos": 31.0,
+          "vitorias": 0,
+          "equipe_id": "haas",
+          "equipe": "Haas F1 Team"
+        },
+        {
+          "posicao": 8,
+          "pontos": 29.0,
+          "vitorias": 0,
+          "equipe_id": "audi",
+          "equipe": "Audi"
+        },
+        {
+          "posicao": 9,
+          "pontos": 16.0,
+          "vitorias": 0,
+          "equipe_id": "williams",
+          "equipe": "Williams"
+        },
+        {
+          "posicao": 10,
+          "pontos": 7.0,
+          "vitorias": 0,
+          "equipe_id": "aston_martin",
+          "equipe": "Aston Martin"
+        },
+        {
+          "posicao": 11,
+          "pontos": 0.0,
+          "vitorias": 0,
+          "equipe_id": "cadillac",
+          "equipe": "Cadillac F1 Team"
+        }
+      ],
+      "rodada_referencia": 22,
+      "escopo": "Campeonato oficial da rodada",
+      "fonte": "Jolpica-F1",
+      "obtido_em_utc": "2026-11-29T19:07:12.141405Z",
+      "url": "https://api.jolpi.ca/ergast/f1/2026/22/constructorstandings/?limit=100&offset=0"
+    }
   },
   "schema": "pitwall-weekend-public-v1",
   "sessoes": [
@@ -5036,7 +5436,7 @@
           "endpoint": "sessions",
           "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:08.395264Z",
+          "obtido_em_utc": "2026-11-27T22:36:40.830521Z",
           "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
         },
         {
@@ -5044,7 +5444,7 @@
           "endpoint": "race_control",
           "url": "https://api.openf1.org/v1/race_control?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:16.622841Z",
+          "obtido_em_utc": "2026-11-27T22:36:48.909821Z",
           "sha256": "2aa279262420b7a4b586a9fef30468ce8e04a4a39dd1d6efe620a86b330c3dd5"
         },
         {
@@ -5052,7 +5452,7 @@
           "endpoint": "drivers",
           "url": "https://api.openf1.org/v1/drivers?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:24.393699Z",
+          "obtido_em_utc": "2026-11-27T22:36:56.748599Z",
           "sha256": "1e129800e948b15392747dcf90481de44fd05fcf13a5a1d79365f0d713b9629c"
         },
         {
@@ -5060,7 +5460,7 @@
           "endpoint": "session_result",
           "url": "https://api.openf1.org/v1/session_result?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:32.547592Z",
+          "obtido_em_utc": "2026-11-27T22:37:04.755548Z",
           "sha256": "e701d19cee25385878fca9e01c0cc39f2c6e690f60aaf8f14ef421d8d9b7f807"
         },
         {
@@ -5068,7 +5468,7 @@
           "endpoint": "weather",
           "url": "https://api.openf1.org/v1/weather?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:40.678153Z",
+          "obtido_em_utc": "2026-11-27T22:37:12.913785Z",
           "sha256": "930957007d7589ab03280438c8698264fd682d60fa6439681c73f2196eba940c"
         },
         {
@@ -5076,7 +5476,7 @@
           "endpoint": "laps",
           "url": "https://api.openf1.org/v1/laps?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:49.295833Z",
+          "obtido_em_utc": "2026-11-27T22:37:21.576051Z",
           "sha256": "84eb9dbef03f7cbfa81c09b1df3014ec5f3c5411af68921c512c594788c57145"
         },
         {
@@ -5084,7 +5484,7 @@
           "endpoint": "stints",
           "url": "https://api.openf1.org/v1/stints?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:56.659584Z",
+          "obtido_em_utc": "2026-11-27T22:37:28.906474Z",
           "sha256": "8e97e598f89ed7a0d80dd5cc7f08051366fbe74d34532e0cea248d07440e68ef"
         },
         {
@@ -5092,7 +5492,7 @@
           "endpoint": "pit",
           "url": "https://api.openf1.org/v1/pit?session_key=11421",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:04.805399Z",
+          "obtido_em_utc": "2026-11-27T22:37:36.951968Z",
           "sha256": "60bf6e35e118ba002a7047b31ce85588aba5fde625547086f5e2ab4e46ed56c1"
         }
       ]
@@ -9931,7 +10331,7 @@
           "endpoint": "sessions",
           "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:08.395264Z",
+          "obtido_em_utc": "2026-11-27T22:36:40.830521Z",
           "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
         },
         {
@@ -9939,7 +10339,7 @@
           "endpoint": "race_control",
           "url": "https://api.openf1.org/v1/race_control?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:12.743094Z",
+          "obtido_em_utc": "2026-11-27T22:37:44.927319Z",
           "sha256": "c34020859a2c5a03bd2b95c1a990649af2ca4bfa8f866227a74b5b07b2f29c03"
         },
         {
@@ -9947,7 +10347,7 @@
           "endpoint": "drivers",
           "url": "https://api.openf1.org/v1/drivers?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:20.568229Z",
+          "obtido_em_utc": "2026-11-27T22:37:52.769894Z",
           "sha256": "bf7f6932eba649808bdd5abf4378ca80313710582111377d604416b4bcd01ea2"
         },
         {
@@ -9955,7 +10355,7 @@
           "endpoint": "session_result",
           "url": "https://api.openf1.org/v1/session_result?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:28.552959Z",
+          "obtido_em_utc": "2026-11-27T22:38:00.743369Z",
           "sha256": "87c6565a485cd71ff1728654991a93c3717c550ecce146fa7b5ebc9015627bd6"
         },
         {
@@ -9963,7 +10363,7 @@
           "endpoint": "weather",
           "url": "https://api.openf1.org/v1/weather?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:36.849454Z",
+          "obtido_em_utc": "2026-11-27T22:38:08.917020Z",
           "sha256": "8cf162f8026ee81551d5a79d359d0cfe61554326d35fb5407e89c7a060442ee9"
         },
         {
@@ -9971,7 +10371,7 @@
           "endpoint": "laps",
           "url": "https://api.openf1.org/v1/laps?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:45.332880Z",
+          "obtido_em_utc": "2026-11-27T22:38:17.579463Z",
           "sha256": "616ff8f0c84171056f566325996ab4a33f7dc72d2f4e83ddb38379e19cf460b6"
         },
         {
@@ -9979,7 +10379,7 @@
           "endpoint": "stints",
           "url": "https://api.openf1.org/v1/stints?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:19:52.705552Z",
+          "obtido_em_utc": "2026-11-27T22:38:24.910953Z",
           "sha256": "aea6f442f5479d2e2ec8d50785fe375c8822cb39e036f698d5a65d3ed0210107"
         },
         {
@@ -9987,8 +10387,8 @@
           "endpoint": "pit",
           "url": "https://api.openf1.org/v1/pit?session_key=11422",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:00.785391Z",
-          "sha256": "be6cd04a0aea04cf8053ab058898d6b38a98b0a389c801d393df5397f340a6fa"
+          "obtido_em_utc": "2026-11-27T22:38:32.946568Z",
+          "sha256": "69ddbfd6b0b5cd517d26d53a4fa4cfb7a65e49c08d74b74213a34f00f4a1beaf"
         }
       ]
     },
@@ -13570,7 +13970,7 @@
           "endpoint": "sessions",
           "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:08.395264Z",
+          "obtido_em_utc": "2026-11-28T21:14:02.441269Z",
           "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
         },
         {
@@ -13578,7 +13978,7 @@
           "endpoint": "race_control",
           "url": "https://api.openf1.org/v1/race_control?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:08.580097Z",
+          "obtido_em_utc": "2026-11-28T21:14:10.445611Z",
           "sha256": "199cc6ea3d572aef0779515695c184db15382a4f6119ac81f7c0b9d69ff6c441"
         },
         {
@@ -13586,7 +13986,7 @@
           "endpoint": "drivers",
           "url": "https://api.openf1.org/v1/drivers?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:16.587370Z",
+          "obtido_em_utc": "2026-11-28T21:14:18.446624Z",
           "sha256": "2090aa1fc64eae6241396ec16a9af2b1d829d43e107780424b281df08680c0f1"
         },
         {
@@ -13594,7 +13994,7 @@
           "endpoint": "session_result",
           "url": "https://api.openf1.org/v1/session_result?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:24.564374Z",
+          "obtido_em_utc": "2026-11-28T21:14:26.380997Z",
           "sha256": "dda18185c61f74421cd022cc19aa5d19dc6fb118bf6f3ba4e6074fa1926d414e"
         },
         {
@@ -13602,7 +14002,7 @@
           "endpoint": "weather",
           "url": "https://api.openf1.org/v1/weather?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:32.794996Z",
+          "obtido_em_utc": "2026-11-28T21:14:34.576130Z",
           "sha256": "3323ef76d2641c90bc3a724f4d2761a42c53c00a9d52881a42aaf337309e8ae3"
         },
         {
@@ -13610,7 +14010,7 @@
           "endpoint": "laps",
           "url": "https://api.openf1.org/v1/laps?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:41.226361Z",
+          "obtido_em_utc": "2026-11-28T21:14:42.871282Z",
           "sha256": "30dcbe4eac68a2e5d9fa48aa6961506d64dc388082324de52f089de4b25010f7"
         },
         {
@@ -13618,7 +14018,7 @@
           "endpoint": "stints",
           "url": "https://api.openf1.org/v1/stints?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:48.782632Z",
+          "obtido_em_utc": "2026-11-28T21:14:50.536797Z",
           "sha256": "305d81e65351d183cb0ea5a749231c81f645f426bd3570da4b0450a82ec9134c"
         },
         {
@@ -13626,8 +14026,8 @@
           "endpoint": "pit",
           "url": "https://api.openf1.org/v1/pit?session_key=11423",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:20:56.918854Z",
-          "sha256": "68947ea183b7169f11b486f7c9ba41c29249d2665b68071036f5003b61635d87"
+          "obtido_em_utc": "2026-11-28T21:14:58.497426Z",
+          "sha256": "617470b2cfc6b424606356b2593b132d22b0a95b54604f4ee2825537426a9c2d"
         }
       ]
     },
@@ -16891,7 +17291,7 @@
           "endpoint": "sessions",
           "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:18:08.395264Z",
+          "obtido_em_utc": "2026-11-28T21:14:02.441269Z",
           "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
         },
         {
@@ -16899,7 +17299,7 @@
           "endpoint": "race_control",
           "url": "https://api.openf1.org/v1/race_control?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:04.705317Z",
+          "obtido_em_utc": "2026-11-28T21:15:06.379747Z",
           "sha256": "1f34759a505ed052075841bfaadf8053f1f36fab83a2596b86e6389b45e73ab8"
         },
         {
@@ -16907,7 +17307,7 @@
           "endpoint": "drivers",
           "url": "https://api.openf1.org/v1/drivers?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:12.701593Z",
+          "obtido_em_utc": "2026-11-28T21:15:14.446879Z",
           "sha256": "30c4dac156757efd7886e57d2078d956074c3d944f158f586cbec6d8cea64e03"
         },
         {
@@ -16915,7 +17315,7 @@
           "endpoint": "session_result",
           "url": "https://api.openf1.org/v1/session_result?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:20.618624Z",
+          "obtido_em_utc": "2026-11-28T21:15:22.383045Z",
           "sha256": "4f8556d176405d4d2fbcd5d9ee49298d012154fd67f5f830ade157660d1bd0a3"
         },
         {
@@ -16923,7 +17323,7 @@
           "endpoint": "weather",
           "url": "https://api.openf1.org/v1/weather?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:28.859521Z",
+          "obtido_em_utc": "2026-11-28T21:15:30.498120Z",
           "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a"
         },
         {
@@ -16931,7 +17331,7 @@
           "endpoint": "laps",
           "url": "https://api.openf1.org/v1/laps?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:37.211919Z",
+          "obtido_em_utc": "2026-11-28T21:15:38.852867Z",
           "sha256": "e956f4c328fd41c22d361a1d8543feab9ce657b104789f8577515813fe499e3f"
         },
         {
@@ -16939,7 +17339,7 @@
           "endpoint": "stints",
           "url": "https://api.openf1.org/v1/stints?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:44.768253Z",
+          "obtido_em_utc": "2026-11-28T21:15:46.539564Z",
           "sha256": "c70c6d9c23c6249689791f55b731c470c1ac9853c327a5a75870e491e717f4f7"
         },
         {
@@ -16947,8 +17347,8 @@
           "endpoint": "pit",
           "url": "https://api.openf1.org/v1/pit?session_key=11424",
           "status": 200,
-          "obtido_em_utc": "2026-11-29T06:21:52.791269Z",
-          "sha256": "7079870a6434c91a43aca56726bedb89ce7e377d7af76bbb54deb8ba5eb41524"
+          "obtido_em_utc": "2026-11-28T21:15:54.537695Z",
+          "sha256": "c5944e7f8caaf65555ff2acbecbfe4f421cac154d01e77b02e69344e60d22e4d"
         }
       ]
     },
@@ -16957,8 +17357,6049 @@
       "nome": "Race",
       "inicio_utc": "2026-11-29T16:00:00+00:00",
       "fim_programado_utc": "2026-11-29T18:00:00+00:00",
-      "estado": "aguardando_sessao",
-      "fontes": []
+      "estado": "dados_recebidos",
+      "cobertura": {
+        "race_control": 131,
+        "drivers": 22,
+        "session_result": 22,
+        "weather": 144,
+        "laps": 1135,
+        "stints": 63,
+        "pit": 41
+      },
+      "encerramento_observado_utc": "2026-11-29T17:27:31.934000+00:00",
+      "tempos": [
+        {
+          "numero": 12,
+          "piloto_id": "antonelli",
+          "piloto": "Kimi ANTONELLI",
+          "equipe": "Mercedes",
+          "posicao": 1,
+          "duracao": 5038.209,
+          "gap": 0,
+          "voltas": 57
+        },
+        {
+          "numero": 63,
+          "piloto_id": "russell",
+          "piloto": "George RUSSELL",
+          "equipe": "Mercedes",
+          "posicao": 2,
+          "duracao": 5069.685,
+          "gap": 31.476,
+          "voltas": 57
+        },
+        {
+          "numero": 81,
+          "piloto_id": "piastri",
+          "piloto": "Oscar PIASTRI",
+          "equipe": "McLaren",
+          "posicao": 3,
+          "duracao": 5071.226,
+          "gap": 33.017,
+          "voltas": 57
+        },
+        {
+          "numero": 3,
+          "piloto_id": "max_verstappen",
+          "piloto": "Max VERSTAPPEN",
+          "equipe": "Red Bull Racing",
+          "posicao": 4,
+          "duracao": 5072.463,
+          "gap": 34.254,
+          "voltas": 57
+        },
+        {
+          "numero": 1,
+          "piloto_id": "norris",
+          "piloto": "Lando NORRIS",
+          "equipe": "McLaren",
+          "posicao": 5,
+          "duracao": 5077.34,
+          "gap": 39.131,
+          "voltas": 57
+        },
+        {
+          "numero": 44,
+          "piloto_id": "hamilton",
+          "piloto": "Lewis HAMILTON",
+          "equipe": "Ferrari",
+          "posicao": 6,
+          "duracao": 5095.727,
+          "gap": 57.518,
+          "voltas": 57
+        },
+        {
+          "numero": 16,
+          "piloto_id": "leclerc",
+          "piloto": "Charles LECLERC",
+          "equipe": "Ferrari",
+          "posicao": 7,
+          "duracao": 5096.21,
+          "gap": 58.001,
+          "voltas": 57
+        },
+        {
+          "numero": 6,
+          "piloto_id": "hadjar",
+          "piloto": "Isack HADJAR",
+          "equipe": "Red Bull Racing",
+          "posicao": 8,
+          "duracao": 5097.532,
+          "gap": 59.323,
+          "voltas": 57
+        },
+        {
+          "numero": 30,
+          "piloto_id": "lawson",
+          "piloto": "Liam LAWSON",
+          "equipe": "Racing Bulls",
+          "posicao": 9,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 5,
+          "piloto_id": "bortoleto",
+          "piloto": "Gabriel BORTOLETO",
+          "equipe": "Audi",
+          "posicao": 10,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 87,
+          "piloto_id": "bearman",
+          "piloto": "Oliver BEARMAN",
+          "equipe": "Haas F1 Team",
+          "posicao": 11,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 27,
+          "piloto_id": "hulkenberg",
+          "piloto": "Nico HULKENBERG",
+          "equipe": "Audi",
+          "posicao": 12,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 43,
+          "piloto_id": "colapinto",
+          "piloto": "Franco COLAPINTO",
+          "equipe": "Alpine",
+          "posicao": 13,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 10,
+          "piloto_id": "gasly",
+          "piloto": "Pierre GASLY",
+          "equipe": "Alpine",
+          "posicao": 14,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 55,
+          "piloto_id": "sainz",
+          "piloto": "Carlos SAINZ",
+          "equipe": "Williams",
+          "posicao": 15,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 51,
+          "piloto_id": null,
+          "piloto": "Rafael CAMARA",
+          "equipe": "Haas F1 Team",
+          "posicao": 16,
+          "duracao": null,
+          "gap": "+1 LAP",
+          "voltas": 56
+        },
+        {
+          "numero": 23,
+          "piloto_id": "albon",
+          "piloto": "Alexander ALBON",
+          "equipe": "Williams",
+          "posicao": 17,
+          "duracao": null,
+          "gap": "+2 LAPS",
+          "voltas": 55
+        },
+        {
+          "numero": 11,
+          "piloto_id": "perez",
+          "piloto": "Sergio PEREZ",
+          "equipe": "Cadillac",
+          "posicao": 18,
+          "duracao": null,
+          "gap": "+2 LAPS",
+          "voltas": 55
+        },
+        {
+          "numero": 77,
+          "piloto_id": "bottas",
+          "piloto": "Valtteri BOTTAS",
+          "equipe": "Cadillac",
+          "posicao": 19,
+          "duracao": null,
+          "gap": "+3 LAPS",
+          "voltas": 54
+        },
+        {
+          "numero": 14,
+          "piloto_id": "alonso",
+          "piloto": "Fernando ALONSO",
+          "equipe": "Aston Martin",
+          "posicao": null,
+          "duracao": null,
+          "gap": null,
+          "voltas": 34
+        },
+        {
+          "numero": 18,
+          "piloto_id": "stroll",
+          "piloto": "Lance STROLL",
+          "equipe": "Aston Martin",
+          "posicao": null,
+          "duracao": null,
+          "gap": null,
+          "voltas": 25
+        },
+        {
+          "numero": 41,
+          "piloto_id": "arvid_lindblad",
+          "piloto": "Arvid LINDBLAD",
+          "equipe": "Racing Bulls",
+          "posicao": null,
+          "duracao": null,
+          "gap": null,
+          "voltas": 12
+        }
+      ],
+      "dados_descritivos": {
+        "voltas_por_piloto": [
+          {
+            "piloto": "George RUSSELL",
+            "piloto_id": "openf1:63",
+            "voltas": [
+              [
+                1,
+                88.77
+              ],
+              [
+                2,
+                88.021
+              ],
+              [
+                3,
+                87.854
+              ],
+              [
+                4,
+                89.024
+              ],
+              [
+                5,
+                88.308
+              ],
+              [
+                6,
+                88.216
+              ],
+              [
+                7,
+                88.055
+              ],
+              [
+                8,
+                88.042
+              ],
+              [
+                9,
+                88.01
+              ],
+              [
+                10,
+                88.209
+              ],
+              [
+                11,
+                98.291
+              ],
+              [
+                12,
+                111.748
+              ],
+              [
+                13,
+                87.7
+              ],
+              [
+                14,
+                86.852
+              ],
+              [
+                15,
+                87.167
+              ],
+              [
+                16,
+                87.331
+              ],
+              [
+                17,
+                87.515
+              ],
+              [
+                18,
+                87.648
+              ],
+              [
+                19,
+                87.676
+              ],
+              [
+                20,
+                88.041
+              ],
+              [
+                21,
+                88.394
+              ],
+              [
+                22,
+                88.456
+              ],
+              [
+                23,
+                88.271
+              ],
+              [
+                24,
+                88.599
+              ],
+              [
+                25,
+                88.268
+              ],
+              [
+                26,
+                88.175
+              ],
+              [
+                27,
+                88.593
+              ],
+              [
+                28,
+                88.297
+              ],
+              [
+                29,
+                88.595
+              ],
+              [
+                30,
+                88.502
+              ],
+              [
+                31,
+                87.915
+              ],
+              [
+                32,
+                87.863
+              ],
+              [
+                33,
+                87.768
+              ],
+              [
+                34,
+                91.992
+              ],
+              [
+                35,
+                117.53
+              ],
+              [
+                36,
+                87.173
+              ],
+              [
+                37,
+                86.444
+              ],
+              [
+                38,
+                86.583
+              ],
+              [
+                39,
+                86.98
+              ],
+              [
+                40,
+                86.946
+              ],
+              [
+                41,
+                87.114
+              ],
+              [
+                42,
+                87.391
+              ],
+              [
+                43,
+                87.179
+              ],
+              [
+                44,
+                87.172
+              ],
+              [
+                45,
+                87.127
+              ],
+              [
+                46,
+                87.268
+              ],
+              [
+                47,
+                87.654
+              ],
+              [
+                48,
+                87.466
+              ],
+              [
+                49,
+                87.616
+              ],
+              [
+                50,
+                87.748
+              ],
+              [
+                51,
+                87.637
+              ],
+              [
+                52,
+                87.195
+              ],
+              [
+                53,
+                87.51
+              ],
+              [
+                54,
+                87.34
+              ],
+              [
+                55,
+                87.636
+              ],
+              [
+                56,
+                87.409
+              ],
+              [
+                57,
+                87.741
+              ]
+            ]
+          },
+          {
+            "piloto": "Kimi ANTONELLI",
+            "piloto_id": "openf1:12",
+            "voltas": [
+              [
+                1,
+                89.676
+              ],
+              [
+                2,
+                87.899
+              ],
+              [
+                3,
+                87.662
+              ],
+              [
+                4,
+                89.359
+              ],
+              [
+                5,
+                88.154
+              ],
+              [
+                6,
+                88.183
+              ],
+              [
+                7,
+                88.204
+              ],
+              [
+                8,
+                87.982
+              ],
+              [
+                9,
+                88.1
+              ],
+              [
+                10,
+                88.12
+              ],
+              [
+                11,
+                99.331
+              ],
+              [
+                12,
+                116.805
+              ],
+              [
+                13,
+                89.423
+              ],
+              [
+                14,
+                87.2
+              ],
+              [
+                15,
+                86.962
+              ],
+              [
+                16,
+                87.317
+              ],
+              [
+                17,
+                87.311
+              ],
+              [
+                18,
+                87.324
+              ],
+              [
+                19,
+                87.259
+              ],
+              [
+                20,
+                87.776
+              ],
+              [
+                21,
+                87.469
+              ],
+              [
+                22,
+                88.107
+              ],
+              [
+                23,
+                87.682
+              ],
+              [
+                24,
+                87.813
+              ],
+              [
+                25,
+                87.508
+              ],
+              [
+                26,
+                87.422
+              ],
+              [
+                27,
+                87.643
+              ],
+              [
+                28,
+                87.828
+              ],
+              [
+                29,
+                87.497
+              ],
+              [
+                30,
+                88.123
+              ],
+              [
+                31,
+                88.293
+              ],
+              [
+                32,
+                87.585
+              ],
+              [
+                33,
+                87.794
+              ],
+              [
+                34,
+                87.697
+              ],
+              [
+                35,
+                91.056
+              ],
+              [
+                36,
+                108.851
+              ],
+              [
+                37,
+                85.407
+              ],
+              [
+                38,
+                86.508
+              ],
+              [
+                39,
+                85.871
+              ],
+              [
+                40,
+                86.262
+              ],
+              [
+                41,
+                86.015
+              ],
+              [
+                42,
+                86.107
+              ],
+              [
+                43,
+                86.264
+              ],
+              [
+                44,
+                87.025
+              ],
+              [
+                45,
+                86.049
+              ],
+              [
+                46,
+                86.444
+              ],
+              [
+                47,
+                86.109
+              ],
+              [
+                48,
+                86.026
+              ],
+              [
+                49,
+                85.838
+              ],
+              [
+                50,
+                85.998
+              ],
+              [
+                51,
+                87.045
+              ],
+              [
+                52,
+                86.757
+              ],
+              [
+                53,
+                86.226
+              ],
+              [
+                54,
+                85.651
+              ],
+              [
+                55,
+                87.0
+              ],
+              [
+                56,
+                85.79
+              ],
+              [
+                57,
+                85.799
+              ],
+              [
+                58,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Oscar PIASTRI",
+            "piloto_id": "openf1:81",
+            "voltas": [
+              [
+                1,
+                90.771
+              ],
+              [
+                2,
+                88.938
+              ],
+              [
+                3,
+                88.645
+              ],
+              [
+                4,
+                88.98
+              ],
+              [
+                5,
+                88.743
+              ],
+              [
+                6,
+                88.741
+              ],
+              [
+                7,
+                88.673
+              ],
+              [
+                8,
+                88.769
+              ],
+              [
+                9,
+                88.933
+              ],
+              [
+                10,
+                88.835
+              ],
+              [
+                11,
+                98.868
+              ],
+              [
+                12,
+                112.303
+              ],
+              [
+                13,
+                88.502
+              ],
+              [
+                14,
+                89.384
+              ],
+              [
+                15,
+                88.234
+              ],
+              [
+                16,
+                87.671
+              ],
+              [
+                17,
+                87.734
+              ],
+              [
+                18,
+                87.769
+              ],
+              [
+                19,
+                87.95
+              ],
+              [
+                20,
+                88.124
+              ],
+              [
+                21,
+                88.13
+              ],
+              [
+                22,
+                88.2
+              ],
+              [
+                23,
+                88.582
+              ],
+              [
+                24,
+                88.398
+              ],
+              [
+                25,
+                88.954
+              ],
+              [
+                26,
+                88.462
+              ],
+              [
+                27,
+                87.893
+              ],
+              [
+                28,
+                88.023
+              ],
+              [
+                29,
+                88.246
+              ],
+              [
+                30,
+                87.69
+              ],
+              [
+                31,
+                87.981
+              ],
+              [
+                32,
+                87.813
+              ],
+              [
+                33,
+                92.414
+              ],
+              [
+                34,
+                109.797
+              ],
+              [
+                35,
+                86.533
+              ],
+              [
+                36,
+                86.552
+              ],
+              [
+                37,
+                86.965
+              ],
+              [
+                38,
+                86.984
+              ],
+              [
+                39,
+                86.88
+              ],
+              [
+                40,
+                86.895
+              ],
+              [
+                41,
+                87.061
+              ],
+              [
+                42,
+                87.662
+              ],
+              [
+                43,
+                87.435
+              ],
+              [
+                44,
+                87.374
+              ],
+              [
+                45,
+                87.289
+              ],
+              [
+                46,
+                87.476
+              ],
+              [
+                47,
+                87.56
+              ],
+              [
+                48,
+                87.593
+              ],
+              [
+                49,
+                87.415
+              ],
+              [
+                50,
+                87.337
+              ],
+              [
+                51,
+                87.186
+              ],
+              [
+                52,
+                86.944
+              ],
+              [
+                53,
+                86.978
+              ],
+              [
+                54,
+                86.865
+              ],
+              [
+                55,
+                86.783
+              ],
+              [
+                56,
+                87.204
+              ],
+              [
+                57,
+                87.482
+              ]
+            ]
+          },
+          {
+            "piloto": "Isack HADJAR",
+            "piloto_id": "openf1:6",
+            "voltas": [
+              [
+                1,
+                91.74
+              ],
+              [
+                2,
+                89.165
+              ],
+              [
+                3,
+                88.634
+              ],
+              [
+                4,
+                88.982
+              ],
+              [
+                5,
+                89.135
+              ],
+              [
+                6,
+                90.651
+              ],
+              [
+                7,
+                89.684
+              ],
+              [
+                8,
+                89.595
+              ],
+              [
+                9,
+                89.615
+              ],
+              [
+                10,
+                89.748
+              ],
+              [
+                11,
+                104.073
+              ],
+              [
+                12,
+                123.886
+              ],
+              [
+                13,
+                87.207
+              ],
+              [
+                14,
+                88.92
+              ],
+              [
+                15,
+                87.835
+              ],
+              [
+                16,
+                89.662
+              ],
+              [
+                17,
+                88.118
+              ],
+              [
+                18,
+                87.954
+              ],
+              [
+                19,
+                88.157
+              ],
+              [
+                20,
+                88.253
+              ],
+              [
+                21,
+                88.808
+              ],
+              [
+                23,
+                88.787
+              ],
+              [
+                24,
+                88.765
+              ],
+              [
+                25,
+                88.918
+              ],
+              [
+                26,
+                89.201
+              ],
+              [
+                27,
+                89.44
+              ],
+              [
+                28,
+                88.328
+              ],
+              [
+                29,
+                88.084
+              ],
+              [
+                30,
+                88.037
+              ],
+              [
+                31,
+                93.347
+              ],
+              [
+                32,
+                112.717
+              ],
+              [
+                33,
+                87.468
+              ],
+              [
+                34,
+                86.623
+              ],
+              [
+                35,
+                86.932
+              ],
+              [
+                36,
+                86.92
+              ],
+              [
+                37,
+                87.107
+              ],
+              [
+                38,
+                87.666
+              ],
+              [
+                39,
+                86.887
+              ],
+              [
+                40,
+                86.989
+              ],
+              [
+                41,
+                87.292
+              ],
+              [
+                42,
+                86.969
+              ],
+              [
+                43,
+                87.197
+              ],
+              [
+                44,
+                87.239
+              ],
+              [
+                45,
+                86.972
+              ],
+              [
+                46,
+                87.099
+              ],
+              [
+                47,
+                87.225
+              ],
+              [
+                48,
+                87.396
+              ],
+              [
+                49,
+                87.141
+              ],
+              [
+                50,
+                86.803
+              ],
+              [
+                51,
+                86.615
+              ],
+              [
+                52,
+                86.673
+              ],
+              [
+                53,
+                86.406
+              ],
+              [
+                54,
+                86.734
+              ],
+              [
+                55,
+                86.459
+              ],
+              [
+                56,
+                86.686
+              ],
+              [
+                57,
+                86.602
+              ]
+            ]
+          },
+          {
+            "piloto": "Max VERSTAPPEN",
+            "piloto_id": "openf1:3",
+            "voltas": [
+              [
+                1,
+                92.309
+              ],
+              [
+                2,
+                89.371
+              ],
+              [
+                3,
+                88.553
+              ],
+              [
+                4,
+                88.974
+              ],
+              [
+                5,
+                89.14
+              ],
+              [
+                6,
+                89.099
+              ],
+              [
+                7,
+                88.766
+              ],
+              [
+                8,
+                88.898
+              ],
+              [
+                9,
+                88.928
+              ],
+              [
+                10,
+                88.825
+              ],
+              [
+                11,
+                99.31
+              ],
+              [
+                12,
+                112.105
+              ],
+              [
+                13,
+                87.997
+              ],
+              [
+                14,
+                88.337
+              ],
+              [
+                15,
+                87.666
+              ],
+              [
+                16,
+                87.988
+              ],
+              [
+                17,
+                87.967
+              ],
+              [
+                18,
+                88.157
+              ],
+              [
+                19,
+                88.363
+              ],
+              [
+                20,
+                88.677
+              ],
+              [
+                21,
+                88.61
+              ],
+              [
+                22,
+                88.851
+              ],
+              [
+                23,
+                88.995
+              ],
+              [
+                24,
+                88.985
+              ],
+              [
+                25,
+                88.909
+              ],
+              [
+                26,
+                88.995
+              ],
+              [
+                27,
+                88.571
+              ],
+              [
+                28,
+                88.505
+              ],
+              [
+                29,
+                88.373
+              ],
+              [
+                30,
+                88.423
+              ],
+              [
+                31,
+                92.877
+              ],
+              [
+                32,
+                109.302
+              ],
+              [
+                33,
+                86.503
+              ],
+              [
+                34,
+                86.845
+              ],
+              [
+                35,
+                87.158
+              ],
+              [
+                36,
+                87.213
+              ],
+              [
+                37,
+                87.214
+              ],
+              [
+                38,
+                87.369
+              ],
+              [
+                39,
+                87.418
+              ],
+              [
+                40,
+                87.138
+              ],
+              [
+                41,
+                86.87
+              ],
+              [
+                42,
+                87.09
+              ],
+              [
+                43,
+                87.362
+              ],
+              [
+                44,
+                86.992
+              ],
+              [
+                45,
+                87.233
+              ],
+              [
+                46,
+                87.304
+              ],
+              [
+                47,
+                87.23
+              ],
+              [
+                48,
+                86.963
+              ],
+              [
+                49,
+                87.109
+              ],
+              [
+                50,
+                87.082
+              ],
+              [
+                51,
+                86.588
+              ],
+              [
+                52,
+                86.852
+              ],
+              [
+                53,
+                86.738
+              ],
+              [
+                54,
+                86.522
+              ],
+              [
+                55,
+                86.54
+              ],
+              [
+                56,
+                86.604
+              ],
+              [
+                57,
+                86.142
+              ]
+            ]
+          },
+          {
+            "piloto": "Lando NORRIS",
+            "piloto_id": "openf1:1",
+            "voltas": [
+              [
+                1,
+                93.242
+              ],
+              [
+                2,
+                89.212
+              ],
+              [
+                3,
+                88.865
+              ],
+              [
+                4,
+                88.931
+              ],
+              [
+                5,
+                88.991
+              ],
+              [
+                6,
+                89.594
+              ],
+              [
+                7,
+                89.726
+              ],
+              [
+                8,
+                89.632
+              ],
+              [
+                9,
+                89.707
+              ],
+              [
+                10,
+                89.579
+              ],
+              [
+                11,
+                101.441
+              ],
+              [
+                12,
+                110.452
+              ],
+              [
+                13,
+                88.788
+              ],
+              [
+                14,
+                87.704
+              ],
+              [
+                15,
+                89.148
+              ],
+              [
+                16,
+                87.877
+              ],
+              [
+                17,
+                87.483
+              ],
+              [
+                18,
+                87.608
+              ],
+              [
+                19,
+                87.753
+              ],
+              [
+                20,
+                87.806
+              ],
+              [
+                21,
+                87.808
+              ],
+              [
+                22,
+                88.077
+              ],
+              [
+                23,
+                88.229
+              ],
+              [
+                24,
+                88.552
+              ],
+              [
+                25,
+                88.731
+              ],
+              [
+                26,
+                88.854
+              ],
+              [
+                27,
+                88.468
+              ],
+              [
+                28,
+                88.649
+              ],
+              [
+                29,
+                88.423
+              ],
+              [
+                30,
+                88.395
+              ],
+              [
+                31,
+                88.311
+              ],
+              [
+                32,
+                87.671
+              ],
+              [
+                33,
+                87.617
+              ],
+              [
+                34,
+                87.552
+              ],
+              [
+                35,
+                87.476
+              ],
+              [
+                36,
+                87.488
+              ],
+              [
+                37,
+                87.728
+              ],
+              [
+                38,
+                92.803
+              ],
+              [
+                39,
+                108.222
+              ],
+              [
+                40,
+                86.362
+              ],
+              [
+                41,
+                86.171
+              ],
+              [
+                42,
+                86.241
+              ],
+              [
+                43,
+                86.565
+              ],
+              [
+                44,
+                86.598
+              ],
+              [
+                45,
+                87.533
+              ],
+              [
+                46,
+                87.624
+              ],
+              [
+                47,
+                87.593
+              ],
+              [
+                48,
+                87.183
+              ],
+              [
+                49,
+                87.348
+              ],
+              [
+                50,
+                86.986
+              ],
+              [
+                51,
+                87.453
+              ],
+              [
+                52,
+                87.129
+              ],
+              [
+                53,
+                87.261
+              ],
+              [
+                54,
+                86.805
+              ],
+              [
+                55,
+                86.882
+              ],
+              [
+                56,
+                86.774
+              ],
+              [
+                57,
+                86.737
+              ]
+            ]
+          },
+          {
+            "piloto": "Lewis HAMILTON",
+            "piloto_id": "openf1:44",
+            "voltas": [
+              [
+                1,
+                93.576
+              ],
+              [
+                2,
+                89.589
+              ],
+              [
+                3,
+                89.222
+              ],
+              [
+                4,
+                88.926
+              ],
+              [
+                5,
+                89.0
+              ],
+              [
+                6,
+                89.156
+              ],
+              [
+                7,
+                89.671
+              ],
+              [
+                8,
+                89.606
+              ],
+              [
+                9,
+                89.887
+              ],
+              [
+                10,
+                89.604
+              ],
+              [
+                11,
+                103.757
+              ],
+              [
+                12,
+                90.497
+              ],
+              [
+                13,
+                89.194
+              ],
+              [
+                14,
+                88.998
+              ],
+              [
+                15,
+                88.855
+              ],
+              [
+                16,
+                93.326
+              ],
+              [
+                17,
+                110.525
+              ],
+              [
+                18,
+                87.76
+              ],
+              [
+                19,
+                87.787
+              ],
+              [
+                20,
+                87.806
+              ],
+              [
+                21,
+                89.135
+              ],
+              [
+                23,
+                88.815
+              ],
+              [
+                24,
+                88.177
+              ],
+              [
+                25,
+                87.968
+              ],
+              [
+                26,
+                87.965
+              ],
+              [
+                27,
+                88.121
+              ],
+              [
+                28,
+                88.457
+              ],
+              [
+                29,
+                88.134
+              ],
+              [
+                30,
+                87.614
+              ],
+              [
+                31,
+                88.148
+              ],
+              [
+                32,
+                87.705
+              ],
+              [
+                33,
+                87.902
+              ],
+              [
+                34,
+                87.851
+              ],
+              [
+                35,
+                87.86
+              ],
+              [
+                36,
+                88.105
+              ],
+              [
+                37,
+                93.281
+              ],
+              [
+                38,
+                110.283
+              ],
+              [
+                39,
+                86.788
+              ],
+              [
+                40,
+                87.102
+              ],
+              [
+                41,
+                86.822
+              ],
+              [
+                42,
+                86.693
+              ],
+              [
+                43,
+                86.989
+              ],
+              [
+                44,
+                86.995
+              ],
+              [
+                45,
+                87.111
+              ],
+              [
+                46,
+                87.242
+              ],
+              [
+                47,
+                87.381
+              ],
+              [
+                48,
+                87.554
+              ],
+              [
+                49,
+                87.33
+              ],
+              [
+                50,
+                87.401
+              ],
+              [
+                51,
+                87.161
+              ],
+              [
+                52,
+                87.166
+              ],
+              [
+                53,
+                87.199
+              ],
+              [
+                54,
+                87.065
+              ],
+              [
+                55,
+                87.33
+              ],
+              [
+                56,
+                87.208
+              ],
+              [
+                57,
+                87.285
+              ]
+            ]
+          },
+          {
+            "piloto": "Charles LECLERC",
+            "piloto_id": "openf1:16",
+            "voltas": [
+              [
+                1,
+                94.643
+              ],
+              [
+                2,
+                89.781
+              ],
+              [
+                3,
+                89.08
+              ],
+              [
+                4,
+                88.732
+              ],
+              [
+                5,
+                89.205
+              ],
+              [
+                6,
+                89.13
+              ],
+              [
+                7,
+                89.448
+              ],
+              [
+                8,
+                89.802
+              ],
+              [
+                9,
+                89.651
+              ],
+              [
+                10,
+                89.586
+              ],
+              [
+                11,
+                103.551
+              ],
+              [
+                12,
+                88.503
+              ],
+              [
+                13,
+                88.878
+              ],
+              [
+                14,
+                89.693
+              ],
+              [
+                15,
+                93.248
+              ],
+              [
+                16,
+                121.188
+              ],
+              [
+                17,
+                88.34
+              ],
+              [
+                18,
+                88.591
+              ],
+              [
+                19,
+                87.7
+              ],
+              [
+                20,
+                87.805
+              ],
+              [
+                21,
+                88.103
+              ],
+              [
+                23,
+                88.191
+              ],
+              [
+                24,
+                88.257
+              ],
+              [
+                25,
+                88.177
+              ],
+              [
+                26,
+                88.453
+              ],
+              [
+                27,
+                88.609
+              ],
+              [
+                28,
+                88.737
+              ],
+              [
+                29,
+                88.029
+              ],
+              [
+                30,
+                92.739
+              ],
+              [
+                31,
+                109.551
+              ],
+              [
+                32,
+                88.631
+              ],
+              [
+                33,
+                87.324
+              ],
+              [
+                34,
+                87.002
+              ],
+              [
+                35,
+                87.075
+              ],
+              [
+                36,
+                86.985
+              ],
+              [
+                37,
+                87.228
+              ],
+              [
+                38,
+                87.247
+              ],
+              [
+                39,
+                86.871
+              ],
+              [
+                40,
+                86.864
+              ],
+              [
+                41,
+                86.969
+              ],
+              [
+                42,
+                86.871
+              ],
+              [
+                43,
+                87.335
+              ],
+              [
+                44,
+                87.002
+              ],
+              [
+                45,
+                86.772
+              ],
+              [
+                46,
+                87.077
+              ],
+              [
+                47,
+                87.203
+              ],
+              [
+                48,
+                87.061
+              ],
+              [
+                49,
+                86.916
+              ],
+              [
+                50,
+                86.893
+              ],
+              [
+                51,
+                86.676
+              ],
+              [
+                52,
+                86.471
+              ],
+              [
+                53,
+                86.513
+              ],
+              [
+                54,
+                86.815
+              ],
+              [
+                55,
+                87.029
+              ],
+              [
+                56,
+                87.32
+              ],
+              [
+                57,
+                87.201
+              ]
+            ]
+          },
+          {
+            "piloto": "Liam LAWSON",
+            "piloto_id": "openf1:30",
+            "voltas": [
+              [
+                1,
+                95.486
+              ],
+              [
+                2,
+                90.395
+              ],
+              [
+                3,
+                89.961
+              ],
+              [
+                4,
+                90.145
+              ],
+              [
+                5,
+                90.091
+              ],
+              [
+                6,
+                89.892
+              ],
+              [
+                7,
+                90.058
+              ],
+              [
+                8,
+                90.258
+              ],
+              [
+                9,
+                90.479
+              ],
+              [
+                10,
+                90.213
+              ],
+              [
+                11,
+                100.829
+              ],
+              [
+                12,
+                90.58
+              ],
+              [
+                13,
+                90.314
+              ],
+              [
+                14,
+                91.669
+              ],
+              [
+                15,
+                90.865
+              ],
+              [
+                16,
+                94.859
+              ],
+              [
+                17,
+                112.115
+              ],
+              [
+                18,
+                88.77
+              ],
+              [
+                19,
+                89.072
+              ],
+              [
+                20,
+                89.477
+              ],
+              [
+                21,
+                89.471
+              ],
+              [
+                23,
+                89.51
+              ],
+              [
+                24,
+                88.787
+              ],
+              [
+                25,
+                89.441
+              ],
+              [
+                26,
+                89.127
+              ],
+              [
+                27,
+                89.307
+              ],
+              [
+                28,
+                89.074
+              ],
+              [
+                29,
+                89.319
+              ],
+              [
+                30,
+                89.283
+              ],
+              [
+                31,
+                92.931
+              ],
+              [
+                32,
+                111.088
+              ],
+              [
+                33,
+                88.298
+              ],
+              [
+                34,
+                88.38
+              ],
+              [
+                35,
+                88.236
+              ],
+              [
+                36,
+                88.161
+              ],
+              [
+                37,
+                88.594
+              ],
+              [
+                38,
+                88.051
+              ],
+              [
+                39,
+                88.296
+              ],
+              [
+                40,
+                88.424
+              ],
+              [
+                41,
+                88.508
+              ],
+              [
+                42,
+                88.307
+              ],
+              [
+                43,
+                88.457
+              ],
+              [
+                44,
+                88.352
+              ],
+              [
+                45,
+                89.786
+              ],
+              [
+                46,
+                88.934
+              ],
+              [
+                47,
+                88.384
+              ],
+              [
+                48,
+                88.172
+              ],
+              [
+                49,
+                88.303
+              ],
+              [
+                50,
+                88.328
+              ],
+              [
+                51,
+                88.009
+              ],
+              [
+                52,
+                87.765
+              ],
+              [
+                53,
+                87.938
+              ],
+              [
+                54,
+                88.064
+              ],
+              [
+                55,
+                87.84
+              ],
+              [
+                56,
+                87.296
+              ]
+            ]
+          },
+          {
+            "piloto": "Oliver BEARMAN",
+            "piloto_id": "openf1:87",
+            "voltas": [
+              [
+                1,
+                96.219
+              ],
+              [
+                2,
+                90.687
+              ],
+              [
+                3,
+                90.208
+              ],
+              [
+                4,
+                90.15
+              ],
+              [
+                5,
+                90.062
+              ],
+              [
+                6,
+                90.455
+              ],
+              [
+                7,
+                90.267
+              ],
+              [
+                8,
+                90.369
+              ],
+              [
+                9,
+                90.327
+              ],
+              [
+                10,
+                90.323
+              ],
+              [
+                11,
+                101.355
+              ],
+              [
+                12,
+                90.885
+              ],
+              [
+                13,
+                95.38
+              ],
+              [
+                14,
+                111.686
+              ],
+              [
+                15,
+                88.588
+              ],
+              [
+                16,
+                89.282
+              ],
+              [
+                17,
+                89.055
+              ],
+              [
+                18,
+                89.38
+              ],
+              [
+                19,
+                89.792
+              ],
+              [
+                20,
+                89.907
+              ],
+              [
+                21,
+                89.737
+              ],
+              [
+                23,
+                90.105
+              ],
+              [
+                24,
+                90.718
+              ],
+              [
+                25,
+                89.81
+              ],
+              [
+                26,
+                89.576
+              ],
+              [
+                27,
+                89.423
+              ],
+              [
+                28,
+                89.486
+              ],
+              [
+                29,
+                89.456
+              ],
+              [
+                30,
+                89.768
+              ],
+              [
+                31,
+                93.703
+              ],
+              [
+                32,
+                111.235
+              ],
+              [
+                33,
+                87.744
+              ],
+              [
+                34,
+                88.135
+              ],
+              [
+                35,
+                87.957
+              ],
+              [
+                36,
+                88.381
+              ],
+              [
+                37,
+                88.541
+              ],
+              [
+                38,
+                88.802
+              ],
+              [
+                39,
+                88.412
+              ],
+              [
+                40,
+                88.282
+              ],
+              [
+                41,
+                88.281
+              ],
+              [
+                42,
+                88.364
+              ],
+              [
+                43,
+                89.669
+              ],
+              [
+                44,
+                88.788
+              ],
+              [
+                45,
+                88.611
+              ],
+              [
+                46,
+                88.546
+              ],
+              [
+                47,
+                88.504
+              ],
+              [
+                48,
+                88.308
+              ],
+              [
+                49,
+                88.156
+              ],
+              [
+                50,
+                88.412
+              ],
+              [
+                51,
+                88.383
+              ],
+              [
+                52,
+                88.367
+              ],
+              [
+                53,
+                88.292
+              ],
+              [
+                54,
+                88.185
+              ],
+              [
+                55,
+                88.204
+              ],
+              [
+                56,
+                87.991
+              ]
+            ]
+          },
+          {
+            "piloto": "Gabriel BORTOLETO",
+            "piloto_id": "openf1:5",
+            "voltas": [
+              [
+                1,
+                96.576
+              ],
+              [
+                2,
+                90.889
+              ],
+              [
+                3,
+                90.363
+              ],
+              [
+                4,
+                90.024
+              ],
+              [
+                5,
+                90.35
+              ],
+              [
+                6,
+                90.422
+              ],
+              [
+                7,
+                90.345
+              ],
+              [
+                8,
+                90.557
+              ],
+              [
+                9,
+                94.786
+              ],
+              [
+                10,
+                110.721
+              ],
+              [
+                11,
+                99.746
+              ],
+              [
+                12,
+                89.876
+              ],
+              [
+                13,
+                90.041
+              ],
+              [
+                14,
+                89.927
+              ],
+              [
+                15,
+                89.744
+              ],
+              [
+                16,
+                90.457
+              ],
+              [
+                17,
+                89.578
+              ],
+              [
+                18,
+                89.408
+              ],
+              [
+                19,
+                89.72
+              ],
+              [
+                20,
+                89.486
+              ],
+              [
+                21,
+                89.562
+              ],
+              [
+                23,
+                89.441
+              ],
+              [
+                24,
+                89.622
+              ],
+              [
+                25,
+                89.599
+              ],
+              [
+                26,
+                89.294
+              ],
+              [
+                27,
+                89.428
+              ],
+              [
+                28,
+                89.338
+              ],
+              [
+                29,
+                89.337
+              ],
+              [
+                30,
+                93.71
+              ],
+              [
+                31,
+                112.645
+              ],
+              [
+                32,
+                89.019
+              ],
+              [
+                33,
+                88.957
+              ],
+              [
+                34,
+                88.711
+              ],
+              [
+                35,
+                88.193
+              ],
+              [
+                36,
+                88.203
+              ],
+              [
+                37,
+                88.349
+              ],
+              [
+                38,
+                88.453
+              ],
+              [
+                39,
+                88.683
+              ],
+              [
+                40,
+                88.629
+              ],
+              [
+                41,
+                88.494
+              ],
+              [
+                42,
+                88.391
+              ],
+              [
+                43,
+                89.941
+              ],
+              [
+                44,
+                88.629
+              ],
+              [
+                45,
+                88.253
+              ],
+              [
+                46,
+                88.691
+              ],
+              [
+                47,
+                88.383
+              ],
+              [
+                48,
+                88.19
+              ],
+              [
+                49,
+                87.928
+              ],
+              [
+                50,
+                88.159
+              ],
+              [
+                51,
+                87.971
+              ],
+              [
+                52,
+                87.962
+              ],
+              [
+                53,
+                88.061
+              ],
+              [
+                54,
+                88.142
+              ],
+              [
+                55,
+                88.156
+              ],
+              [
+                56,
+                88.483
+              ]
+            ]
+          },
+          {
+            "piloto": "Pierre GASLY",
+            "piloto_id": "openf1:10",
+            "voltas": [
+              [
+                1,
+                97.282
+              ],
+              [
+                2,
+                92.268
+              ],
+              [
+                3,
+                90.639
+              ],
+              [
+                4,
+                90.457
+              ],
+              [
+                5,
+                90.643
+              ],
+              [
+                6,
+                91.087
+              ],
+              [
+                7,
+                90.937
+              ],
+              [
+                8,
+                91.004
+              ],
+              [
+                9,
+                90.782
+              ],
+              [
+                10,
+                90.819
+              ],
+              [
+                11,
+                101.111
+              ],
+              [
+                12,
+                90.81
+              ],
+              [
+                13,
+                90.757
+              ],
+              [
+                14,
+                95.999
+              ],
+              [
+                15,
+                113.399
+              ],
+              [
+                16,
+                91.367
+              ],
+              [
+                17,
+                89.921
+              ],
+              [
+                18,
+                89.303
+              ],
+              [
+                19,
+                89.377
+              ],
+              [
+                20,
+                89.733
+              ],
+              [
+                21,
+                89.606
+              ],
+              [
+                22,
+                89.497
+              ],
+              [
+                23,
+                89.425
+              ],
+              [
+                24,
+                89.573
+              ],
+              [
+                25,
+                89.807
+              ],
+              [
+                26,
+                90.21
+              ],
+              [
+                27,
+                89.689
+              ],
+              [
+                28,
+                90.47
+              ],
+              [
+                29,
+                90.483
+              ],
+              [
+                30,
+                89.402
+              ],
+              [
+                31,
+                89.281
+              ],
+              [
+                32,
+                89.489
+              ],
+              [
+                33,
+                89.266
+              ],
+              [
+                34,
+                89.25
+              ],
+              [
+                35,
+                89.365
+              ],
+              [
+                36,
+                89.397
+              ],
+              [
+                37,
+                88.711
+              ],
+              [
+                38,
+                88.522
+              ],
+              [
+                39,
+                88.71
+              ],
+              [
+                40,
+                88.514
+              ],
+              [
+                41,
+                93.0
+              ],
+              [
+                42,
+                113.108
+              ],
+              [
+                43,
+                87.292
+              ],
+              [
+                44,
+                87.301
+              ],
+              [
+                45,
+                87.573
+              ],
+              [
+                46,
+                87.749
+              ],
+              [
+                47,
+                88.126
+              ],
+              [
+                48,
+                87.546
+              ],
+              [
+                49,
+                88.45
+              ],
+              [
+                50,
+                90.14
+              ],
+              [
+                51,
+                88.307
+              ],
+              [
+                52,
+                87.835
+              ],
+              [
+                53,
+                88.127
+              ],
+              [
+                54,
+                87.823
+              ],
+              [
+                55,
+                88.391
+              ],
+              [
+                56,
+                87.489
+              ]
+            ]
+          },
+          {
+            "piloto": "Franco COLAPINTO",
+            "piloto_id": "openf1:43",
+            "voltas": [
+              [
+                1,
+                97.532
+              ],
+              [
+                2,
+                91.088
+              ],
+              [
+                3,
+                90.557
+              ],
+              [
+                4,
+                90.508
+              ],
+              [
+                5,
+                90.468
+              ],
+              [
+                6,
+                90.795
+              ],
+              [
+                7,
+                90.626
+              ],
+              [
+                8,
+                90.683
+              ],
+              [
+                9,
+                90.761
+              ],
+              [
+                10,
+                90.504
+              ],
+              [
+                11,
+                100.492
+              ],
+              [
+                12,
+                90.726
+              ],
+              [
+                13,
+                90.377
+              ],
+              [
+                14,
+                89.723
+              ],
+              [
+                15,
+                89.78
+              ],
+              [
+                16,
+                91.003
+              ],
+              [
+                17,
+                90.197
+              ],
+              [
+                18,
+                89.775
+              ],
+              [
+                19,
+                89.62
+              ],
+              [
+                20,
+                89.482
+              ],
+              [
+                21,
+                89.486
+              ],
+              [
+                23,
+                90.827
+              ],
+              [
+                24,
+                89.58
+              ],
+              [
+                25,
+                89.675
+              ],
+              [
+                26,
+                89.587
+              ],
+              [
+                27,
+                94.002
+              ],
+              [
+                28,
+                118.837
+              ],
+              [
+                29,
+                88.585
+              ],
+              [
+                30,
+                88.715
+              ],
+              [
+                31,
+                88.611
+              ],
+              [
+                32,
+                88.602
+              ],
+              [
+                33,
+                88.917
+              ],
+              [
+                34,
+                88.92
+              ],
+              [
+                35,
+                89.31
+              ],
+              [
+                36,
+                88.823
+              ],
+              [
+                37,
+                88.659
+              ],
+              [
+                38,
+                88.475
+              ],
+              [
+                39,
+                88.536
+              ],
+              [
+                40,
+                88.868
+              ],
+              [
+                41,
+                88.469
+              ],
+              [
+                42,
+                88.493
+              ],
+              [
+                43,
+                88.669
+              ],
+              [
+                44,
+                88.9
+              ],
+              [
+                45,
+                88.77
+              ],
+              [
+                46,
+                93.304
+              ],
+              [
+                47,
+                111.77
+              ],
+              [
+                48,
+                86.722
+              ],
+              [
+                49,
+                88.052
+              ],
+              [
+                50,
+                87.949
+              ],
+              [
+                51,
+                89.428
+              ],
+              [
+                52,
+                88.624
+              ],
+              [
+                53,
+                89.171
+              ],
+              [
+                54,
+                88.019
+              ],
+              [
+                55,
+                88.292
+              ],
+              [
+                56,
+                88.045
+              ]
+            ]
+          },
+          {
+            "piloto": "Nico HULKENBERG",
+            "piloto_id": "openf1:27",
+            "voltas": [
+              [
+                1,
+                97.936
+              ],
+              [
+                2,
+                91.983
+              ],
+              [
+                3,
+                90.712
+              ],
+              [
+                4,
+                90.539
+              ],
+              [
+                5,
+                91.109
+              ],
+              [
+                6,
+                90.622
+              ],
+              [
+                7,
+                90.956
+              ],
+              [
+                8,
+                91.102
+              ],
+              [
+                9,
+                90.831
+              ],
+              [
+                10,
+                95.593
+              ],
+              [
+                11,
+                122.316
+              ],
+              [
+                12,
+                88.902
+              ],
+              [
+                13,
+                88.875
+              ],
+              [
+                14,
+                90.393
+              ],
+              [
+                15,
+                89.364
+              ],
+              [
+                16,
+                89.24
+              ],
+              [
+                17,
+                89.502
+              ],
+              [
+                18,
+                89.452
+              ],
+              [
+                19,
+                89.671
+              ],
+              [
+                20,
+                89.641
+              ],
+              [
+                21,
+                89.65
+              ],
+              [
+                23,
+                89.362
+              ],
+              [
+                24,
+                89.211
+              ],
+              [
+                25,
+                89.213
+              ],
+              [
+                26,
+                89.805
+              ],
+              [
+                27,
+                89.615
+              ],
+              [
+                28,
+                89.567
+              ],
+              [
+                29,
+                89.242
+              ],
+              [
+                30,
+                89.434
+              ],
+              [
+                31,
+                89.547
+              ],
+              [
+                32,
+                88.919
+              ],
+              [
+                33,
+                89.583
+              ],
+              [
+                34,
+                89.302
+              ],
+              [
+                35,
+                88.584
+              ],
+              [
+                36,
+                88.48
+              ],
+              [
+                37,
+                93.206
+              ],
+              [
+                38,
+                109.806
+              ],
+              [
+                39,
+                87.533
+              ],
+              [
+                40,
+                87.656
+              ],
+              [
+                41,
+                87.621
+              ],
+              [
+                42,
+                89.855
+              ],
+              [
+                43,
+                88.004
+              ],
+              [
+                44,
+                88.094
+              ],
+              [
+                45,
+                88.402
+              ],
+              [
+                46,
+                88.668
+              ],
+              [
+                47,
+                88.378
+              ],
+              [
+                48,
+                88.373
+              ],
+              [
+                49,
+                88.472
+              ],
+              [
+                50,
+                88.677
+              ],
+              [
+                51,
+                88.252
+              ],
+              [
+                52,
+                88.336
+              ],
+              [
+                53,
+                88.404
+              ],
+              [
+                54,
+                88.373
+              ],
+              [
+                55,
+                91.679
+              ],
+              [
+                56,
+                89.891
+              ]
+            ]
+          },
+          {
+            "piloto": "Carlos SAINZ",
+            "piloto_id": "openf1:55",
+            "voltas": [
+              [
+                1,
+                98.487
+              ],
+              [
+                2,
+                92.118
+              ],
+              [
+                3,
+                91.046
+              ],
+              [
+                4,
+                90.887
+              ],
+              [
+                5,
+                91.21
+              ],
+              [
+                6,
+                91.21
+              ],
+              [
+                7,
+                91.292
+              ],
+              [
+                8,
+                91.358
+              ],
+              [
+                9,
+                91.381
+              ],
+              [
+                10,
+                91.299
+              ],
+              [
+                11,
+                106.639
+              ],
+              [
+                12,
+                112.264
+              ],
+              [
+                13,
+                89.764
+              ],
+              [
+                14,
+                89.547
+              ],
+              [
+                15,
+                90.357
+              ],
+              [
+                16,
+                90.998
+              ],
+              [
+                17,
+                92.267
+              ],
+              [
+                18,
+                89.915
+              ],
+              [
+                19,
+                89.654
+              ],
+              [
+                20,
+                89.806
+              ],
+              [
+                21,
+                90.239
+              ],
+              [
+                22,
+                90.134
+              ],
+              [
+                23,
+                90.298
+              ],
+              [
+                24,
+                89.929
+              ],
+              [
+                25,
+                89.918
+              ],
+              [
+                26,
+                89.983
+              ],
+              [
+                27,
+                89.947
+              ],
+              [
+                28,
+                89.871
+              ],
+              [
+                29,
+                89.924
+              ],
+              [
+                30,
+                89.994
+              ],
+              [
+                31,
+                94.541
+              ],
+              [
+                32,
+                112.14
+              ],
+              [
+                33,
+                89.256
+              ],
+              [
+                34,
+                89.735
+              ],
+              [
+                35,
+                91.6
+              ],
+              [
+                36,
+                90.546
+              ],
+              [
+                37,
+                89.712
+              ],
+              [
+                38,
+                90.893
+              ],
+              [
+                39,
+                90.31
+              ],
+              [
+                40,
+                89.041
+              ],
+              [
+                41,
+                88.584
+              ],
+              [
+                42,
+                88.834
+              ],
+              [
+                43,
+                88.745
+              ],
+              [
+                44,
+                89.103
+              ],
+              [
+                45,
+                88.902
+              ],
+              [
+                46,
+                90.488
+              ],
+              [
+                47,
+                89.603
+              ],
+              [
+                48,
+                92.276
+              ],
+              [
+                49,
+                89.215
+              ],
+              [
+                50,
+                88.977
+              ],
+              [
+                51,
+                88.864
+              ],
+              [
+                52,
+                88.865
+              ],
+              [
+                53,
+                88.745
+              ],
+              [
+                54,
+                88.86
+              ],
+              [
+                55,
+                88.79
+              ],
+              [
+                56,
+                88.539
+              ]
+            ]
+          },
+          {
+            "piloto": "Alexander ALBON",
+            "piloto_id": "openf1:23",
+            "voltas": [
+              [
+                1,
+                99.035
+              ],
+              [
+                2,
+                92.345
+              ],
+              [
+                3,
+                92.679
+              ],
+              [
+                4,
+                91.177
+              ],
+              [
+                5,
+                90.98
+              ],
+              [
+                6,
+                91.162
+              ],
+              [
+                7,
+                91.588
+              ],
+              [
+                8,
+                91.561
+              ],
+              [
+                9,
+                93.083
+              ],
+              [
+                10,
+                91.717
+              ],
+              [
+                11,
+                102.687
+              ],
+              [
+                12,
+                91.157
+              ],
+              [
+                13,
+                91.005
+              ],
+              [
+                14,
+                90.9
+              ],
+              [
+                15,
+                91.722
+              ],
+              [
+                16,
+                95.251
+              ],
+              [
+                17,
+                112.262
+              ],
+              [
+                18,
+                89.87
+              ],
+              [
+                19,
+                89.857
+              ],
+              [
+                20,
+                91.214
+              ],
+              [
+                21,
+                89.546
+              ],
+              [
+                22,
+                89.802
+              ],
+              [
+                23,
+                89.978
+              ],
+              [
+                24,
+                90.107
+              ],
+              [
+                25,
+                90.284
+              ],
+              [
+                26,
+                91.129
+              ],
+              [
+                27,
+                92.128
+              ],
+              [
+                28,
+                90.756
+              ],
+              [
+                29,
+                90.723
+              ],
+              [
+                30,
+                90.651
+              ],
+              [
+                31,
+                92.353
+              ],
+              [
+                32,
+                91.185
+              ],
+              [
+                33,
+                97.851
+              ],
+              [
+                34,
+                123.944
+              ],
+              [
+                35,
+                92.34
+              ],
+              [
+                36,
+                88.746
+              ],
+              [
+                37,
+                88.841
+              ],
+              [
+                38,
+                89.352
+              ],
+              [
+                39,
+                88.813
+              ],
+              [
+                40,
+                88.498
+              ],
+              [
+                41,
+                89.208
+              ],
+              [
+                42,
+                89.03
+              ],
+              [
+                43,
+                88.931
+              ],
+              [
+                44,
+                88.949
+              ],
+              [
+                45,
+                89.006
+              ],
+              [
+                46,
+                89.122
+              ],
+              [
+                47,
+                89.175
+              ],
+              [
+                48,
+                89.16
+              ],
+              [
+                49,
+                89.103
+              ],
+              [
+                50,
+                91.134
+              ],
+              [
+                51,
+                88.961
+              ],
+              [
+                52,
+                88.69
+              ],
+              [
+                53,
+                88.837
+              ],
+              [
+                54,
+                88.817
+              ],
+              [
+                55,
+                89.13
+              ]
+            ]
+          },
+          {
+            "piloto": "Rafael CAMARA",
+            "piloto_id": "openf1:51",
+            "voltas": [
+              [
+                1,
+                99.248
+              ],
+              [
+                2,
+                92.107
+              ],
+              [
+                3,
+                90.913
+              ],
+              [
+                4,
+                90.834
+              ],
+              [
+                5,
+                91.187
+              ],
+              [
+                6,
+                91.365
+              ],
+              [
+                7,
+                91.467
+              ],
+              [
+                8,
+                91.343
+              ],
+              [
+                9,
+                91.252
+              ],
+              [
+                10,
+                96.732
+              ],
+              [
+                11,
+                124.329
+              ],
+              [
+                12,
+                89.424
+              ],
+              [
+                13,
+                89.456
+              ],
+              [
+                14,
+                89.447
+              ],
+              [
+                15,
+                90.146
+              ],
+              [
+                16,
+                91.062
+              ],
+              [
+                17,
+                92.368
+              ],
+              [
+                18,
+                91.264
+              ],
+              [
+                19,
+                89.813
+              ],
+              [
+                20,
+                90.35
+              ],
+              [
+                21,
+                89.871
+              ],
+              [
+                22,
+                90.308
+              ],
+              [
+                23,
+                89.805
+              ],
+              [
+                24,
+                90.361
+              ],
+              [
+                25,
+                90.209
+              ],
+              [
+                26,
+                90.092
+              ],
+              [
+                27,
+                90.18
+              ],
+              [
+                28,
+                90.339
+              ],
+              [
+                29,
+                90.244
+              ],
+              [
+                30,
+                92.596
+              ],
+              [
+                31,
+                91.218
+              ],
+              [
+                32,
+                90.097
+              ],
+              [
+                33,
+                89.826
+              ],
+              [
+                34,
+                89.724
+              ],
+              [
+                35,
+                89.801
+              ],
+              [
+                36,
+                89.716
+              ],
+              [
+                37,
+                94.658
+              ],
+              [
+                38,
+                113.35
+              ],
+              [
+                39,
+                87.596
+              ],
+              [
+                40,
+                88.008
+              ],
+              [
+                41,
+                88.473
+              ],
+              [
+                42,
+                88.861
+              ],
+              [
+                43,
+                88.507
+              ],
+              [
+                44,
+                88.645
+              ],
+              [
+                45,
+                90.229
+              ],
+              [
+                46,
+                89.638
+              ],
+              [
+                47,
+                90.893
+              ],
+              [
+                48,
+                89.721
+              ],
+              [
+                49,
+                89.07
+              ],
+              [
+                50,
+                89.319
+              ],
+              [
+                51,
+                89.079
+              ],
+              [
+                52,
+                89.097
+              ],
+              [
+                53,
+                89.562
+              ],
+              [
+                54,
+                90.641
+              ],
+              [
+                55,
+                93.746
+              ],
+              [
+                56,
+                96.644
+              ]
+            ]
+          },
+          {
+            "piloto": "Fernando ALONSO",
+            "piloto_id": "openf1:14",
+            "voltas": [
+              [
+                1,
+                99.56
+              ],
+              [
+                2,
+                92.134
+              ],
+              [
+                3,
+                91.051
+              ],
+              [
+                4,
+                90.878
+              ],
+              [
+                5,
+                91.34
+              ],
+              [
+                6,
+                91.355
+              ],
+              [
+                7,
+                91.577
+              ],
+              [
+                8,
+                91.298
+              ],
+              [
+                9,
+                91.471
+              ],
+              [
+                10,
+                91.327
+              ],
+              [
+                11,
+                102.205
+              ],
+              [
+                12,
+                90.681
+              ],
+              [
+                13,
+                90.673
+              ],
+              [
+                14,
+                90.72
+              ],
+              [
+                15,
+                90.821
+              ],
+              [
+                16,
+                91.044
+              ],
+              [
+                17,
+                91.66
+              ],
+              [
+                18,
+                95.74
+              ],
+              [
+                19,
+                112.467
+              ],
+              [
+                20,
+                89.309
+              ],
+              [
+                21,
+                89.718
+              ],
+              [
+                22,
+                89.65
+              ],
+              [
+                23,
+                89.718
+              ],
+              [
+                24,
+                89.711
+              ],
+              [
+                25,
+                89.78
+              ],
+              [
+                26,
+                89.726
+              ],
+              [
+                27,
+                89.796
+              ],
+              [
+                28,
+                90.375
+              ],
+              [
+                29,
+                91.807
+              ],
+              [
+                30,
+                90.796
+              ],
+              [
+                31,
+                91.392
+              ],
+              [
+                32,
+                90.743
+              ],
+              [
+                33,
+                90.134
+              ],
+              [
+                34,
+                90.13
+              ],
+              [
+                35,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Valtteri BOTTAS",
+            "piloto_id": "openf1:77",
+            "voltas": [
+              [
+                1,
+                100.352
+              ],
+              [
+                2,
+                92.308
+              ],
+              [
+                3,
+                92.176
+              ],
+              [
+                4,
+                91.422
+              ],
+              [
+                5,
+                91.8
+              ],
+              [
+                6,
+                92.454
+              ],
+              [
+                7,
+                91.771
+              ],
+              [
+                8,
+                92.48
+              ],
+              [
+                9,
+                96.81
+              ],
+              [
+                10,
+                116.278
+              ],
+              [
+                11,
+                102.806
+              ],
+              [
+                12,
+                90.563
+              ],
+              [
+                13,
+                90.698
+              ],
+              [
+                14,
+                91.19
+              ],
+              [
+                15,
+                90.915
+              ],
+              [
+                16,
+                90.931
+              ],
+              [
+                17,
+                91.21
+              ],
+              [
+                18,
+                91.073
+              ],
+              [
+                19,
+                91.101
+              ],
+              [
+                20,
+                91.557
+              ],
+              [
+                21,
+                93.036
+              ],
+              [
+                22,
+                93.246
+              ],
+              [
+                23,
+                91.551
+              ],
+              [
+                24,
+                93.12
+              ],
+              [
+                25,
+                92.57
+              ],
+              [
+                26,
+                93.344
+              ],
+              [
+                27,
+                92.13
+              ],
+              [
+                28,
+                92.023
+              ],
+              [
+                29,
+                93.148
+              ],
+              [
+                30,
+                97.815
+              ],
+              [
+                31,
+                114.966
+              ],
+              [
+                32,
+                91.061
+              ],
+              [
+                33,
+                92.406
+              ],
+              [
+                34,
+                90.572
+              ],
+              [
+                35,
+                92.531
+              ],
+              [
+                36,
+                93.366
+              ],
+              [
+                37,
+                92.935
+              ],
+              [
+                38,
+                93.647
+              ],
+              [
+                39,
+                91.095
+              ],
+              [
+                40,
+                99.215
+              ],
+              [
+                41,
+                94.962
+              ],
+              [
+                42,
+                91.347
+              ],
+              [
+                43,
+                90.732
+              ],
+              [
+                44,
+                90.667
+              ],
+              [
+                45,
+                90.751
+              ],
+              [
+                46,
+                99.018
+              ],
+              [
+                47,
+                92.152
+              ],
+              [
+                48,
+                91.123
+              ],
+              [
+                49,
+                91.037
+              ],
+              [
+                50,
+                91.425
+              ],
+              [
+                51,
+                90.968
+              ],
+              [
+                52,
+                92.822
+              ],
+              [
+                53,
+                91.676
+              ],
+              [
+                54,
+                92.558
+              ]
+            ]
+          },
+          {
+            "piloto": "Lance STROLL",
+            "piloto_id": "openf1:18",
+            "voltas": [
+              [
+                1,
+                100.853
+              ],
+              [
+                2,
+                92.228
+              ],
+              [
+                3,
+                92.194
+              ],
+              [
+                4,
+                91.67
+              ],
+              [
+                5,
+                92.222
+              ],
+              [
+                6,
+                91.933
+              ],
+              [
+                7,
+                92.25
+              ],
+              [
+                8,
+                96.881
+              ],
+              [
+                9,
+                122.719
+              ],
+              [
+                10,
+                93.81
+              ],
+              [
+                11,
+                97.962
+              ],
+              [
+                12,
+                90.214
+              ],
+              [
+                13,
+                90.614
+              ],
+              [
+                14,
+                90.556
+              ],
+              [
+                15,
+                90.731
+              ],
+              [
+                16,
+                90.838
+              ],
+              [
+                17,
+                91.38
+              ],
+              [
+                18,
+                91.552
+              ],
+              [
+                19,
+                92.893
+              ],
+              [
+                20,
+                91.889
+              ],
+              [
+                21,
+                94.043
+              ],
+              [
+                22,
+                95.541
+              ],
+              [
+                23,
+                95.233
+              ],
+              [
+                24,
+                99.4
+              ],
+              [
+                25,
+                177.316
+              ],
+              [
+                26,
+                null
+              ]
+            ]
+          },
+          {
+            "piloto": "Sergio PEREZ",
+            "piloto_id": "openf1:11",
+            "voltas": [
+              [
+                1,
+                101.571
+              ],
+              [
+                2,
+                92.332
+              ],
+              [
+                3,
+                92.571
+              ],
+              [
+                4,
+                92.025
+              ],
+              [
+                5,
+                91.945
+              ],
+              [
+                6,
+                92.229
+              ],
+              [
+                7,
+                92.514
+              ],
+              [
+                8,
+                92.24
+              ],
+              [
+                9,
+                92.232
+              ],
+              [
+                10,
+                92.47
+              ],
+              [
+                11,
+                101.863
+              ],
+              [
+                12,
+                93.161
+              ],
+              [
+                13,
+                92.662
+              ],
+              [
+                14,
+                93.993
+              ],
+              [
+                15,
+                92.929
+              ],
+              [
+                16,
+                92.374
+              ],
+              [
+                17,
+                92.767
+              ],
+              [
+                18,
+                93.972
+              ],
+              [
+                19,
+                92.228
+              ],
+              [
+                20,
+                92.71
+              ],
+              [
+                21,
+                97.751
+              ],
+              [
+                22,
+                113.336
+              ],
+              [
+                23,
+                90.064
+              ],
+              [
+                24,
+                90.195
+              ],
+              [
+                25,
+                90.102
+              ],
+              [
+                26,
+                90.084
+              ],
+              [
+                27,
+                91.547
+              ],
+              [
+                28,
+                90.744
+              ],
+              [
+                29,
+                90.834
+              ],
+              [
+                30,
+                92.717
+              ],
+              [
+                31,
+                90.111
+              ],
+              [
+                32,
+                91.934
+              ],
+              [
+                33,
+                90.807
+              ],
+              [
+                34,
+                91.043
+              ],
+              [
+                35,
+                91.709
+              ],
+              [
+                36,
+                91.183
+              ],
+              [
+                37,
+                93.875
+              ],
+              [
+                38,
+                91.735
+              ],
+              [
+                39,
+                92.398
+              ],
+              [
+                40,
+                91.35
+              ],
+              [
+                41,
+                90.723
+              ],
+              [
+                42,
+                90.496
+              ],
+              [
+                43,
+                92.84
+              ],
+              [
+                44,
+                90.781
+              ],
+              [
+                45,
+                99.185
+              ],
+              [
+                46,
+                113.733
+              ],
+              [
+                47,
+                88.557
+              ],
+              [
+                48,
+                88.727
+              ],
+              [
+                49,
+                88.748
+              ],
+              [
+                50,
+                88.764
+              ],
+              [
+                51,
+                88.868
+              ],
+              [
+                52,
+                92.204
+              ],
+              [
+                53,
+                90.399
+              ],
+              [
+                54,
+                90.222
+              ],
+              [
+                55,
+                89.947
+              ]
+            ]
+          },
+          {
+            "piloto": "Arvid LINDBLAD",
+            "piloto_id": "openf1:41",
+            "voltas": [
+              [
+                1,
+                101.727
+              ],
+              [
+                2,
+                92.379
+              ],
+              [
+                3,
+                91.737
+              ],
+              [
+                4,
+                91.244
+              ],
+              [
+                5,
+                91.066
+              ],
+              [
+                6,
+                90.561
+              ],
+              [
+                7,
+                90.789
+              ],
+              [
+                8,
+                91.3
+              ],
+              [
+                9,
+                91.368
+              ],
+              [
+                10,
+                91.284
+              ],
+              [
+                11,
+                101.598
+              ],
+              [
+                12,
+                103.07
+              ],
+              [
+                13,
+                null
+              ]
+            ]
+          }
+        ],
+        "estrategias": [
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 8,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 9,
+                "fim": 24,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 25,
+                "fim": 25,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 9,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 30,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 31,
+                "fim": 56,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 9,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 10,
+                "fim": 30,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 31,
+                "fim": 54,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 10,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 11,
+                "fim": 37,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 38,
+                "fim": 56,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 10,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 11,
+                "fim": 37,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 38,
+                "fim": 56,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 34,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 35,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 35,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 36,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 33,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 34,
+                "fim": 57,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 31,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 32,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 38,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 39,
+                "fim": 57,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 31,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 32,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 11,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 12,
+                "fim": 31,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 32,
+                "fim": 56,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 41,
+            "piloto": "Arvid LINDBLAD",
+            "equipe": "Racing Bulls",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 12,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 13,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 14,
+                "fim": 31,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 32,
+                "fim": 56,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 14,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 15,
+                "fim": 41,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 42,
+                "fim": 56,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 15,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 16,
+                "fim": 30,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 31,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 16,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 17,
+                "fim": 37,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 38,
+                "fim": 57,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 16,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 17,
+                "fim": 31,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 32,
+                "fim": 56,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 16,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 17,
+                "fim": 33,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 34,
+                "fim": 55,
+                "composto": "HARD",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 18,
+                "composto": "MEDIUM",
+                "idade": 0
+              },
+              {
+                "inicio": 19,
+                "fim": 34,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 21,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 22,
+                "fim": 45,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 46,
+                "fim": 55,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "modalidade": "Race",
+            "session_key": 11428,
+            "sequencia_stints": [
+              {
+                "inicio": 1,
+                "fim": 27,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 28,
+                "fim": 46,
+                "composto": "HARD",
+                "idade": 0
+              },
+              {
+                "inicio": 47,
+                "fim": 56,
+                "composto": "MEDIUM",
+                "idade": 0
+              }
+            ],
+            "comparavel": true,
+            "qualidade": []
+          }
+        ],
+        "paradas": [
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 8,
+            "duracao_s": 38.503,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 9,
+            "duracao_s": 27.823,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 9,
+            "duracao_s": 30.441,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 10,
+            "duracao_s": 27.917,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 10,
+            "duracao_s": 29.996,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 11,
+            "duracao_s": 28.955,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 11,
+            "duracao_s": 34.214,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 11,
+            "duracao_s": 28.301,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 11,
+            "duracao_s": 28.591,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 11,
+            "duracao_s": 28.253,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 11,
+            "duracao_s": 40.618,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 11,
+            "duracao_s": 28.481,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 13,
+            "duracao_s": 28.636,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 14,
+            "duracao_s": 28.851,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 15,
+            "duracao_s": 38.07,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 16,
+            "duracao_s": 28.277,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 16,
+            "duracao_s": 28.244,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 16,
+            "duracao_s": 28.046,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 14,
+            "piloto": "Fernando ALONSO",
+            "equipe": "Aston Martin",
+            "volta": 18,
+            "duracao_s": 28.504,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 21,
+            "duracao_s": 29.462,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 18,
+            "piloto": "Lance STROLL",
+            "equipe": "Aston Martin",
+            "volta": 24,
+            "duracao_s": 79.012,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 27,
+            "duracao_s": 34.522,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 16,
+            "piloto": "Charles LECLERC",
+            "equipe": "Ferrari",
+            "volta": 30,
+            "duracao_s": 28.497,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 5,
+            "piloto": "Gabriel BORTOLETO",
+            "equipe": "Audi",
+            "volta": 30,
+            "duracao_s": 30.786,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 3,
+            "piloto": "Max VERSTAPPEN",
+            "equipe": "Red Bull Racing",
+            "volta": 31,
+            "duracao_s": 28.29,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 77,
+            "piloto": "Valtteri BOTTAS",
+            "equipe": "Cadillac",
+            "volta": 30,
+            "duracao_s": 28.748,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 6,
+            "piloto": "Isack HADJAR",
+            "equipe": "Red Bull Racing",
+            "volta": 31,
+            "duracao_s": 31.182,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 30,
+            "piloto": "Liam LAWSON",
+            "equipe": "Racing Bulls",
+            "volta": 31,
+            "duracao_s": 28.645,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 87,
+            "piloto": "Oliver BEARMAN",
+            "equipe": "Haas F1 Team",
+            "volta": 31,
+            "duracao_s": 28.653,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 55,
+            "piloto": "Carlos SAINZ",
+            "equipe": "Williams",
+            "volta": 31,
+            "duracao_s": 28.551,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 81,
+            "piloto": "Oscar PIASTRI",
+            "equipe": "McLaren",
+            "volta": 33,
+            "duracao_s": 28.123,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 63,
+            "piloto": "George RUSSELL",
+            "equipe": "Mercedes",
+            "volta": 34,
+            "duracao_s": 35.9,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 23,
+            "piloto": "Alexander ALBON",
+            "equipe": "Williams",
+            "volta": 33,
+            "duracao_s": 39.662,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 12,
+            "piloto": "Kimi ANTONELLI",
+            "equipe": "Mercedes",
+            "volta": 35,
+            "duracao_s": 27.95,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 44,
+            "piloto": "Lewis HAMILTON",
+            "equipe": "Ferrari",
+            "volta": 37,
+            "duracao_s": 28.287,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 27,
+            "piloto": "Nico HULKENBERG",
+            "equipe": "Audi",
+            "volta": 37,
+            "duracao_s": 28.048,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 1,
+            "piloto": "Lando NORRIS",
+            "equipe": "McLaren",
+            "volta": 38,
+            "duracao_s": 27.881,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 51,
+            "piloto": "Rafael CAMARA",
+            "equipe": "Haas F1 Team",
+            "volta": 37,
+            "duracao_s": 31.111,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 10,
+            "piloto": "Pierre GASLY",
+            "equipe": "Alpine",
+            "volta": 41,
+            "duracao_s": 29.379,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 43,
+            "piloto": "Franco COLAPINTO",
+            "equipe": "Alpine",
+            "volta": 46,
+            "duracao_s": 28.63,
+            "fonte": "https://openf1.org/docs/#pit"
+          },
+          {
+            "numero": 11,
+            "piloto": "Sergio PEREZ",
+            "equipe": "Cadillac",
+            "volta": 45,
+            "duracao_s": 30.949,
+            "fonte": "https://openf1.org/docs/#pit"
+          }
+        ]
+      },
+      "clima_observado": {
+        "session_key": 11428,
+        "inicio_efetivo_utc": "2026-11-29T16:03:33.495000+00:00",
+        "fim_status_utc": "2026-11-29T17:27:31.934000+00:00",
+        "bandeirada_utc": "2026-11-29T17:27:34+00:00",
+        "criterio_fim": "chequered_flag",
+        "intervalos_ativos": [
+          [
+            "2026-11-29T16:03:33.495000+00:00",
+            "2026-11-29T17:27:34+00:00"
+          ]
+        ],
+        "duracao_ativa_s": 5040.505,
+        "n_suspensoes": 0,
+        "indices_status_fonte": [
+          4,
+          126
+        ],
+        "limite_contexto_utc": "2026-11-29T16:00:00+00:00",
+        "indices_anteriores_sessao": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "n_medicoes_na_sessao": 144,
+        "n_medicoes_ativas": 83,
+        "n_duplicatas_identicas": 0,
+        "campos": {
+          "rainfall": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 0.0,
+            "max": 0.0,
+            "media_amostras": 0.0
+          },
+          "air_temperature": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 24.7,
+            "max": 25.2,
+            "media_amostras": 25.072289156626507
+          },
+          "track_temperature": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": false,
+            "min": 0.0,
+            "max": 29.3,
+            "media_amostras": 28.306024096385542,
+            "qualidade": {
+              "codigo": "zero_isolado_em_conferencia",
+              "registros": [
+                {
+                  "indice_fonte": 124,
+                  "data": "2026-11-29T17:11:37.020000+00:00",
+                  "valor": 0,
+                  "anterior": 28.5,
+                  "posterior": 28.4
+                }
+              ],
+              "uso_media": "Diagnóstico bruto; não publicar como temperatura representativa."
+            }
+          },
+          "humidity": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 58.3,
+            "max": 60.7,
+            "media_amostras": 59.05301204819277
+          },
+          "pressure": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 1016.7,
+            "max": 1017.3,
+            "media_amostras": 1017.0204819277109
+          },
+          "wind_speed": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 0.6,
+            "max": 2.9,
+            "media_amostras": 1.5650602409638554
+          },
+          "wind_direction": {
+            "n_medicoes_validas": 83,
+            "cobertura_bins_60s": 0.9879962424399936,
+            "maior_intervalo_sem_medicao_s": 120.002,
+            "elegivel": true,
+            "min": 128.0,
+            "max": 178.0,
+            "media_amostras": null,
+            "media_circular_graus": 151.76317359009482
+          }
+        },
+        "chuva_observada_em_alguma_medicao": false,
+        "condicao_chuva": "sem_chuva_registrada",
+        "politica": {
+          "cobertura_minima": 0.95,
+          "gap_maximo_s": 180,
+          "bin_s": 60
+        },
+        "uso": "contexto historico observado; sem inferir pista seca/molhada e sem uso no v1"
+      },
+      "fontes": [
+        {
+          "provider": "openf1",
+          "endpoint": "sessions",
+          "url": "https://api.openf1.org/v1/sessions?year=2026&country_name=Qatar",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:00.244386Z",
+          "sha256": "04d9cdeb259e10d0981759fa2bc66ad9f9b018c526e60582d5111a2953afca17"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "race_control",
+          "url": "https://api.openf1.org/v1/race_control?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:08.300468Z",
+          "sha256": "20245e2f9cf01391f176d04df86caa71dba8565b0d005a7b74025f5375cbb659"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "drivers",
+          "url": "https://api.openf1.org/v1/drivers?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:16.087112Z",
+          "sha256": "6bce439ab2556c7210ce9023d6083a6a022ef3446ff96e17901613e4e9e854ba"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "session_result",
+          "url": "https://api.openf1.org/v1/session_result?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:24.321739Z",
+          "sha256": "3cb5410f98891c050ecaea1da8a896298940f3d5e466c4ec9187462eb88387cb"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "weather",
+          "url": "https://api.openf1.org/v1/weather?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:32.434853Z",
+          "sha256": "48885862cdde934e7be8ea99d46f08c0017cc2a070e2a703d9371ff59b6342c8"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "laps",
+          "url": "https://api.openf1.org/v1/laps?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:40.927032Z",
+          "sha256": "951d0b136f7dab28d3d400f1cf654f8525ccb1263478cd60191bfa3abb10d60f"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "stints",
+          "url": "https://api.openf1.org/v1/stints?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:48.233455Z",
+          "sha256": "29dc25296560458b94b6fe14de363d74d3df0d95abf23029bdeb1b3c792cc533"
+        },
+        {
+          "provider": "openf1",
+          "endpoint": "pit",
+          "url": "https://api.openf1.org/v1/pit?session_key=11428",
+          "status": 200,
+          "obtido_em_utc": "2026-11-29T19:06:56.262101Z",
+          "sha256": "7c9b722a2735741ad51de4abf3be366ce0b9ec2a088d7068e77c7529c35a2154"
+        }
+      ]
     }
   ],
   "automacao": {

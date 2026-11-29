@@ -1,5 +1,9 @@
 # Pitwall Lab evolution
 
+## 0.20.7 — 2026-11-29
+
+Automatic Qatar Grand Prix data update through GitHub Actions. Sessions with received data: 5/5. Sources, timestamps and original captures preserved. Forecasts remain separate from observations. Existing probabilities and frozen v1 remain unchanged.
+
 ## 0.20.6 — 2026-11-29
 
 Registers one prospective frozen-v1 forecast for all 22 Qatar entrants after observed qualifying and review of the official FIA entry list. The real cutoff is 29 November at 08:22:19 UTC. The model and earlier probabilities remain frozen, and future race results remain missing.

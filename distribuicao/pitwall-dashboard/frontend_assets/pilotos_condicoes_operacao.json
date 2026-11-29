@@ -1859,6 +1859,12 @@
       "weather_quality": null
     }
   },
-  "pending": {},
-  "conteudo_sha256": "8f813408714049cd5d4dcacc2a731fbf12c2b8aaab5ba3ee8dc4120d9b70db6d"
+  "pending": {
+    "2026:22": {
+      "code": "race_weather_not_verified",
+      "race_finish_utc": "2026-11-29T17:27:31.934000+00:00",
+      "event": "Qatar Grand Prix"
+    }
+  },
+  "conteudo_sha256": "532b3321788941ef81f8397fab63a596b52e51d8b2441251fc0f240d1b1cc1be"
 }
