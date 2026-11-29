@@ -1,0 +1,24 @@
+{
+  "local_validation_groups": 11,
+  "tests_passed": 648,
+  "cars_browser_cases_passed": 8,
+  "cars_browser_engines": [
+    "chromium",
+    "webkit"
+  ],
+  "cars_browser_languages": [
+    "pt",
+    "en"
+  ],
+  "cars_browser_widths": [
+    1440,
+    390
+  ],
+  "pageerrors": 0,
+  "forecast_verifier_rehearsal": "2026/21/vegas existing registered probabilities, 8 cases and all22values; no new forecast generated",
+  "preliminary_pr": 66,
+  "first_ci_run": 46235107247,
+  "first_ci_validation": "648 tests passed; package equality failed because gitattributes changed after export; evidence retained; regeneration required",
+  "forecast_status": "not_emitted",
+  "retry_not_before_utc": "2026-11-29T08:22:00.674446Z"
+}
