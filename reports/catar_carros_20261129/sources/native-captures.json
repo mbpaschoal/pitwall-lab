@@ -1,0 +1,62 @@
+[
+  {
+    "provider": "openf1",
+    "endpoint": "race_control",
+    "arquivo": "11424/race_control.json",
+    "arquivo_requisicao": "11424/race_control.json",
+    "url": "https://api.openf1.org/v1/race_control?session_key=11424",
+    "url_real": "https://api.openf1.org/v1/race_control?session_key=11424",
+    "status": 200,
+    "obtido_em_utc": "2026-11-29T06:21:04.705317Z",
+    "sha256": "1f34759a505ed052075841bfaadf8053f1f36fab83a2596b86e6389b45e73ab8",
+    "bytes": 6143,
+    "registros": 23,
+    "arquivo_local": "data/operacao_2026/fins_de_semana/losail-2026/20261129T061758512518Z/11424/race_control.json",
+    "file": "sources/race_control.json"
+  },
+  {
+    "provider": "openf1",
+    "endpoint": "weather",
+    "arquivo": "11424/weather.json",
+    "arquivo_requisicao": "11424/weather.json",
+    "url": "https://api.openf1.org/v1/weather?session_key=11424",
+    "url_real": "https://api.openf1.org/v1/weather?session_key=11424",
+    "status": 200,
+    "obtido_em_utc": "2026-11-29T06:21:28.859521Z",
+    "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a",
+    "bytes": 16413,
+    "registros": 76,
+    "arquivo_local": "data/operacao_2026/fins_de_semana/losail-2026/20261129T061758512518Z/11424/weather.json",
+    "file": "sources/weather.json"
+  },
+  {
+    "provider": "openf1",
+    "endpoint": "laps",
+    "arquivo": "11424/laps.json",
+    "arquivo_requisicao": "11424/laps.json",
+    "url": "https://api.openf1.org/v1/laps?session_key=11424",
+    "url_real": "https://api.openf1.org/v1/laps?session_key=11424",
+    "status": 200,
+    "obtido_em_utc": "2026-11-29T06:21:37.211919Z",
+    "sha256": "e956f4c328fd41c22d361a1d8543feab9ce657b104789f8577515813fe499e3f",
+    "bytes": 134365,
+    "registros": 276,
+    "arquivo_local": "data/operacao_2026/fins_de_semana/losail-2026/20261129T061758512518Z/11424/laps.json",
+    "file": "sources/laps.json"
+  },
+  {
+    "provider": "openf1",
+    "endpoint": "stints",
+    "arquivo": "11424/stints.json",
+    "arquivo_requisicao": "11424/stints.json",
+    "url": "https://api.openf1.org/v1/stints?session_key=11424",
+    "url_real": "https://api.openf1.org/v1/stints?session_key=11424",
+    "status": 200,
+    "obtido_em_utc": "2026-11-29T06:21:44.768253Z",
+    "sha256": "c70c6d9c23c6249689791f55b731c470c1ac9853c327a5a75870e491e717f4f7",
+    "bytes": 13192,
+    "registros": 92,
+    "arquivo_local": "data/operacao_2026/fins_de_semana/losail-2026/20261129T061758512518Z/11424/stints.json",
+    "file": "sources/stints.json"
+  }
+]

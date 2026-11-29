@@ -1,8 +1,8 @@
 {
   "schema": "pitwall-car-comparison-v1",
   "season": 2026,
-  "through_round": 21,
-  "built_at_utc": "2026-11-23T14:53:46.800540+00:00",
+  "through_round": 22,
+  "built_at_utc": "2026-11-29T06:38:40.341424+00:00",
   "retrospective": true,
   "forecast_input": false,
   "metric": "Q1 gap to fastest legal Q1 time, same compound and valid observed dry laps; team mean requires both drivers",
@@ -26413,6 +26413,1069 @@
           "secu_software": null
         }
       ]
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "event": "Qatar Grand Prix",
+      "circuit_id": "losail",
+      "date": "2026-11-29",
+      "meeting_key": 1301,
+      "qualifying_session_key": 11424,
+      "wet_or_mixed_qualifying": false,
+      "reference": {
+        "number": 63,
+        "name": "George Russell",
+        "q1_seconds": 82.557
+      },
+      "race_result_status": "not_observed",
+      "source": {
+        "qualifying_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf",
+        "qualifying_data_url": "https://api.jolpi.ca/ergast/f1/2026/22/qualifying/?limit=100&offset=0",
+        "race_url": null,
+        "qualifying_captured_at_utc": "2026-11-29T06:11:56.601538+00:00",
+        "qualifying_capture_date_utc": "2026-11-29",
+        "qualifying_last_verified_at_utc": null,
+        "qualifying_sha256": "c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+        "canonical_rank_sha256": "2fa9349f1ab808dac9b43be2b31ff161d716633ab9c55806237246c4d1444041"
+      },
+      "teams": [
+        {
+          "team_id": "mclaren",
+          "name": "McLaren",
+          "drivers": [
+            {
+              "number": 1,
+              "name": "Lando Norris",
+              "team_id": "mclaren",
+              "driver_id": "norris",
+              "qualifying_status": "3",
+              "q1": {
+                "q1_seconds": 82.993,
+                "gap_percent": 0.5281199655995161,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 4,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 81,
+              "name": "Oscar Piastri",
+              "team_id": "mclaren",
+              "driver_id": "piastri",
+              "qualifying_status": "4",
+              "q1": {
+                "q1_seconds": 83.16499999999999,
+                "gap_percent": 0.7364608694598651,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 0.6322904175296906,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 0.6322904175296906,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "mclaren",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              2
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "mercedes",
+          "name": "Mercedes",
+          "drivers": [
+            {
+              "number": 12,
+              "name": "Andrea Kimi Antonelli",
+              "team_id": "mercedes",
+              "driver_id": "antonelli",
+              "qualifying_status": "2",
+              "q1": {
+                "q1_seconds": 82.708,
+                "gap_percent": 0.18290393304019048,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 63,
+              "name": "George Russell",
+              "team_id": "mercedes",
+              "driver_id": "russell",
+              "qualifying_status": "1",
+              "q1": {
+                "q1_seconds": 82.557,
+                "gap_percent": 0.0,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 0.09145196652009524,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 0.09145196652009524,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "mercedes",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              3
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "red_bull",
+          "name": "Red Bull",
+          "drivers": [
+            {
+              "number": 3,
+              "name": "Max Verstappen",
+              "team_id": "red_bull",
+              "driver_id": "max_verstappen",
+              "qualifying_status": "6",
+              "q1": {
+                "q1_seconds": 82.833,
+                "gap_percent": 0.3343144736363879,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 6,
+              "name": "Isack Hadjar",
+              "team_id": "red_bull",
+              "driver_id": "hadjar",
+              "qualifying_status": "5",
+              "q1": {
+                "q1_seconds": 82.858,
+                "gap_percent": 0.36459658175562737,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 0.34945552769600763,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 0.34945552769600763,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "red_bull",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              4
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "ferrari",
+          "name": "Ferrari",
+          "drivers": [
+            {
+              "number": 16,
+              "name": "Charles Leclerc",
+              "team_id": "ferrari",
+              "driver_id": "leclerc",
+              "qualifying_status": "7",
+              "q1": {
+                "q1_seconds": 83.369,
+                "gap_percent": 0.9835628717128841,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 4,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 44,
+              "name": "Lewis Hamilton",
+              "team_id": "ferrari",
+              "driver_id": "hamilton",
+              "qualifying_status": "9",
+              "q1": {
+                "q1_seconds": 83.55,
+                "gap_percent": 1.2028053344961709,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 1.0931841031045275,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 1.0931841031045275,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "ferrari",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              5
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "williams",
+          "name": "Williams",
+          "drivers": [
+            {
+              "number": 23,
+              "name": "Alexander Albon",
+              "team_id": "williams",
+              "driver_id": "albon",
+              "qualifying_status": "18",
+              "q1": {
+                "q1_seconds": 84.55199999999999,
+                "gap_percent": 2.4165122279152573,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 55,
+              "name": "Carlos Sainz",
+              "team_id": "williams",
+              "driver_id": "sainz",
+              "qualifying_status": "17",
+              "q1": {
+                "q1_seconds": 84.37,
+                "gap_percent": 2.196058480807195,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 2.306285354361226,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 2.306285354361226,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "williams",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              6
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "racing_bulls",
+          "name": "Racing Bulls",
+          "drivers": [
+            {
+              "number": 30,
+              "name": "Liam Lawson",
+              "team_id": "racing_bulls",
+              "driver_id": "lawson",
+              "qualifying_status": "10",
+              "q1": {
+                "q1_seconds": 84.1,
+                "gap_percent": 1.8690117131194173,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 41,
+              "name": "Arvid Lindblad",
+              "team_id": "racing_bulls",
+              "driver_id": "arvid_lindblad",
+              "qualifying_status": "8",
+              "q1": {
+                "q1_seconds": 83.438,
+                "gap_percent": 1.06714149012197,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 1.4680766016206936,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 1.4680766016206936,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "racing_bulls",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              7
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "aston_martin",
+          "name": "Aston Martin",
+          "drivers": [
+            {
+              "number": 14,
+              "name": "Fernando Alonso",
+              "team_id": "aston_martin",
+              "driver_id": "alonso",
+              "qualifying_status": "19",
+              "q1": {
+                "q1_seconds": 84.71000000000001,
+                "gap_percent": 2.607895151228856,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 18,
+              "name": "Lance Stroll",
+              "team_id": "aston_martin",
+              "driver_id": "stroll",
+              "qualifying_status": "20",
+              "q1": {
+                "q1_seconds": 85.25,
+                "gap_percent": 3.261988686604411,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 2.9349419189166337,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 2.9349419189166337,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "aston_martin",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              8
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "haas",
+          "name": "Haas",
+          "drivers": [
+            {
+              "number": 51,
+              "name": "Rafael Camara",
+              "team_id": "haas",
+              "driver_id": "rafael_camara",
+              "qualifying_status": "15",
+              "q1": {
+                "q1_seconds": 84.026,
+                "gap_percent": 1.7793766730864746,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 87,
+              "name": "Oliver Bearman",
+              "team_id": "haas",
+              "driver_id": "bearman",
+              "qualifying_status": "11",
+              "q1": {
+                "q1_seconds": 83.819,
+                "gap_percent": 1.5286408178591726,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 1.6540087454728236,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 1.6540087454728236,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "haas",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              9
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "audi",
+          "name": "Audi",
+          "drivers": [
+            {
+              "number": 5,
+              "name": "Gabriel Bortoleto",
+              "team_id": "audi",
+              "driver_id": "bortoleto",
+              "qualifying_status": "13",
+              "q1": {
+                "q1_seconds": 83.985,
+                "gap_percent": 1.7297140157709112,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 2,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 27,
+              "name": "Nico Hülkenberg",
+              "team_id": "audi",
+              "driver_id": "hulkenberg",
+              "qualifying_status": "16",
+              "q1": {
+                "q1_seconds": 83.867,
+                "gap_percent": 1.5867824654481222,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 1.6582482406095167,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 1.6582482406095167,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "audi",
+            "no_updates_declared": false,
+            "components": [
+              {
+                "component_original": "Front Corner",
+                "declared_purpose_original": "Performance – Flow Conditioning",
+                "geometric_change_original": "Updated front brake duct deflector",
+                "source_page": 10,
+                "source_row_number": 1,
+                "category": "wheels_brakes",
+                "used_exact_driver_session": null,
+                "version_id": null
+              }
+            ],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              10,
+              11
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "alpine",
+          "name": "Alpine",
+          "drivers": [
+            {
+              "number": 10,
+              "name": "Pierre Gasly",
+              "team_id": "alpine",
+              "driver_id": "gasly",
+              "qualifying_status": "12",
+              "q1": {
+                "q1_seconds": 83.675,
+                "gap_percent": 1.354215875092346,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 43,
+              "name": "Franco Colapinto",
+              "team_id": "alpine",
+              "driver_id": "colapinto",
+              "qualifying_status": "14",
+              "q1": {
+                "q1_seconds": 84.274,
+                "gap_percent": 2.079775185629318,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 1.716995530360832,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 1.716995530360832,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "alpine",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              12
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        },
+        {
+          "team_id": "cadillac",
+          "name": "Cadillac",
+          "drivers": [
+            {
+              "number": 11,
+              "name": "Sergio Pérez",
+              "team_id": "cadillac",
+              "driver_id": "perez",
+              "qualifying_status": "22",
+              "q1": {
+                "q1_seconds": 85.799,
+                "gap_percent": 3.926983780902904,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 8,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            },
+            {
+              "number": 77,
+              "name": "Valtteri Bottas",
+              "team_id": "cadillac",
+              "driver_id": "bottas",
+              "qualifying_status": "21",
+              "q1": {
+                "q1_seconds": 85.363,
+                "gap_percent": 3.3988638153033657,
+                "eligible": true,
+                "eligible_no_flags": true,
+                "exclusion_reasons": [],
+                "reference_number": 63,
+                "reference_seconds": 82.557,
+                "lap_evidence": {
+                  "driver_lap": 5,
+                  "reference_lap": 2,
+                  "compound": "SOFT",
+                  "driver_tyre_age": 1,
+                  "reference_tyre_age": 1
+                }
+              },
+              "race_position": null,
+              "race_status": null,
+              "race_points": null,
+              "race_is_result_not_pace": true
+            }
+          ],
+          "q1": {
+            "gap_percent": 3.662923798103135,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "q1_no_flags": {
+            "gap_percent": 3.662923798103135,
+            "eligible_drivers": 2,
+            "expected_drivers": 2,
+            "status": "complete"
+          },
+          "declaration": {
+            "season": 2026,
+            "round": 22,
+            "team_id": "cadillac",
+            "no_updates_declared": true,
+            "components": [],
+            "extraction_method": "manual review of FIA Doc 12; Audi table and drawing visually verified",
+            "event_scope_status": "source_document_event",
+            "extraction_status": "reviewed",
+            "status": "no_updates_declared",
+            "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_car_presentation_submissions.pdf",
+            "source_sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b",
+            "captured_at_utc": "2026-11-29T06:30:08.741428+00:00",
+            "source_pages": [
+              13
+            ],
+            "usage_per_driver_session": null,
+            "causal_gain": null
+          },
+          "full_specification_per_driver_session": null,
+          "secu_software": null
+        }
+      ]
     }
   ],
   "teams": {
@@ -26450,7 +27513,55 @@
     {
       "path": "reports/carros_especificacoes_20261123_v1/software_secu_por_equipe.json",
       "sha256": "910f347edd0b70d6fe7f265c5d1e2e44cac03142d9867732205d02858c87ec81"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/car-and-tyre-captures.json",
+      "sha256": "15919a3e2475aef6f475de2ef62c1676bc8f9fd2bab721d1b09cd3c0c7176325"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/car_presentation.pdf",
+      "sha256": "259a83f98d072bc8f865f9ff60f2f5ff9b683fcb63007dfc63099414c7f26c4b"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/laps.json",
+      "sha256": "e956f4c328fd41c22d361a1d8543feab9ce657b104789f8577515813fe499e3f"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/native-captures.json",
+      "sha256": "f199e8334bb50dcd31a11a505d7517cdc9dd2a56ab2f836a36a3155a108a2774"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/official-qualifying-reviewed.json",
+      "sha256": "7001c812ae34fe23d424163666bb264f3d125c051902696125f3ab3b66e64e58"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/pirelli_preview.html",
+      "sha256": "c7a41b003b58fbef17d1f28b68fe57ec6c9cc73ad109613f46fab2dd03fa379c"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/pirelli_qualifying.html",
+      "sha256": "bc91651be7d326d36f5b8cc142cfa29dfbe18315fa40d683d8a0ec5740a8e257"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/qualifying.capture.json",
+      "sha256": "b1ce8cdf8d4b425443bbdaf8f93f6c8902cec95184b11e82534135244decd912"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/qualifying.json",
+      "sha256": "2fa9349f1ab808dac9b43be2b31ff161d716633ab9c55806237246c4d1444041"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/race_control.json",
+      "sha256": "1f34759a505ed052075841bfaadf8053f1f36fab83a2596b86e6389b45e73ab8"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/stints.json",
+      "sha256": "c70c6d9c23c6249689791f55b731c470c1ac9853c327a5a75870e491e717f4f7"
+    },
+    {
+      "path": "reports/catar_carros_20261129/sources/weather.json",
+      "sha256": "5d20c9c6a952825a7419c7f82a973170550b3ea71f9ea1d052c56227f632b81a"
     }
   ],
-  "content_sha256": "7825a2b73bcb030c1b5dc851145956291ebf809b08810e397b7e1b6baf088c06"
+  "content_sha256": "a0b1dbd13f8974f2d5be974f954bdc266e8d3f73bc48abb52230d17ab15f6c4d"
 }

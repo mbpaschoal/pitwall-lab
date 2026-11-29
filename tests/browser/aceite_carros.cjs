@@ -146,9 +146,15 @@ async function run() {
     await page.waitForTimeout(700);
     assert.equal(reruns,beforeDownload,'Downloading the Cars snapshot must preserve the current view');
     row.downloadReruns=reruns-beforeDownload;
-    assert.equal(asset.events.length,21);
+    assert.equal(asset.events.length,22);
     assert.equal(Object.keys(asset.teams).length,11);
     assert.equal(asset.forecast_input,false);
+    const qatar = asset.events.find(e=>e.round===22);
+    assert.equal(qatar.circuit_id,'losail');
+    assert.equal(qatar.race_result_status,'not_observed');
+    assert.equal(qatar.teams.flatMap(t=>t.drivers).length,22);
+    assert(qatar.teams.flatMap(t=>t.drivers).some(d=>d.driver_id==='rafael_camara'));
+    assert(qatar.teams.every(t=>t.drivers.every(d=>d.race_position===null && d.race_points===null && d.race_status===null)));
     const miami = asset.events.find(e=>e.round===4);
     assert.equal(miami.teams.find(t=>t.team_id==='red_bull').q1.gap_percent,null);
     if (process.env.PITWALL_SOURCE_ROOT)
@@ -174,6 +180,16 @@ async function run() {
      await app.getByText((lang==='pt'?'Software SECU divulgado: ':'Published SECU software: ')+'SR1830 + B127.',{exact:true}).waitFor();
      row.states.push('published_secu_version');
     }
+
+    await open(2026,22);
+    app = await surface(page,base); await ready(app);
+    await app.getByText(lang==='pt'
+     ? 'A classificação está disponível. Os resultados da corrida ainda não foram observados.'
+     : 'Qualifying is available. Race results have not been observed yet.',{exact:true}).waitFor({state:'attached'});
+    assert.equal(await app.locator('[data-testid=stDataFrame]').count(),2);
+    await activate(app.getByText(lang==='pt'?'Resultados da corrida':'Race results',{exact:true}),touch);
+    row.states.push('qatar_observed_qualifying_and_pending_race');
+    row.screenshots.push(await capture(page,app,`qatar-${width}-${lang}`));
 
     await open(2024,1);
     app = await surface(page,base); await ready(app);

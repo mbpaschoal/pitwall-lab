@@ -1,5 +1,11 @@
 # Pitwall Lab evolution
 
+## 0.20.6 — 2026-11-29
+
+Prepare the Qatar Grand Prix with reviewed event identity, schedule and complete official entry list. The v1 forecast remains gated on observed qualifying, all 22 drivers, committed code and publication before the one-hour margin. Preserve diagnostics when a subprocess returns byte stderr; frozen models and previous emissions remain unchanged.
+
+Adds Qatar to Cars for all eleven teams and 22 drivers, retaining the earlier 21 events. Official times are checked against observed laps and linked to FIA technical declarations. Future race results remain absent; tyres show the event-specific 27-lap set limit with a Pirelli source.
+
 ## 0.20.5 — 2026-11-28
 
 Automatic Qatar Grand Prix data update through GitHub Actions. Sessions with received data: 4/5. Sources, timestamps and original captures preserved. Forecasts remain separate from observations. Existing probabilities and frozen v1 remain unchanged.
