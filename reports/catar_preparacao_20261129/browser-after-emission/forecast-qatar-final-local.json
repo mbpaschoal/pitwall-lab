@@ -1,0 +1,234 @@
+{
+  "schema": "pitwall-recorded-forecast-browser-v1",
+  "base": "http://127.0.0.1:8531",
+  "identity": [
+    2026,
+    22,
+    "losail"
+  ],
+  "version": "0.20.6",
+  "source_asset_sha256": "b943c7f3b26aa81acc2d0ae4e1571ea4eff04edab36b1b43a8115dc463666dac",
+  "emission_sha256": "49103bd71216873aee11e14a5d99c282b16aa4a169b3386fc7b20397122cf510",
+  "acceptance_deadline_utc": "2026-11-29T15:00:00Z",
+  "protocol": "Fresh context for each engine, viewport and language; all 22 plotted values checked against stored probabilities; native cards revealed before details.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T08:27:02.795Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65,6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56,0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:07.383Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T08:27:07.425Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65.6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56.0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:10.052Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T08:27:10.095Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65,6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56,0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:12.700Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T08:27:12.741Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65.6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56.0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:15.629Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T08:27:16.722Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65,6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56,0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:19.923Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T08:27:20.038Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65.6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56.0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:23.246Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "pt",
+      "started_at_utc": "2026-11-29T08:27:23.376Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65,6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56,0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54,7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:25.870Z",
+      "pageerrors": []
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "lang": "en",
+      "started_at_utc": "2026-11-29T08:27:25.996Z",
+      "status": "passed",
+      "cards": [
+        {
+          "id": "antonelli",
+          "team": "mercedes",
+          "percent": "65.6%"
+        },
+        {
+          "id": "russell",
+          "team": "mercedes",
+          "percent": "56.0%"
+        },
+        {
+          "id": "norris",
+          "team": "mclaren",
+          "percent": "54.7%"
+        }
+      ],
+      "probabilities_checked": 22,
+      "observed_at_utc": "2026-11-29T08:27:28.864Z",
+      "pageerrors": []
+    }
+  ],
+  "status": "passed",
+  "completed_at_utc": "2026-11-29T08:27:28.883Z"
+}
