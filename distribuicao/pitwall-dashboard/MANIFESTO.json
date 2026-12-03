@@ -1,5 +1,5 @@
 {
-  "apresentacao_build_sha256": "a63e8fe39541b34d48a6067198c2a27daa59dd7c8ee8af4c2da20bfd3eca72c0",
+  "apresentacao_build_sha256": "74a296e4e621a6aad851846f7b72231cc3edd81a990c00fef62c7fd2bce8a010",
   "arquivos": [
     {
       "caminho": ".gitattributes",
@@ -41,16 +41,16 @@
       "fonte": "CHANGELOG.en.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "566d1d7cf662de42cdb46ba322e1d9a6ed72a76c84be6036798ec07fda79c84a",
-      "sha256_origem": "18127854461b6e05c4f00c7f4144fc1ac179bb4ba08a2f1230a4aa8dee56cda6"
+      "sha256_destino": "ff2cbc8627c3a7cf250d1c5be0f613c01f38073127c490f97828f16146485e9d",
+      "sha256_origem": "cb9e87dce2c8875032b886c4768eec7e368f2c4e4de85d086135b363fc99d46e"
     },
     {
       "caminho": "CHANGELOG.md",
       "fonte": "CHANGELOG.md",
       "modo": "adaptado_documentacao",
       "nota": "link para o diário publicado; notas da versão preservadas",
-      "sha256_destino": "0f042e3d99506561c86490185b0967adf169d9ac6cb30ccbadb414d3168e54b6",
-      "sha256_origem": "a6837edc13ac6c6a9e2c3031cc111d8ec9f0ef1d801f70ff2c786552edbec252"
+      "sha256_destino": "d807d0758f0bcad34ea1a86f0386e1999fee38f1ae5c7407d2023991b009b5fa",
+      "sha256_origem": "747e0795f66f46d9c0ea75e111c5ffba74d8fc31753e990fc17cbf488b86a0c4"
     },
     {
       "caminho": "FONTES_E_DADOS.md",
@@ -98,8 +98,8 @@
       "caminho": "VERSION",
       "fonte": "VERSION",
       "modo": "copia",
-      "sha256_destino": "25a3fad832c429ba3db5029e596f1f99aa317458518f36c2a90b3bd453dd7278",
-      "sha256_origem": "25a3fad832c429ba3db5029e596f1f99aa317458518f36c2a90b3bd453dd7278"
+      "sha256_destino": "4eb4852f1ea06d3b6378bd3a8d4fe3f61a95ffcfb5e5b555e89034d3be5ebf9e",
+      "sha256_origem": "4eb4852f1ea06d3b6378bd3a8d4fe3f61a95ffcfb5e5b555e89034d3be5ebf9e"
     },
     {
       "caminho": "acervo_dashboard_dados.py",
@@ -2781,8 +2781,8 @@
       "caminho": "frontend_assets/operacao_fim_semana.json",
       "fonte": "frontend_assets/operacao_fim_semana.json",
       "modo": "copia",
-      "sha256_destino": "dbec33558c9a55cd75fcdf10a22b6e990e9519d05940d66e64861b42c298650b",
-      "sha256_origem": "dbec33558c9a55cd75fcdf10a22b6e990e9519d05940d66e64861b42c298650b"
+      "sha256_destino": "7f336f5c5b81e95b5cc173136415c522155ce097b6dbd4b7cb3b2a144ff75c12",
+      "sha256_origem": "7f336f5c5b81e95b5cc173136415c522155ce097b6dbd4b7cb3b2a144ff75c12"
     },
     {
       "caminho": "frontend_assets/paineis_editoriais.json",
@@ -9006,5 +9006,5 @@
       "sha256": "4d342773a31fd693d90d6079855297fea167eafa1e9f40e301194da1e52b3c52"
     }
   ],
-  "versao_produto": "0.20.7"
+  "versao_produto": "0.20.8"
 }
