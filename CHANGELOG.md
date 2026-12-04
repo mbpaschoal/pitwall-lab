@@ -1,5 +1,9 @@
 # Evolução do Pitwall Lab
 
+## 0.20.9 — 2026-12-04
+
+Atualização automática de dados de Abu Dhabi Grand Prix pelo GitHub Actions. Sessões com dados recebidos: 2/5. Fontes, horários e arquivos originais preservados. Clima previsto separado do observado. As probabilidades e o modelo v1 permanecem congelados.
+
 ## 0.20.8 — 2026-12-03
 
 Atualização automática de dados de Abu Dhabi Grand Prix pelo GitHub Actions. Sessões com dados recebidos: 0/5. Fontes, horários e arquivos originais preservados. Clima previsto separado do observado. As probabilidades e o modelo v1 permanecem congelados.

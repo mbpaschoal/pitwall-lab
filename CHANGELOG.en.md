@@ -1,5 +1,9 @@
 # Pitwall Lab evolution
 
+## 0.20.9 — 2026-12-04
+
+Automatic Abu Dhabi Grand Prix data update through GitHub Actions. Sessions with received data: 2/5. Sources, timestamps and original captures preserved. Forecasts remain separate from observations. Existing probabilities and frozen v1 remain unchanged.
+
 ## 0.20.8 — 2026-12-03
 
 Automatic Abu Dhabi Grand Prix data update through GitHub Actions. Sessions with received data: 0/5. Sources, timestamps and original captures preserved. Forecasts remain separate from observations. Existing probabilities and frozen v1 remain unchanged.
