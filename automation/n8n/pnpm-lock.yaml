@@ -143,7 +143,7 @@ importers:
     dependencies:
       n8n:
         specifier: 2.46.6
-        version: 2.46.6(368b0ad6fa13e8d608603aab639b0d68)
+        version: 2.46.6(6afe461d7cac0a0554b186e0a63d3c13)
 
 packages:
 
@@ -1868,17 +1868,29 @@ packages:
     resolution: {integrity: sha512-aLnFAmT+ogNCcWhRoH6E+HMQy1sQ1wkRHqtEFTSj/Icviqa4cSoLBNPjJpCtymNKMBH15v+0eeY58seTBavzFw==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
+      '@opentelemetry/exporter-trace-otlp-http': '*'
+      '@opentelemetry/sdk-trace-base': '*'
+      '@opentelemetry/sdk-trace-node': '*'
       '@pinecone-database/pinecone': ^5.0.2
       '@qdrant/js-client-rest': ^1.19.0
       '@supabase/supabase-js': 2.112.3
+      langsmith: '*'
       pg: 8.21.0
       zod: 3.25.76
     peerDependenciesMeta:
+      '@opentelemetry/exporter-trace-otlp-http':
+        optional: true
+      '@opentelemetry/sdk-trace-base':
+        optional: true
+      '@opentelemetry/sdk-trace-node':
+        optional: true
       '@pinecone-database/pinecone':
         optional: true
       '@qdrant/js-client-rest':
         optional: true
       '@supabase/supabase-js':
+        optional: true
+      langsmith:
         optional: true
       pg:
         optional: true
@@ -4011,6 +4023,7 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 1.20.0
 
@@ -4454,8 +4467,8 @@ packages:
   cross-fetch@4.1.0:
     resolution: {integrity: sha512-uKm5PU+MHTootlWEY+mZ4vvXoCn4fLQxT9dSc1sXVMSFkINTJVN8cAQROpwcKm8bJ/c7rgZVIBWzH5T78sNZZw==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crypt@0.0.2:
@@ -6312,6 +6325,7 @@ packages:
   n8n@2.46.6:
     resolution: {integrity: sha512-fzO5VUcyyq1J282QLUNMIUQBUvsjl8XedNOHrHT9X2IQTc6gAFdfc0fFzaeNecWyHP7VYZQIAQa2RfGg5GnzhQ==}
     engines: {node: '>=24.0.0'}
+    deprecated: 'The n8n npm package is deprecated since v3 and only receives security fixes. Use the official Docker image instead: https://docs.n8n.io/deploy/host-n8n'
     hasBin: true
 
   named-placeholders@1.1.6:
@@ -7563,6 +7577,7 @@ packages:
 
   tldts-core@7.4.20:
     resolution: {integrity: sha512-C630TWXZCZmLq0F2bW4QqwnaaxCQ/svpAqvJwnC4JvgEM5ohhBnGsEzTLSOXcN+xjz+kEaHS5uoWIw2klnqd0A==}
+    deprecated: Partial release, see https://github.com/remusao/tldts/issues/2735. Use >=7.4.22.
 
   tldts@7.4.19:
     resolution: {integrity: sha512-48dH6aSpQnpbzDUc4vIQZ1VjB8tkK+e8c1yx05/SZK+rkssgjEOlxDd/yU8/a4vGYQ9vRgJr9dwMq9TJ0b3X2Q==}
@@ -10403,74 +10418,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@langchain/community@1.1.27(08657ad8a9ff05f40bd71341f627f328)':
-    dependencies:
-      '@browserbasehq/stagehand': empty-npm-package@1.0.0
-      '@ibm-cloud/watsonx-ai': 1.7.17(supports-color@7.2.0)
-      '@langchain/classic': 1.0.27(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(cheerio@1.1.0)(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@langchain/openai': 1.4.1(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)
-      binary-extensions: 2.3.0
-      flat: 5.0.2
-      ibm-cloud-sdk-core: 5.9.3(supports-color@7.2.0)
-      js-yaml: 4.3.2
-      langsmith: 0.6.0(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      math-expression-evaluator: 2.0.7
-      openai: 6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76)
-      uuid: 13.0.1
-      zod: 3.25.76
-    optionalDependencies:
-      '@aws-crypto/sha256-js': 5.2.0
-      '@aws-sdk/client-s3': 3.1161.0
-      '@aws-sdk/credential-provider-node': 3.972.92
-      '@azure/search-documents': 12.1.0(supports-color@7.2.0)
-      '@azure/storage-blob': 12.34.0(supports-color@7.2.0)
-      '@browserbasehq/sdk': 2.25.0(encoding@0.1.14)
-      '@getzep/zep-cloud': 1.0.6(91ac6cdf78ba0da033284054b0d60501)
-      '@getzep/zep-js': 0.9.0
-      '@huggingface/inference': 4.0.5
-      '@mozilla/readability': 0.6.0
-      '@pinecone-database/pinecone': 5.1.2
-      '@qdrant/js-client-rest': 1.20.0(typescript@5.9.3)
-      '@smithy/eventstream-codec': 4.5.2
-      '@smithy/protocol-http': 5.6.2
-      '@smithy/signature-v4': 5.7.5
-      '@smithy/util-utf8': 4.5.2
-      '@supabase/supabase-js': 2.112.3(@opentelemetry/api@1.9.1)
-      '@xata.io/client': 0.28.4(typescript@5.9.3)
-      '@zilliz/milvus2-sdk-node': 2.6.17
-      cheerio: 1.1.0
-      chromadb: 3.5.0
-      cohere-ai: 7.14.0(encoding@0.1.14)
-      crypto-js: 4.2.0
-      d3-dsv: 2.0.0
-      discord.js: 14.28.1
-      epub2: 3.0.2(ts-toolbelt@9.6.0)
-      fast-xml-parser: 5.7.2
-      google-auth-library: 11.3.3(supports-color@7.2.0)
-      html-to-text: 9.0.5
-      ignore: 5.3.2
-      ioredis: 5.3.2(supports-color@7.2.0)
-      jsdom: 23.0.1(supports-color@7.2.0)
-      jsonwebtoken: 9.0.3
-      lodash: 4.18.1
-      mammoth: 1.12.1
-      mongodb: 6.22.0(@aws-sdk/credential-providers@3.808.0)(socks@2.8.10)
-      mysql2: 3.23.1(@types/node@20.19.43)
-      pdf-parse: 2.4.5
-      pg: 8.21.0
-      playwright: 1.64.1
-      redis: 4.6.14
-      weaviate-client: 3.9.0(encoding@0.1.14)
-      ws: 8.22.1
-    transitivePeerDependencies:
-      - '@opentelemetry/api'
-      - '@opentelemetry/exporter-trace-otlp-proto'
-      - '@opentelemetry/sdk-trace-base'
-      - '@smithy/hash-node'
-      - peggy
-
-  '@langchain/community@1.1.27(62027bf1f5a86ee2f99221a8a08373c8)':
+  '@langchain/community@1.1.27(6d54b2a1cbe08dc911b5bff0ef4bd121)':
     dependencies:
       '@browserbasehq/stagehand': empty-npm-package@1.0.0
       '@ibm-cloud/watsonx-ai': 1.7.17(supports-color@7.2.0)
@@ -10488,14 +10436,10 @@ snapshots:
       zod: 3.25.76
     optionalDependencies:
       '@aws-crypto/sha256-js': 5.2.0
-      '@aws-sdk/client-s3': 3.808.0
       '@aws-sdk/credential-provider-node': 3.972.92
-      '@azure/search-documents': 12.1.0(supports-color@7.2.0)
       '@azure/storage-blob': 12.34.0(supports-color@7.2.0)
       '@browserbasehq/sdk': 2.25.0(encoding@0.1.14)
       '@getzep/zep-cloud': 1.0.6(91ac6cdf78ba0da033284054b0d60501)
-      '@getzep/zep-js': 0.9.0
-      '@huggingface/inference': 4.0.5
       '@mozilla/readability': 0.6.0
       '@pinecone-database/pinecone': 5.1.2
       '@qdrant/js-client-rest': 1.20.0(typescript@5.9.3)
@@ -10504,19 +10448,15 @@ snapshots:
       '@smithy/signature-v4': 5.7.5
       '@smithy/util-utf8': 4.5.2
       '@supabase/supabase-js': 2.112.3(@opentelemetry/api@1.9.1)
-      '@xata.io/client': 0.28.4(typescript@5.9.3)
       '@zilliz/milvus2-sdk-node': 2.6.17
-      cheerio: 1.1.0
       chromadb: 3.5.0
       cohere-ai: 7.14.0(encoding@0.1.14)
       crypto-js: 4.2.0
-      d3-dsv: 2.0.0
       discord.js: 14.28.1
       epub2: 3.0.2(ts-toolbelt@9.6.0)
       fast-xml-parser: 5.7.2
       google-auth-library: 10.9.1(supports-color@7.2.0)
       html-to-text: 9.0.5
-      ignore: 5.3.2
       ioredis: 5.3.2(supports-color@7.2.0)
       jsdom: 23.0.1(supports-color@7.2.0)
       jsonwebtoken: 9.0.3
@@ -10537,7 +10477,7 @@ snapshots:
       - '@smithy/hash-node'
       - peggy
 
-  '@langchain/community@1.1.27(a13a7a61510568fdc74c6a846eb23bbb)':
+  '@langchain/community@1.1.27(e2eae2c992a2f7a5a0194b88787e1fb5)':
     dependencies:
       '@browserbasehq/stagehand': empty-npm-package@1.0.0
       '@ibm-cloud/watsonx-ai': 1.7.17(supports-color@7.2.0)
@@ -10555,14 +10495,10 @@ snapshots:
       zod: 3.25.76
     optionalDependencies:
       '@aws-crypto/sha256-js': 5.2.0
-      '@aws-sdk/client-s3': 3.808.0
       '@aws-sdk/credential-provider-node': 3.972.92
-      '@azure/search-documents': 12.1.0(supports-color@7.2.0)
       '@azure/storage-blob': 12.34.0(supports-color@7.2.0)
       '@browserbasehq/sdk': 2.25.0(encoding@0.1.14)
       '@getzep/zep-cloud': 1.0.6(91ac6cdf78ba0da033284054b0d60501)
-      '@getzep/zep-js': 0.9.0
-      '@huggingface/inference': 4.0.5
       '@mozilla/readability': 0.6.0
       '@pinecone-database/pinecone': 5.1.2
       '@qdrant/js-client-rest': 1.20.0(typescript@5.9.3)
@@ -10571,19 +10507,15 @@ snapshots:
       '@smithy/signature-v4': 5.7.5
       '@smithy/util-utf8': 4.5.2
       '@supabase/supabase-js': 2.112.3(@opentelemetry/api@1.9.1)
-      '@xata.io/client': 0.28.4(typescript@5.9.3)
       '@zilliz/milvus2-sdk-node': 2.6.17
-      cheerio: 1.1.0
       chromadb: 3.5.0
       cohere-ai: 7.14.0(encoding@0.1.14)
       crypto-js: 4.2.0
-      d3-dsv: 2.0.0
       discord.js: 14.28.1
       epub2: 3.0.2(ts-toolbelt@9.6.0)
       fast-xml-parser: 5.7.2
       google-auth-library: 11.3.3(supports-color@7.2.0)
       html-to-text: 9.0.5
-      ignore: 5.3.2
       ioredis: 5.3.2(supports-color@7.2.0)
       jsdom: 23.0.1(supports-color@7.2.0)
       jsonwebtoken: 9.0.3
@@ -10604,7 +10536,7 @@ snapshots:
       - '@smithy/hash-node'
       - peggy
 
-  '@langchain/community@1.1.27(dfe77db9789886dac3c881de3ab1302e)':
+  '@langchain/community@1.1.27(e5bf28ad53fd06810c24386a2730a75e)':
     dependencies:
       '@browserbasehq/stagehand': empty-npm-package@1.0.0
       '@ibm-cloud/watsonx-ai': 1.7.17(supports-color@7.2.0)
@@ -10622,7 +10554,6 @@ snapshots:
       zod: 3.25.76
     optionalDependencies:
       '@aws-crypto/sha256-js': 5.2.0
-      '@aws-sdk/client-s3': 3.808.0
       '@aws-sdk/credential-provider-node': 3.972.92
       '@azure/search-documents': 12.1.0(supports-color@7.2.0)
       '@azure/storage-blob': 12.34.0(supports-color@7.2.0)
@@ -11053,10 +10984,10 @@ snapshots:
     dependencies:
       '@hono/node-server': 1.19.15(hono@4.13.11)
       ajv: 8.20.0
-      ajv-formats: 3.0.1(ajv@8.20.0)
+      ajv-formats: 3.0.1
       content-type: 1.0.5
       cors: 2.8.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       express: 5.3.0(supports-color@7.2.0)
@@ -11102,7 +11033,7 @@ snapshots:
   '@msgpackr-extract/msgpackr-extract-win32-x64@3.0.6':
     optional: true
 
-  '@n8n/agents@0.31.5(057c19115b366499ced71c7556f02b88)':
+  '@n8n/agents@0.31.5(dbb6bccd4c021264a0aa39b4397573de)':
     dependencies:
       '@ai-sdk/alibaba': 2.0.82(zod@3.25.76)
       '@ai-sdk/amazon-bedrock': 5.0.132(zod@3.25.76)
@@ -11124,7 +11055,7 @@ snapshots:
       '@ai-sdk/xai': 4.0.59(zod@3.25.76)
       '@daytona/sdk': 0.205.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@modelcontextprotocol/sdk': 1.32.0(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)(zod@3.25.76)
-      '@n8n/ai-utilities': 0.39.5(cd4e311e28ea3ee155bc90046634050e)
+      '@n8n/ai-utilities': 0.39.5(4cdce801cb3c126ac8325120eb340bb4)
       '@n8n/client-oauth2': 1.28.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@n8n/sandbox-client': 0.1.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@n8n/utils': 1.53.1
@@ -11274,9 +11205,9 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-node-sdk@0.36.5(c6a7ede563406b9610462c34e63badc7)':
+  '@n8n/ai-node-sdk@0.36.5(081d1c5fe1af7e7c2821a71257bc9d6a)':
     dependencies:
-      '@n8n/ai-utilities': 0.39.5(c6a7ede563406b9610462c34e63badc7)
+      '@n8n/ai-utilities': 0.39.5(081d1c5fe1af7e7c2821a71257bc9d6a)
     transitivePeerDependencies:
       - '@arcjet/redact'
       - '@aws-crypto/sha256-js'
@@ -11408,10 +11339,10 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-utilities@0.39.5(c6a7ede563406b9610462c34e63badc7)':
+  '@n8n/ai-utilities@0.39.5(081d1c5fe1af7e7c2821a71257bc9d6a)':
     dependencies:
       '@langchain/classic': 1.0.27(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(cheerio@1.1.0)(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@langchain/community': 1.1.27(a13a7a61510568fdc74c6a846eb23bbb)
+      '@langchain/community': 1.1.27(e2eae2c992a2f7a5a0194b88787e1fb5)
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
       '@langchain/openai': 1.4.4(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)
       '@langchain/textsplitters': 1.0.1(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
@@ -11560,10 +11491,10 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-utilities@0.39.5(cd4e311e28ea3ee155bc90046634050e)':
+  '@n8n/ai-utilities@0.39.5(4cdce801cb3c126ac8325120eb340bb4)':
     dependencies:
       '@langchain/classic': 1.0.27(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.7.1(@opentelemetry/api@1.9.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(cheerio@1.1.0)(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@langchain/community': 1.1.27(62027bf1f5a86ee2f99221a8a08373c8)
+      '@langchain/community': 1.1.27(6d54b2a1cbe08dc911b5bff0ef4bd121)
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.7.1(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
       '@langchain/openai': 1.4.4(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)
       '@langchain/textsplitters': 1.0.1(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
@@ -11712,10 +11643,10 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-utilities@0.39.5(d4ca4108a1c40d7d115e0cb3bc6c2d0b)':
+  '@n8n/ai-utilities@0.39.5(fb59819126f97f9ba55480fe5a0f5bdc)':
     dependencies:
       '@langchain/classic': 1.0.27(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(cheerio@1.1.0)(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@langchain/community': 1.1.27(dfe77db9789886dac3c881de3ab1302e)
+      '@langchain/community': 1.1.27(e5bf28ad53fd06810c24386a2730a75e)
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
       '@langchain/openai': 1.4.4(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)
       '@langchain/textsplitters': 1.0.1(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
@@ -11864,7 +11795,7 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-workflow-builder@1.46.5(e5ed84ea75e0eddf965f3620f7e4be72)':
+  '@n8n/ai-workflow-builder@1.46.5(0027690f069b8e6bfaa41989b3dfa5c9)':
     dependencies:
       '@joplin/turndown-plugin-gfm': 1.0.64
       '@langchain/anthropic': 1.5.6(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
@@ -11873,7 +11804,7 @@ snapshots:
       '@langchain/langgraph-checkpoint': 1.1.6(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
       '@langchain/openai': 1.4.4(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)
       '@mozilla/readability': 0.6.0
-      '@n8n/ai-utilities': 0.39.5(c6a7ede563406b9610462c34e63badc7)
+      '@n8n/ai-utilities': 0.39.5(081d1c5fe1af7e7c2821a71257bc9d6a)
       '@n8n/api-types': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/backend-common': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/backend-network': 1.20.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -12060,9 +11991,9 @@ snapshots:
       - supports-color
       - zod
 
-  '@n8n/backend-module-apps@0.2.5(77297b9ae8adaf996ac135ff46425f9d)':
+  '@n8n/backend-module-apps@0.2.5(7a503bfcdb53c2340f2c6bc3aec37d7a)':
     dependencies:
-      '@n8n/agents': 0.31.5(057c19115b366499ced71c7556f02b88)
+      '@n8n/agents': 0.31.5(dbb6bccd4c021264a0aa39b4397573de)
       '@n8n/api-types': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/backend-common': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/backend-services': 1.6.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(pg@8.21.0)(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)(zod@3.25.76)
@@ -12279,10 +12210,10 @@ snapshots:
       - supports-color
       - ws
 
-  '@n8n/backend-module-workflow-builder@0.3.5(97b4dfa04321a012659d60e2ab1f9fe4)':
+  '@n8n/backend-module-workflow-builder@0.3.5(44960be306c2d9da4868299b5798eedb)':
     dependencies:
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
-      '@n8n/ai-workflow-builder': 1.46.5(e5ed84ea75e0eddf965f3620f7e4be72)
+      '@n8n/ai-workflow-builder': 1.46.5(0027690f069b8e6bfaa41989b3dfa5c9)
       '@n8n/db': 1.46.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(pg@8.21.0)(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)
       '@n8n/decorators': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/di': 0.17.0
@@ -12726,12 +12657,12 @@ snapshots:
       - debug
       - supports-color
 
-  '@n8n/instance-ai@1.31.5(2694ad908e4940ca3aa1484059b06430)':
+  '@n8n/instance-ai@1.31.5(0e96ec9c11b41ad4ac12a411d72f8e35)':
     dependencies:
       '@daytona/sdk': 0.205.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@e965/xlsx': 0.20.3
-      '@n8n/agents': 0.31.5(057c19115b366499ced71c7556f02b88)
-      '@n8n/ai-utilities': 0.39.5(c6a7ede563406b9610462c34e63badc7)
+      '@n8n/agents': 0.31.5(dbb6bccd4c021264a0aa39b4397573de)
+      '@n8n/ai-utilities': 0.39.5(081d1c5fe1af7e7c2821a71257bc9d6a)
       '@n8n/api-types': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/mcp-browser': 0.25.1(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)
       '@n8n/utils': 1.53.1
@@ -12933,7 +12864,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@n8n/n8n-nodes-langchain@2.46.6(84c8af848acabeec530d11be2f898251)':
+  '@n8n/n8n-nodes-langchain@2.46.6(a67de5ec761dfbf1d8d3e38019d5f7d7)':
     dependencies:
       '@aws-sdk/client-bedrock-runtime': 3.938.0
       '@aws-sdk/credential-providers': 3.808.0
@@ -12949,7 +12880,7 @@ snapshots:
       '@langchain/aws': 1.0.3(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
       '@langchain/classic': 1.0.27(@aws-sdk/credential-provider-node@3.972.92)(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(cheerio@1.1.0)(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
       '@langchain/cohere': 1.0.1(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))(encoding@0.1.14)
-      '@langchain/community': 1.1.27(08657ad8a9ff05f40bd71341f627f328)
+      '@langchain/community': 1.1.27(e5bf28ad53fd06810c24386a2730a75e)
       '@langchain/core': 1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.46.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1)
       '@langchain/google-common': 2.1.24(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
       '@langchain/google-genai': 2.1.24(@langchain/core@1.2.8(@opentelemetry/api@1.9.1)(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(ws@8.22.1))
@@ -12974,7 +12905,7 @@ snapshots:
       '@mistralai/mistralai': 2.7.0(@opentelemetry/api@1.9.1)(@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))
       '@modelcontextprotocol/sdk': 1.32.0(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)(zod@3.25.76)
       '@mozilla/readability': 0.6.0
-      '@n8n/ai-utilities': 0.39.5(d4ca4108a1c40d7d115e0cb3bc6c2d0b)
+      '@n8n/ai-utilities': 0.39.5(fb59819126f97f9ba55480fe5a0f5bdc)
       '@n8n/client-oauth2': 1.28.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@n8n/config': 2.44.1
       '@n8n/di': 0.17.0
@@ -15338,8 +15269,8 @@ snapshots:
       '@ai-sdk/provider-utils': 5.0.74(zod@3.25.76)
       zod: 3.25.76
 
-  ajv-formats@3.0.1(ajv@8.20.0):
-    optionalDependencies:
+  ajv-formats@3.0.1:
+    dependencies:
       ajv: 8.20.0
 
   ajv@8.20.0:
@@ -15982,7 +15913,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -16613,7 +16544,7 @@ snapshots:
 
   foreground-child@3.3.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
   form-data-encoder@1.7.2: {}
@@ -16792,7 +16723,7 @@ snapshots:
     dependencies:
       array-parallel: 0.1.3
       array-series: 0.1.5
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 3.2.7(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -18658,7 +18589,7 @@ snapshots:
       - debug
       - supports-color
 
-  n8n@2.46.6(368b0ad6fa13e8d608603aab639b0d68):
+  n8n@2.46.6(6afe461d7cac0a0554b186e0a63d3c13):
     dependencies:
       '@1password/connect': 1.4.2(supports-color@7.2.0)
       '@ai-sdk/anthropic': 4.0.96(zod@3.25.76)
@@ -18683,16 +18614,16 @@ snapshots:
       '@modelcontextprotocol/sdk': 1.32.0(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)(zod@3.25.76)
       '@modelcontextprotocol/server': 2.3.0
       '@mozilla/readability': 0.6.0
-      '@n8n/agents': 0.31.5(057c19115b366499ced71c7556f02b88)
-      '@n8n/ai-node-sdk': 0.36.5(c6a7ede563406b9610462c34e63badc7)
-      '@n8n/ai-utilities': 0.39.5(c6a7ede563406b9610462c34e63badc7)
-      '@n8n/ai-workflow-builder': 1.46.5(e5ed84ea75e0eddf965f3620f7e4be72)
+      '@n8n/agents': 0.31.5(dbb6bccd4c021264a0aa39b4397573de)
+      '@n8n/ai-node-sdk': 0.36.5(081d1c5fe1af7e7c2821a71257bc9d6a)
+      '@n8n/ai-utilities': 0.39.5(081d1c5fe1af7e7c2821a71257bc9d6a)
+      '@n8n/ai-workflow-builder': 1.46.5(0027690f069b8e6bfaa41989b3dfa5c9)
       '@n8n/api-types': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
       '@n8n/backend-common': 1.46.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
-      '@n8n/backend-module-apps': 0.2.5(77297b9ae8adaf996ac135ff46425f9d)
+      '@n8n/backend-module-apps': 0.2.5(7a503bfcdb53c2340f2c6bc3aec37d7a)
       '@n8n/backend-module-insights': 0.4.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(pg@8.21.0)(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)(zod@3.25.76)
       '@n8n/backend-module-quick-connect': 0.3.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(pg@8.21.0)(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)(zod@3.25.76)
-      '@n8n/backend-module-workflow-builder': 0.3.5(97b4dfa04321a012659d60e2ab1f9fe4)
+      '@n8n/backend-module-workflow-builder': 0.3.5(44960be306c2d9da4868299b5798eedb)
       '@n8n/backend-network': 1.20.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@n8n/backend-services': 1.6.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(pg@8.21.0)(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)(zod@3.25.76)
       '@n8n/blob-storage': 1.14.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -18707,10 +18638,10 @@ snapshots:
       '@n8n/errors': 0.16.0
       '@n8n/expression-runtime': 0.37.5
       '@n8n/inbound-auth': 0.5.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
-      '@n8n/instance-ai': 1.31.5(2694ad908e4940ca3aa1484059b06430)
+      '@n8n/instance-ai': 1.31.5(0e96ec9c11b41ad4ac12a411d72f8e35)
       '@n8n/mcp-apps': 0.23.5(@floating-ui/dom@1.8.0)(@modelcontextprotocol/sdk@1.32.0(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)(zod@3.25.76))(@tiptap/extension-list@3.30.5(@tiptap/core@3.30.5(@tiptap/pm@3.30.5))(@tiptap/pm@3.30.5))(@tiptap/extensions@3.30.5(@tiptap/core@3.30.5(@tiptap/pm@3.30.5))(@tiptap/pm@3.30.5))(@vue/language-core@3.3.14)(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)(vue-router@4.6.4(vue@3.5.44(typescript@5.9.3)))
       '@n8n/mcp-browser': 0.25.1(@cfworker/json-schema@4.1.6)(supports-color@7.2.0)
-      '@n8n/n8n-nodes-langchain': 2.46.6(84c8af848acabeec530d11be2f898251)
+      '@n8n/n8n-nodes-langchain': 2.46.6(a67de5ec761dfbf1d8d3e38019d5f7d7)
       '@n8n/node-engine-compatibility': 0.14.5(@opentelemetry/api@1.9.1)(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(@opentelemetry/exporter-trace-otlp-proto@0.221.0(@opentelemetry/api@1.9.1))(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(debug@4.4.3(supports-color@7.2.0))(openai@6.49.0(@aws-sdk/credential-provider-node@3.972.92)(@smithy/hash-node@4.5.2)(@smithy/signature-v4@5.7.5)(ws@8.22.1)(zod@3.25.76))(sqlite3@5.1.7(bluebird@3.7.2)(supports-color@7.2.0))(supports-color@7.2.0)(ws@8.22.1)(zod@3.25.76)
       '@n8n/permissions': 0.83.1
       '@n8n/scheduler': 1.15.5(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)(zod@3.25.76)
